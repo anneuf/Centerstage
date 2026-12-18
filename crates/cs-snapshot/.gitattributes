@@ -1,3 +1,0 @@
-# The golden snapshot is compared byte-for-byte on Windows, Linux and macOS: Git must never
-# convert its line endings (core.autocrlf is true on the Windows host).
-tests/golden/** -text

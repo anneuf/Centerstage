@@ -1,5 +1,0 @@
-/* Bundled stage font: Arimo (SIL OFL-1.1, metric-compatible with Arial; ADR-0013), 400 + 700.
-   The Fontsource files declare unicode-range per subset, so browsers only fetch the subsets a
-   page uses (latin for English/German). Licence text: node_modules/@fontsource/arimo/LICENSE. */
-@import "@fontsource/arimo/400.css";
-@import "@fontsource/arimo/700.css";

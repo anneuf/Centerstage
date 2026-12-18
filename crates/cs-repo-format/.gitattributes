@@ -1,3 +1,0 @@
-# The golden files are compared byte-for-byte on Windows, Linux and macOS: Git must never
-# convert their line endings (core.autocrlf is true on the Windows host).
-tests/golden/** -text

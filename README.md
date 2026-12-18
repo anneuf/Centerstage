@@ -12,40 +12,19 @@ Everything works offline. The stage display needs no network at all.
 > Status: **Windows beta** (0.1.0-beta.1). Other platforms (macOS, Linux) and the stage display
 > are not yet released. Interfaces and data formats can still change.
 
-## Repository layout
+## Download
 
-| Path | Content |
-| --- | --- |
-| `crates/` | Rust libraries: domain model, SQLite store, band repository format, Git sync, live state machine, protocol, backup |
-| `services/stage-server/` | Stage server (authoritative performance state, WebSocket protocol) |
-| `apps/management-desktop/` | Tauri + React management app |
-| `apps/stage-view/` | Browser-based stage and client view |
-| `packages/` | Shared TypeScript packages: contracts, renderer, page editor |
-| `tests/` | Resilience tests and synthetic fixtures (no real song data) |
-| `docs/user-guide/` | User guide (English) |
+Get the installer and `SHA256SUMS.txt` from the
+[Releases](https://github.com/anneuf/Centerstage/releases) page. Installation is described in
+the [user guide](docs/user-guide/01-installing.md).
 
-## Building
+This repository holds the user guide, the release downloads and the issue tracker. The source
+code is not published.
 
-Requirements: Rust (stable, edition 2024), Node.js 24 or newer, and the Tauri prerequisites for
-your platform when building the desktop app.
+## Feedback
 
-```sh
-npm ci
-rustup target add wasm32-unknown-unknown
-node scripts/check.mjs          # format, lint, type check and all tests
-```
-
-Tests use synthetic data only. Some tests that talk to a Git host are opt-in and need a host of
-your own, configured through environment variables.
-
-## Building the installer
-
-```sh
-npm ci
-npm run tauri -w @cs/management-desktop -- build --bundles nsis
-```
-
-The installer is written to `target/release/bundle/nsis/`.
+Report bugs and send feedback through [Issues](https://github.com/anneuf/Centerstage/issues).
+Please do not post lyrics, sheet music, passwords or invitation links: issues are public.
 
 ## Roadmap
 
