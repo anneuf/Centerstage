@@ -1,0 +1,113 @@
+{
+  "arrangement_id": "69476746-23cb-740a-b5e9-049fe547be44",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "mirovask velosa tav ve",
+                "voice": "voice-1"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Dm"
+              },
+              {
+                "at": 16,
+                "symbol": "F#m7"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "navuska ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "kastavo ",
+                "voice": "voice-6"
+              },
+              {
+                "bold": false,
+                "text": "mib",
+                "voice": "voice-2"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": true,
+                "text": "qim vindoro dral",
+                "voice": "voice-4"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "kel quorin nilox ka",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "H7"
+              },
+              {
+                "at": 8,
+                "symbol": "C"
+              },
+              {
+                "at": 13,
+                "symbol": "C/E"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "orbelin talo mintu",
+                "voice": "voice-4"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": []
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "2d62b881-d317-7233-8cec-e06112dbb06c",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

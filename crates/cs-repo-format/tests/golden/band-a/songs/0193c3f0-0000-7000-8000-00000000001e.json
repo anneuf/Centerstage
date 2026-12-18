@@ -1,0 +1,35 @@
+{
+  "_conflicts": [
+    {
+      "base": 120,
+      "kind": "value",
+      "local": 128,
+      "local_commit": "1111111111111111111111111111111111111111",
+      "path": "bpm",
+      "remote": 132,
+      "remote_commit": "2222222222222222222222222222222222222222"
+    }
+  ],
+  "artist": "Synthetic Artist",
+  "band_id": "0193c3f0-0000-7000-8000-000000000001",
+  "bpm": 128,
+  "default_arrangement_id": "0193c3f0-0000-7000-8000-000000000014",
+  "duration_s": 225,
+  "extra": {
+    "alpha": "first",
+    "zeta": "last"
+  },
+  "id": "0193c3f0-0000-7000-8000-00000000001e",
+  "key": {
+    "mode": "minor",
+    "tonic": "E"
+  },
+  "notes": "Line one\nLine two \"quoted\"",
+  "schema": "song/1",
+  "tags": [
+    "rock",
+    "opener"
+  ],
+  "time_signature": "4/4",
+  "title": "Synthetic Song"
+}

@@ -1,0 +1,31 @@
+{
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "date": "2027-02-14",
+  "id": "693a3805-1eb1-73c3-9662-ad0392365449",
+  "name": "Show 1 Lumerin",
+  "notes": "Kastavo lumitrova mößalin zarn.\n🥁",
+  "schema": "show/1",
+  "sets": [
+    {
+      "id": "f2adae21-4d9d-7b7a-bacd-b2f34a0584a2",
+      "label": "Set 1",
+      "set_id": "2da10208-e8f9-7939-92a4-b1dd6e408d70"
+    },
+    {
+      "id": "2d16b2ec-7e17-7665-80fb-234cb1bb5d77",
+      "label": "Set 2",
+      "set_id": "1f3d30d8-7958-70b0-b37e-c21134001e43"
+    },
+    {
+      "id": "56381dba-de9f-7ae1-b416-de397376dfc7",
+      "label": "Set 3",
+      "set_id": "ea065e96-551c-75c6-98a7-7939d272567f"
+    },
+    {
+      "id": "dbbd2e36-6252-7be2-9d28-24b52401b254",
+      "label": "Zugabe",
+      "set_id": "1f3d30d8-7958-70b0-b37e-c21134001e43"
+    }
+  ],
+  "venue": "Ölmira Hall"
+}

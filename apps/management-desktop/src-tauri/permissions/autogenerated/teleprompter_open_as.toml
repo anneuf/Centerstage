@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-teleprompter-open-as"
+description = "Enables the teleprompter_open_as command without any pre-configured scope."
+commands.allow = ["teleprompter_open_as"]
+
+[[permission]]
+identifier = "deny-teleprompter-open-as"
+description = "Denies the teleprompter_open_as command without any pre-configured scope."
+commands.deny = ["teleprompter_open_as"]

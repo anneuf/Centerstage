@@ -1,0 +1,153 @@
+{
+  "$defs": {
+    "ArrangementId": {
+      "description": "ArrangementId: UUID (v7 for new records) in canonical lowercase hyphenated form.",
+      "format": "uuid",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$",
+      "type": "string"
+    },
+    "BandId": {
+      "description": "BandId: UUID (v7 for new records) in canonical lowercase hyphenated form.",
+      "format": "uuid",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$",
+      "type": "string"
+    },
+    "Bpm": {
+      "description": "Tempo in beats per minute, 20-400 with at most two fractional digits (stored exactly as hundredths). Whole values are written as integers (`128`), others as decimals (`92.5`).",
+      "maximum": 400,
+      "minimum": 20,
+      "multipleOf": 0.01,
+      "type": "number"
+    },
+    "Mode": {
+      "description": "Major or minor (serialized as `\"major\"` / `\"minor\"`).",
+      "enum": [
+        "major",
+        "minor"
+      ],
+      "type": "string"
+    },
+    "MusicalKey": {
+      "description": "A musical key, e.g. E minor (contract: `{\"tonic\": \"E\", \"mode\": \"minor\"}`).",
+      "properties": {
+        "mode": {
+          "$ref": "#/$defs/Mode"
+        },
+        "tonic": {
+          "$ref": "#/$defs/Note"
+        }
+      },
+      "required": [
+        "tonic",
+        "mode"
+      ],
+      "type": "object"
+    },
+    "Note": {
+      "description": "A note spelled as letter + accidental. Output is always English with `#` or `b` (`C`, `F#`, `Bb`); input also accepts `♯`/`♭`. German `H` is converted on input parsing, never stored.",
+      "pattern": "^[A-G](#|♯|b|♭)?$",
+      "type": "string"
+    },
+    "SongId": {
+      "description": "SongId: UUID (v7 for new records) in canonical lowercase hyphenated form.",
+      "format": "uuid",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$",
+      "type": "string"
+    },
+    "TimeSignature": {
+      "description": "Time signature `n/m`: beats 1-32, note value 1, 2, 4, 8, 16 or 32, no leading zeros or spaces.",
+      "pattern": "^([1-9]|[12][0-9]|3[0-2])/(1|2|4|8|16|32)$",
+      "type": "string"
+    }
+  },
+  "$id": "https://centerstage.local/schema/song.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "A song (contract `domain v0`, record `song/1`).",
+  "properties": {
+    "artist": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "band_id": {
+      "$ref": "#/$defs/BandId"
+    },
+    "bpm": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Bpm"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "default_arrangement_id": {
+      "$ref": "#/$defs/ArrangementId"
+    },
+    "duration_s": {
+      "format": "uint32",
+      "minimum": 0,
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "extra": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "description": "Unknown/extra metadata, kept as is.",
+      "type": "object"
+    },
+    "id": {
+      "$ref": "#/$defs/SongId"
+    },
+    "key": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/MusicalKey"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "tags": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "time_signature": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/TimeSignature"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "title": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "band_id",
+    "title",
+    "tags",
+    "default_arrangement_id",
+    "extra"
+  ],
+  "title": "Song",
+  "type": "object"
+}

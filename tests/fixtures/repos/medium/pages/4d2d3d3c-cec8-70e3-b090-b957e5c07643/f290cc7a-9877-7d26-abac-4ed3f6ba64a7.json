@@ -1,0 +1,195 @@
+{
+  "arrangement_id": "4d2d3d3c-cec8-70e3-b090-b957e5c07643",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "quorin lu ",
+                "voice": "voice-1-2"
+              },
+              {
+                "bold": false,
+                "text": "ve melvok ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "mib velis",
+                "voice": "voice-4"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "zun mo tav orvane ",
+                "voice": "voice-4"
+              },
+              {
+                "bold": false,
+                "text": "palundro lumerin",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "E"
+              },
+              {
+                "at": 10,
+                "symbol": "Bbm"
+              },
+              {
+                "at": 14,
+                "symbol": "C/E"
+              },
+              {
+                "at": 23,
+                "symbol": "Am"
+              }
+            ],
+            "spans": [
+              {
+                "bold": true,
+                "text": "lumitrova rao ✨ ",
+                "voice": "voice-6"
+              },
+              {
+                "bold": false,
+                "text": "mo kel ",
+                "voice": "voice-5"
+              },
+              {
+                "bold": false,
+                "text": "ri sundra",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": true,
+                "text": "täsemo ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "kisu zendorima ",
+                "voice": "voice-1-2"
+              },
+              {
+                "bold": false,
+                "text": "ka karvelino",
+                "voice": null
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      },
+      {
+        "lines": [
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Dsus4"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "lor ",
+                "voice": null
+              },
+              {
+                "bold": true,
+                "text": "ve",
+                "voice": "voice-1"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": []
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "nilox tav mo velosa",
+                "voice": "voice-7"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "A"
+              },
+              {
+                "at": 6,
+                "symbol": "N.C."
+              },
+              {
+                "at": 12,
+                "symbol": "A"
+              },
+              {
+                "at": 18,
+                "symbol": "Bbm"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "brano ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "mintu nilox ",
+                "voice": "voice-1-2"
+              },
+              {
+                "bold": false,
+                "text": "לורב",
+                "voice": null
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "f290cc7a-9877-7d26-abac-4ed3f6ba64a7",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 50,
+    "line_height_px": null
+  }
+}

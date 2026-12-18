@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-duplicate-show"
+description = "Enables the duplicate_show command without any pre-configured scope."
+commands.allow = ["duplicate_show"]
+
+[[permission]]
+identifier = "deny-duplicate-show"
+description = "Denies the duplicate_show command without any pre-configured scope."
+commands.deny = ["duplicate_show"]

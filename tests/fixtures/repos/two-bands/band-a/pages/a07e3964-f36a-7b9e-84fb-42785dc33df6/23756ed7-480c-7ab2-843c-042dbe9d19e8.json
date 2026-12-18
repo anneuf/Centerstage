@@ -1,0 +1,113 @@
+{
+  "arrangement_id": "a07e3964-f36a-7b9e-84fb-42785dc33df6",
+  "band_id": "058d32d5-45df-746a-a3aa-2d9b8104d0c4",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "vemo palundro zo zun osku",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "telmora zarito karvelino karvelino",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Dsus4"
+              },
+              {
+                "at": 22,
+                "symbol": "C/E"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "telmora ovaskerin ",
+                "voice": "voice-1-2"
+              },
+              {
+                "bold": false,
+                "text": "lor ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "zo",
+                "voice": "voice-1-2"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Bbm"
+              },
+              {
+                "at": 9,
+                "symbol": "Ab"
+              },
+              {
+                "at": 17,
+                "symbol": "F#"
+              },
+              {
+                "at": 25,
+                "symbol": "H7"
+              }
+            ],
+            "spans": [
+              {
+                "bold": true,
+                "text": "trelanka ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "kastavo navuska ",
+                "voice": "voice-2"
+              },
+              {
+                "bold": true,
+                "text": "quorl",
+                "voice": null
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "23756ed7-480c-7ab2-843c-042dbe9d19e8",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "data_dir": "data",
+  "band_id": "01890a5d-ac96-774b-bcce-b302099a8057",
+  "display_name": "Centerstage stage",
+  "foot_switch": { "enabled": true, "long_press_ms": 600, "bounce_ms": 50 },
+  "http": { "port": 8710, "web_root": "../../apps/stage-view/dist/web" }
+}

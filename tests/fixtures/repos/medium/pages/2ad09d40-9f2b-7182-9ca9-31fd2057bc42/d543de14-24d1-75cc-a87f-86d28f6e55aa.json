@@ -1,0 +1,195 @@
+{
+  "arrangement_id": "2ad09d40-9f2b-7182-9ca9-31fd2057bc42",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "kibalo zo solvarin sundra",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "D"
+              },
+              {
+                "at": 4,
+                "symbol": "E"
+              },
+              {
+                "at": 12,
+                "symbol": "G"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "rao orbelin lu",
+                "voice": "voice-1-2"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "ovaskerin ",
+                "voice": "voice-5"
+              },
+              {
+                "bold": false,
+                "text": "osku ",
+                "voice": "voice-1"
+              },
+              {
+                "bold": false,
+                "text": "dral orvane",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Hm"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "orvane mirovask lumerin",
+                "voice": "voice-1"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "E"
+              },
+              {
+                "at": 9,
+                "symbol": "Ebmaj7"
+              },
+              {
+                "at": 17,
+                "symbol": "Hm"
+              },
+              {
+                "at": 41,
+                "symbol": "D"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "ostavine kastavo kel ri lumitrova kibalo zo",
+                "voice": "voice-1"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": []
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "F#m7"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "ovaskerin orbelin lorav mirovask",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": true,
+                "text": "kisu ri kibalo",
+                "voice": "voice-2"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "velis zendorima kisu orbelin vemo vemo",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "ve mirovask melvok",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "tav kisu ovaskerin jarvo ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "jarvo ",
+                "voice": "voice-5"
+              },
+              {
+                "bold": false,
+                "text": "velis",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": []
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "d543de14-24d1-75cc-a87f-86d28f6e55aa",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

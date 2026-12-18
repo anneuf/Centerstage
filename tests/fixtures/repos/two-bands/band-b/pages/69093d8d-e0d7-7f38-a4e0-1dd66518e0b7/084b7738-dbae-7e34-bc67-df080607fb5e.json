@@ -1,0 +1,101 @@
+{
+  "arrangement_id": "69093d8d-e0d7-7f38-a4e0-1dd66518e0b7",
+  "band_id": "03f2a250-074a-7ddd-b8d2-dd2e450f138e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "G/B"
+              },
+              {
+                "at": 18,
+                "symbol": "C/E"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "nup talo dral qim ve orbelin kel",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "trelanka vindoro kibalo zarito lor",
+                "voice": "voice-2"
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      },
+      {
+        "lines": [
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "quorin nilox ka",
+                "voice": "voice-4"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "zarito tamelu ovaskerin zo ovaskerin",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "E"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "zarito ",
+                "voice": "voice-2"
+              },
+              {
+                "bold": false,
+                "text": "jarvo",
+                "voice": null
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "084b7738-dbae-7e34-bc67-df080607fb5e",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000033",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

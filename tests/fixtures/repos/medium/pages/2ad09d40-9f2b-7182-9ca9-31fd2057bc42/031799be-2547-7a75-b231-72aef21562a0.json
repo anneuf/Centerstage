@@ -1,0 +1,94 @@
+{
+  "arrangement_id": "2ad09d40-9f2b-7182-9ca9-31fd2057bc42",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "telmora palundro lumerin",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "zun kastavo vindoro lumitrova",
+                "voice": null
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      },
+      {
+        "lines": [
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Hm"
+              },
+              {
+                "at": 9,
+                "symbol": "Gm7"
+              },
+              {
+                "at": 14,
+                "symbol": "Cadd9"
+              },
+              {
+                "at": 30,
+                "symbol": "Gm7"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "palundro vemo ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "ka zarito ri lu zendorima",
+                "voice": "voice-1"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "ostavine solvarin qim brano mib rao kel",
+                "voice": null
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "031799be-2547-7a75-b231-72aef21562a0",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

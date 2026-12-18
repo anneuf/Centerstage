@@ -1,0 +1,346 @@
+{
+  "format": "cs-input-vectors/1",
+  "about": "Foot-switch gesture vectors (ADR-0006). Shared by crates/cs-input (Rust) and apps/stage-view/src/input (TypeScript port). Steps: [edge, pedal, t_ms] with edge down|up|repeat and pedal next (PageDown)|prev (PageUp); [\"tick\", t_ms]; [\"reset\", t_ms]. expect: every gesture fired, in order, with the logical time it fired at. timing (optional): defaults long_press_ms 600, bounce_ms 50.",
+  "vectors": [
+    {
+      "name": "short press next fires on release",
+      "steps": [
+        ["down", "next", 0],
+        ["tick", 100],
+        ["up", "next", 120],
+        ["tick", 2000]
+      ],
+      "expect": [["next_page", 120]]
+    },
+    {
+      "name": "short press prev fires on release",
+      "steps": [
+        ["down", "prev", 1000],
+        ["up", "prev", 1150]
+      ],
+      "expect": [["prev_page", 1150]]
+    },
+    {
+      "name": "long press next fires at exactly 600 ms while held, release does nothing",
+      "steps": [
+        ["down", "next", 0],
+        ["tick", 599],
+        ["tick", 600],
+        ["tick", 601],
+        ["up", "next", 900]
+      ],
+      "expect": [["next_song", 600]]
+    },
+    {
+      "name": "long press prev",
+      "steps": [
+        ["down", "prev", 1000],
+        ["tick", 2000],
+        ["up", "prev", 2100]
+      ],
+      "expect": [["prev_song", 1600]]
+    },
+    {
+      "name": "long press without tick fires at the threshold time when the next event arrives",
+      "steps": [
+        ["down", "next", 0],
+        ["up", "next", 700]
+      ],
+      "expect": [["next_song", 600]]
+    },
+    {
+      "name": "held 599 ms is a short press",
+      "steps": [
+        ["down", "next", 0],
+        ["up", "next", 599]
+      ],
+      "expect": [["next_page", 599]]
+    },
+    {
+      "name": "held exactly 600 ms is a long press",
+      "steps": [
+        ["down", "next", 0],
+        ["up", "next", 600]
+      ],
+      "expect": [["next_song", 600]]
+    },
+    {
+      "name": "auto-repeat during a short press is ignored",
+      "steps": [
+        ["down", "next", 0],
+        ["repeat", "next", 250],
+        ["repeat", "next", 283],
+        ["repeat", "next", 316],
+        ["up", "next", 400]
+      ],
+      "expect": [["next_page", 400]]
+    },
+    {
+      "name": "auto-repeat during a long press is ignored",
+      "steps": [
+        ["down", "prev", 0],
+        ["repeat", "prev", 250],
+        ["repeat", "prev", 500],
+        ["tick", 600],
+        ["repeat", "prev", 750],
+        ["repeat", "prev", 1000],
+        ["repeat", "prev", 1250],
+        ["up", "prev", 1500],
+        ["tick", 3000]
+      ],
+      "expect": [["prev_song", 600]]
+    },
+    {
+      "name": "release bounce within the window is ignored",
+      "steps": [
+        ["down", "next", 0],
+        ["up", "next", 100],
+        ["down", "next", 105],
+        ["up", "next", 110],
+        ["down", "next", 118],
+        ["up", "next", 121],
+        ["tick", 1000]
+      ],
+      "expect": [["next_page", 100]]
+    },
+    {
+      "name": "press bounce within the window is ignored",
+      "steps": [
+        ["down", "next", 0],
+        ["up", "next", 3],
+        ["down", "next", 6],
+        ["up", "next", 9],
+        ["down", "next", 12],
+        ["up", "next", 150],
+        ["tick", 1000]
+      ],
+      "expect": [["next_page", 150]]
+    },
+    {
+      "name": "press bounce does not break a long press",
+      "steps": [
+        ["down", "prev", 0],
+        ["up", "prev", 2],
+        ["down", "prev", 5],
+        ["tick", 600],
+        ["up", "prev", 800]
+      ],
+      "expect": [["prev_song", 600]]
+    },
+    {
+      "name": "tap shorter than the window fires at window end",
+      "steps": [
+        ["down", "next", 0],
+        ["up", "next", 20],
+        ["tick", 49],
+        ["tick", 50]
+      ],
+      "expect": [["next_page", 50]]
+    },
+    {
+      "name": "tap shorter than the window settles before a later press",
+      "steps": [
+        ["down", "next", 0],
+        ["up", "next", 20],
+        ["down", "next", 300],
+        ["up", "next", 400]
+      ],
+      "expect": [
+        ["next_page", 50],
+        ["next_page", 400]
+      ]
+    },
+    {
+      "name": "re-press within the window is accepted at window end if still held",
+      "steps": [
+        ["down", "next", 0],
+        ["up", "next", 100],
+        ["down", "next", 120],
+        ["tick", 150],
+        ["tick", 749],
+        ["tick", 750],
+        ["up", "next", 900]
+      ],
+      "expect": [
+        ["next_page", 100],
+        ["next_song", 750]
+      ]
+    },
+    {
+      "name": "a new press after the window is a new gesture",
+      "steps": [
+        ["down", "next", 0],
+        ["up", "next", 100],
+        ["down", "next", 160],
+        ["up", "next", 250]
+      ],
+      "expect": [
+        ["next_page", 100],
+        ["next_page", 250]
+      ]
+    },
+    {
+      "name": "both directions in sequence",
+      "steps": [
+        ["down", "next", 0],
+        ["up", "next", 90],
+        ["down", "prev", 300],
+        ["up", "prev", 380],
+        ["down", "prev", 600],
+        ["tick", 1200],
+        ["up", "prev", 1300],
+        ["down", "next", 1500],
+        ["up", "next", 2200]
+      ],
+      "expect": [
+        ["next_page", 90],
+        ["prev_page", 380],
+        ["prev_song", 1200],
+        ["next_song", 2100]
+      ]
+    },
+    {
+      "name": "second key while the first is held is ignored",
+      "steps": [
+        ["down", "next", 0],
+        ["down", "prev", 100],
+        ["up", "prev", 200],
+        ["up", "next", 300]
+      ],
+      "expect": [["next_page", 300]]
+    },
+    {
+      "name": "second key still held after the first is released never fires",
+      "steps": [
+        ["down", "next", 0],
+        ["down", "prev", 100],
+        ["up", "next", 200],
+        ["tick", 1000],
+        ["up", "prev", 1100],
+        ["tick", 2000]
+      ],
+      "expect": [["next_page", 200]]
+    },
+    {
+      "name": "second key does not disturb a long press",
+      "steps": [
+        ["down", "next", 0],
+        ["down", "prev", 100],
+        ["tick", 600],
+        ["up", "prev", 700],
+        ["up", "next", 800]
+      ],
+      "expect": [["next_song", 600]]
+    },
+    {
+      "name": "the other key works again after both are released",
+      "steps": [
+        ["down", "next", 0],
+        ["down", "prev", 100],
+        ["up", "prev", 200],
+        ["up", "next", 300],
+        ["down", "prev", 400],
+        ["up", "prev", 500]
+      ],
+      "expect": [
+        ["next_page", 300],
+        ["prev_page", 500]
+      ]
+    },
+    {
+      "name": "reset mid-hold (unplug) fires nothing, late up after re-plug fires nothing, next press works",
+      "steps": [
+        ["down", "next", 0],
+        ["reset", 300],
+        ["tick", 1000],
+        ["up", "next", 1200],
+        ["down", "next", 2000],
+        ["up", "next", 2100]
+      ],
+      "expect": [["next_page", 2100]]
+    },
+    {
+      "name": "reset after a long press: repeats and the late up fire nothing",
+      "steps": [
+        ["down", "next", 0],
+        ["tick", 600],
+        ["reset", 700],
+        ["repeat", "next", 800],
+        ["up", "next", 900],
+        ["tick", 3000]
+      ],
+      "expect": [["next_song", 600]]
+    },
+    {
+      "name": "repeats without a down (key held across re-plug) fire nothing",
+      "steps": [
+        ["repeat", "prev", 0],
+        ["repeat", "prev", 33],
+        ["tick", 1000],
+        ["up", "prev", 1100]
+      ],
+      "expect": []
+    },
+    {
+      "name": "up without down fires nothing",
+      "steps": [
+        ["up", "next", 10],
+        ["up", "prev", 20],
+        ["tick", 1000]
+      ],
+      "expect": []
+    },
+    {
+      "name": "duplicate edges yield one gesture",
+      "steps": [
+        ["down", "next", 0],
+        ["down", "next", 10],
+        ["down", "next", 300],
+        ["up", "next", 400],
+        ["up", "next", 410],
+        ["up", "next", 700]
+      ],
+      "expect": [["next_page", 400]]
+    },
+    {
+      "name": "time going backwards is clamped",
+      "steps": [
+        ["down", "next", 100],
+        ["up", "next", 50],
+        ["tick", 200]
+      ],
+      "expect": [["next_page", 150]]
+    },
+    {
+      "name": "custom timing: long 1000 ms, bounce 20 ms",
+      "timing": { "long_press_ms": 1000, "bounce_ms": 20 },
+      "steps": [
+        ["down", "next", 0],
+        ["up", "next", 999],
+        ["down", "next", 1010],
+        ["up", "next", 1015],
+        ["down", "next", 1100],
+        ["tick", 2100],
+        ["up", "next", 2200]
+      ],
+      "expect": [
+        ["next_page", 999],
+        ["next_song", 2100]
+      ]
+    },
+    {
+      "name": "bounce 0 accepts every edge",
+      "timing": { "long_press_ms": 600, "bounce_ms": 0 },
+      "steps": [
+        ["down", "next", 0],
+        ["up", "next", 2],
+        ["down", "next", 4],
+        ["up", "next", 6]
+      ],
+      "expect": [
+        ["next_page", 2],
+        ["next_page", 6]
+      ]
+    }
+  ]
+}

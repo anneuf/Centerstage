@@ -1,0 +1,13 @@
+{
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "bpm_override": null,
+  "id": "5c0a368d-f3ed-7ab3-9dac-84db550563a1",
+  "key_override": null,
+  "name": "Short",
+  "notes": null,
+  "page_ids": [
+    "0db984fe-6562-7e13-b9ac-47ff2942f8a6"
+  ],
+  "schema": "arrangement/1",
+  "song_id": "6d42e029-1347-768a-8291-a621c6af4f3d"
+}

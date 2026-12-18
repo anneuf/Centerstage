@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-create-canvas-page"
+description = "Enables the create_canvas_page command without any pre-configured scope."
+commands.allow = ["create_canvas_page"]
+
+[[permission]]
+identifier = "deny-create-canvas-page"
+description = "Denies the create_canvas_page command without any pre-configured scope."
+commands.deny = ["create_canvas_page"]

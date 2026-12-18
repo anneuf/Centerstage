@@ -1,0 +1,20 @@
+{
+  "artist": "Synthetic Artist 8",
+  "band_id": "058d32d5-45df-746a-a3aa-2d9b8104d0c4",
+  "bpm": 102,
+  "default_arrangement_id": "a07e3964-f36a-7b9e-84fb-42785dc33df6",
+  "duration_s": 223,
+  "extra": {
+    "capo": "3"
+  },
+  "id": "e5eb3b4a-efed-7ce0-b05e-b99716b6fde8",
+  "key": {
+    "mode": "minor",
+    "tonic": "G#"
+  },
+  "notes": null,
+  "schema": "song/1",
+  "tags": [],
+  "time_signature": "2/2",
+  "title": "Synthetic Song 2"
+}

@@ -1,0 +1,162 @@
+{
+  "arrangement_id": "9ac3e7c5-3235-77fa-b8fb-e3f2136a0320",
+  "band_id": "d0f2f872-0818-77f1-9455-79a303f627ce",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "C#m"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "kastavo ri pelu orbelin",
+                "voice": "voice-6"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "mib mo jarvo mo quorl",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Ebmaj7"
+              },
+              {
+                "at": 15,
+                "symbol": "Bbm"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "orvane ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "kastavo ",
+                "voice": "voice-6"
+              },
+              {
+                "bold": true,
+                "text": "mirovask",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Dsus4"
+              },
+              {
+                "at": 7,
+                "symbol": "F#m7"
+              },
+              {
+                "at": 23,
+                "symbol": "E7#9"
+              }
+            ],
+            "spans": [
+              {
+                "bold": true,
+                "text": "sundra solvarin ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "sundra navuska",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "nilox brano ri zun ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "zun lumitrova",
+                "voice": "choir"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": []
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "zun zendorima ",
+                "voice": "voice-4"
+              },
+              {
+                "bold": false,
+                "text": "vindoro lorav nirb pelu",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "E"
+              },
+              {
+                "at": 6,
+                "symbol": "Em"
+              }
+            ],
+            "spans": [
+              {
+                "bold": true,
+                "text": "quorl kastavo",
+                "voice": null
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "d9457992-8e01-71e1-bd56-9b4e1a2ec9ee",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000033",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "band_id": "d0f2f872-0818-77f1-9455-79a303f627ce",
+  "entries": [
+    {
+      "arrangement_id": null,
+      "bpm_override": 119.5,
+      "id": "113bad24-6883-7c2e-a6fd-841e7094eade",
+      "key_override": null,
+      "note": "",
+      "song_id": "22522b4d-6a3e-7ed0-96c4-cdca7c57976b"
+    },
+    {
+      "arrangement_id": null,
+      "bpm_override": null,
+      "id": "3f71671f-24d9-7b5d-8de6-eba78a855aad",
+      "key_override": null,
+      "note": null,
+      "song_id": "9ac47f91-0e5c-77f2-b485-44ff9f8e3a35"
+    },
+    {
+      "arrangement_id": "6b768c95-fbca-7f98-b8bd-4a2a01596f0a",
+      "bpm_override": null,
+      "id": "751763a8-7d3a-7b1d-92bd-34088f07d4a6",
+      "key_override": null,
+      "note": null,
+      "song_id": "481cd35a-7323-7903-a4f2-58837d0c7851"
+    },
+    {
+      "arrangement_id": null,
+      "bpm_override": null,
+      "id": "5ddaf8ec-0645-7675-aa22-e0cbbb8407a1",
+      "key_override": null,
+      "note": null,
+      "song_id": "4c8c5e77-7f42-7f19-b891-fbb6f87f4740"
+    },
+    {
+      "arrangement_id": "ccc77462-0534-7490-814a-713409c5ee22",
+      "bpm_override": null,
+      "id": "7a00d1b7-c20b-761b-997f-d44e8cc4176a",
+      "key_override": {
+        "mode": "major",
+        "tonic": "Bb"
+      },
+      "note": null,
+      "song_id": "15bc8b57-9dcf-7d55-a267-c21797c3e7b3"
+    },
+    {
+      "arrangement_id": "9ac3e7c5-3235-77fa-b8fb-e3f2136a0320",
+      "bpm_override": null,
+      "id": "bd4627dc-8851-7d45-bd7b-3cf8a7e4708e",
+      "key_override": null,
+      "note": null,
+      "song_id": "ffe03c3d-cd7b-7f53-b722-2e667eea8312"
+    },
+    {
+      "arrangement_id": null,
+      "bpm_override": null,
+      "id": "133e133f-c3b6-74dd-b2c5-c0a9fc7407bc",
+      "key_override": null,
+      "note": null,
+      "song_id": "d564b86a-196e-758b-a56a-6d2451a6ef7d"
+    }
+  ],
+  "id": "92528061-0e0e-7d9a-8629-886736f0419b",
+  "name": "Set 2 Nirb",
+  "schema": "set/1"
+}

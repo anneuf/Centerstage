@@ -1,0 +1,18 @@
+{
+  "band_id": "03f2a250-074a-7ddd-b8d2-dd2e450f138e",
+  "bpm_override": 105,
+  "id": "29940693-583e-727e-82b6-01a274aebffe",
+  "key_override": {
+    "mode": "major",
+    "tonic": "Eb"
+  },
+  "name": "Short",
+  "notes": "Capo 2",
+  "page_ids": [
+    "8b2de215-6e58-7612-8b4d-67c73e75da52",
+    "4d848c12-7482-7209-be95-a62e3fe5500b",
+    "cbb91d5c-f84c-73f5-9f82-f5eab2f5e202"
+  ],
+  "schema": "arrangement/1",
+  "song_id": "77b56405-ca67-7995-ab98-e95db88d00b7"
+}

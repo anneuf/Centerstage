@@ -1,0 +1,167 @@
+{
+  "arrangement_id": "5eae28d6-f761-7043-a238-e3a5ca12b7bc",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "C/E"
+              },
+              {
+                "at": 9,
+                "symbol": "F#m7"
+              },
+              {
+                "at": 19,
+                "symbol": "Cadd9"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "ostavine ",
+                "voice": "voice-5"
+              },
+              {
+                "bold": false,
+                "text": "zendorima karvelino ve",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "ovaskerin orvane lor lumitrova telmora sundra",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "N.C."
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "vemo ovaskerin quorin quorl ri ka ri lorav",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": []
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Bbm"
+              },
+              {
+                "at": 9,
+                "symbol": "Bb"
+              },
+              {
+                "at": 25,
+                "symbol": "D"
+              }
+            ],
+            "spans": [
+              {
+                "bold": true,
+                "text": "palundro ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "mirovask zarito solvarin",
+                "voice": "voice-1-2"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "C/E"
+              },
+              {
+                "at": 4,
+                "symbol": "Bbm"
+              },
+              {
+                "at": 10,
+                "symbol": "Dm"
+              },
+              {
+                "at": 18,
+                "symbol": "C"
+              },
+              {
+                "at": 24,
+                "symbol": "C/E"
+              },
+              {
+                "at": 29,
+                "symbol": "Bb"
+              }
+            ],
+            "spans": [
+              {
+                "bold": true,
+                "text": "zun lorav telmora velis talo osku",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "dral ",
+                "voice": "voice-8"
+              },
+              {
+                "bold": false,
+                "text": "nup ",
+                "voice": "voice-1"
+              },
+              {
+                "bold": false,
+                "text": "qim tukam",
+                "voice": null
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "1c09f9c3-ff95-72f8-8448-1affc6eb49fa",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

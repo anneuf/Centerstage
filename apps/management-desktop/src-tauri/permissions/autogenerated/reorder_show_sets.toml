@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-reorder-show-sets"
+description = "Enables the reorder_show_sets command without any pre-configured scope."
+commands.allow = ["reorder_show_sets"]
+
+[[permission]]
+identifier = "deny-reorder-show-sets"
+description = "Denies the reorder_show_sets command without any pre-configured scope."
+commands.deny = ["reorder_show_sets"]

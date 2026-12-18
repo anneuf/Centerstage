@@ -1,0 +1,51 @@
+{
+  "band_id": "0193c3f0-0000-7000-8000-000000000001",
+  "id": "0193c3f0-0000-7000-8000-000000000001",
+  "name": "Synthetic Band",
+  "schema": "band/1",
+  "settings": {
+    "locale": "en",
+    "voice_palette": [
+      {
+        "color": "#FFFFFF",
+        "id": "voice-1",
+        "name": "Voice 1"
+      },
+      {
+        "color": "#FFFF00",
+        "id": "voice-2",
+        "name": "Voice 2"
+      },
+      {
+        "color": "#88FF88",
+        "id": "voice-1-2",
+        "name": "Voice 1+2"
+      },
+      {
+        "color": "#FF00FF",
+        "id": "voice-4",
+        "name": "Voice 4"
+      },
+      {
+        "color": "#00FFFF",
+        "id": "voice-5",
+        "name": "Voice 5"
+      },
+      {
+        "color": "#FF8888",
+        "id": "voice-6",
+        "name": "Voice 6"
+      },
+      {
+        "color": "#8888FF",
+        "id": "voice-7",
+        "name": "Voice 7"
+      },
+      {
+        "color": "#888888",
+        "id": "voice-8",
+        "name": "Voice 8"
+      }
+    ]
+  }
+}

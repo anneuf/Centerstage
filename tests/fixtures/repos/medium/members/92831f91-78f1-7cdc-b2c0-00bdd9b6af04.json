@@ -1,0 +1,11 @@
+{
+  "active": true,
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "display_name": "Member Zendorima",
+  "id": "92831f91-78f1-7cdc-b2c0-00bdd9b6af04",
+  "instruments": [
+    "Choir"
+  ],
+  "role": "member",
+  "schema": "member/1"
+}

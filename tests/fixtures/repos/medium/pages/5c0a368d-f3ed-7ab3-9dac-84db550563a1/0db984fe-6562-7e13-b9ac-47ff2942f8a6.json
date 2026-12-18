@@ -1,0 +1,106 @@
+{
+  "arrangement_id": "5c0a368d-f3ed-7ab3-9dac-84db550563a1",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": true,
+                "text": "kisu ",
+                "voice": "voice-8"
+              },
+              {
+                "bold": true,
+                "text": "palundro",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "nilox mib tukam ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "lumerin zarito",
+                "voice": "voice-8"
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      },
+      {
+        "lines": [
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "tamelu ",
+                "voice": "voice-2"
+              },
+              {
+                "bold": false,
+                "text": "nup kel kibalo karvelino",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Hm"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "ka ",
+                "voice": "voice-6"
+              },
+              {
+                "bold": false,
+                "text": "palundro ",
+                "voice": "voice-2"
+              },
+              {
+                "bold": false,
+                "text": "osku",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": []
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "0db984fe-6562-7e13-b9ac-47ff2942f8a6",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

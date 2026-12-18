@@ -1,0 +1,20 @@
+{
+  "artist": "Synthetic Artist 9",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "bpm": 161,
+  "default_arrangement_id": "46ad3169-be17-7d23-84d7-312f2ea3528e",
+  "duration_s": 269,
+  "extra": {
+    "source": "fixture gen"
+  },
+  "id": "89da93ef-ab1d-731d-b414-4d317a30093e",
+  "key": {
+    "mode": "minor",
+    "tonic": "B"
+  },
+  "notes": null,
+  "schema": "song/1",
+  "tags": [],
+  "time_signature": null,
+  "title": "Sundra Tukam"
+}

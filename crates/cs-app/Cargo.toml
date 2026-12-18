@@ -1,0 +1,76 @@
+[package]
+name = "cs-app"
+description = "Centerstage application layer shared by the stage server and the desktop (M3.2a, ADR-0005): asset byte store, band repository import, library queries, library editing (M3.2c), pages with drafts and the fit gate (M3.3a), text and ChordPro import (M3.3d), sets and shows (M3.4a), PDFs (M3.5a), canvas pages and images (M3.6a), ChordPro export (M3.7a), desktop teleprompter (M3.7c)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+
+# No Tauri, no axum/tokio: plain synchronous Rust, called from the apps' own threads.
+[features]
+# `sharing` and `invite` (Git host sign-in, share, join, invites). On for the desktop; the
+# stage server uses `default-features = false`.
+default = ["host"]
+host = ["dep:cs-host"]
+
+[dependencies]
+cs-domain = { path = "../cs-domain" }
+cs-repo-format = { path = "../cs-repo-format" }
+# Show readiness (M3.4a): the stage's snapshot build and page compliance check.
+cs-snapshot = { path = "../cs-snapshot" }
+cs-store = { path = "../cs-store" }
+# Band library sync (M4.2b): `sync_once` against the library DB (`crate::sync`).
+cs-sync = { path = "../cs-sync" }
+# Sharing a band (M4.4, ADR-0019): the Git host API (`GitHost`, `Account`) for the setup
+# state machine, invites and members at the host. Feature `host` (M4.5a): the stage server
+# builds without it, so no HTTP client or OS credential store reaches the stage.
+cs-host = { path = "../cs-host", optional = true }
+# Desktop teleprompter (M3.7c, ADR-0014): the same live state machine as the stage, run
+# natively behind the API; session and command IDs are UUID v7 like the stage server's.
+cs-live = { path = "../cs-live" }
+uuid.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+# PDF upload check (M3.5a): inflates compressed object streams to count pages. Pure Rust,
+# `forbid(unsafe_code)`, MIT OR Zlib OR Apache-2.0; already in the lock file through flate2.
+# Exact version as in the workspace table convention (move to `[workspace.dependencies]`).
+miniz_oxide = { workspace = true }
+
+[dev-dependencies]
+cs-fixture-gen = { path = "../../tests/fixture-gen" }
+# Sync tests (M4.2b): a local bare repository as the band library host.
+git2.workspace = true
+# Teleprompter tests: a trigger that makes the next save fail (persist-before-ack check).
+rusqlite.workspace = true
+tempfile.workspace = true
+# Dev Gitea end-to-end test (M4.4, opt-in `CS_HOST_DEV_GITEA=1`): API calls with the dev
+# server's pinned self-signed certificate (token setup and cleanup only).
+reqwest.workspace = true
+rustls.workspace = true
+getrandom.workspace = true
+# GitHub sharing test (M4.9a): the fake GitHub HTTP server shared with cs-host's tests
+# (`crates/cs-host/tests/support/fake_github.rs`).
+axum = { workspace = true, features = ["json", "form"] }
+tokio.workspace = true
+base64.workspace = true
+
+[[test]]
+name = "sharing"
+required-features = ["host"]
+
+[[test]]
+name = "invite"
+required-features = ["host"]
+
+[[test]]
+name = "dev_gitea"
+required-features = ["host"]
+
+[[test]]
+name = "github_sharing"
+required-features = ["host"]
+
+[lints]
+workspace = true

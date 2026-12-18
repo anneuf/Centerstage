@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-song-usage"
+description = "Enables the song_usage command without any pre-configured scope."
+commands.allow = ["song_usage"]
+
+[[permission]]
+identifier = "deny-song-usage"
+description = "Denies the song_usage command without any pre-configured scope."
+commands.deny = ["song_usage"]

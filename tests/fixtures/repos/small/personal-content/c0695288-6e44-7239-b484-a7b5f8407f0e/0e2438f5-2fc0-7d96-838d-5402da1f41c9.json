@@ -1,0 +1,67 @@
+{
+  "arrangement_id": "2901d72d-68e6-743f-98a4-431b5aed21b2",
+  "band_id": "d0f2f872-0818-77f1-9455-79a303f627ce",
+  "body": {
+    "content": {
+      "blocks": [
+        {
+          "lines": [
+            {
+              "chords": [],
+              "spans": [
+                {
+                  "bold": false,
+                  "text": "palundro lumitrova lumitrova ri",
+                  "voice": null
+                }
+              ]
+            },
+            {
+              "chords": [],
+              "spans": [
+                {
+                  "bold": false,
+                  "text": "solvarin büliran quorin melvok",
+                  "voice": "voice-2"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "at": 0,
+                  "symbol": "F"
+                },
+                {
+                  "at": 9,
+                  "symbol": "Dsus4"
+                }
+              ],
+              "spans": [
+                {
+                  "bold": true,
+                  "text": "zun talo ölmira ✨ tukam velis talo",
+                  "voice": null
+                }
+              ]
+            },
+            {
+              "chords": [],
+              "spans": []
+            }
+          ],
+          "type": "lyrics"
+        }
+      ],
+      "schema": "cs.page/1"
+    },
+    "type": "richtext"
+  },
+  "id": "0e2438f5-2fc0-7d96-838d-5402da1f41c9",
+  "member_id": "c0695288-6e44-7239-b484-a7b5f8407f0e",
+  "schema": "personal-content/1",
+  "scope": {
+    "page_id": "fc76f385-7502-7876-8b68-73f4a15ade7b",
+    "type": "page"
+  }
+}

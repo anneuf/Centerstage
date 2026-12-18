@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-add-pdf"
+description = "Enables the add_pdf command without any pre-configured scope."
+commands.allow = ["add_pdf"]
+
+[[permission]]
+identifier = "deny-add-pdf"
+description = "Denies the add_pdf command without any pre-configured scope."
+commands.deny = ["add_pdf"]

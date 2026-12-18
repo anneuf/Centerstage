@@ -1,0 +1,28 @@
+[package]
+name = "cs-domain"
+description = "Centerstage domain model: entities, validation, navigation-independent rules (no I/O)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[dependencies]
+serde.workspace = true
+uuid.workspace = true
+schemars = { workspace = true, optional = true }
+
+# Browser builds (cs-live as WebAssembly, ADR-0015): new v7 IDs need the browser's
+# crypto.getRandomValues as randomness source.
+[target.'cfg(all(target_arch = "wasm32", target_os = "unknown"))'.dependencies]
+uuid = { workspace = true, features = ["js"] }
+
+[features]
+# `JsonSchema` impls for every serialized type (used by `cs-schema-export`, M1.3).
+json-schema = ["dep:schemars"]
+
+[dev-dependencies]
+serde_json.workspace = true
+
+[lints]
+workspace = true

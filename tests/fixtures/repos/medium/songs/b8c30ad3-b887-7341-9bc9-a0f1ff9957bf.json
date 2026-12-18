@@ -1,0 +1,24 @@
+{
+  "artist": null,
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "bpm": 64,
+  "default_arrangement_id": "ecd1617f-9418-7e25-9418-30f25f26afe6",
+  "duration_s": null,
+  "extra": {
+    "capo": "5",
+    "source": "fixture gen"
+  },
+  "id": "b8c30ad3-b887-7341-9bc9-a0f1ff9957bf",
+  "key": {
+    "mode": "minor",
+    "tonic": "B"
+  },
+  "notes": null,
+  "schema": "song/1",
+  "tags": [
+    "rock",
+    "fast"
+  ],
+  "time_signature": "12/8",
+  "title": "Synthetic Song Mirovask Palundro Mirovask Trelanka Ostavine Solvarin Solvarin Ostavine Mirovask Mirovask Mirovask Ostavine Mirovask Ostavine Ostavine Palundro Ostavine Solvarin Solvarin Palundro lorav"
+}

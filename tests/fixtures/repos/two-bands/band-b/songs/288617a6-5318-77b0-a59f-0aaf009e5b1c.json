@@ -1,0 +1,15 @@
+{
+  "artist": null,
+  "band_id": "03f2a250-074a-7ddd-b8d2-dd2e450f138e",
+  "bpm": 71,
+  "default_arrangement_id": "3f0fbe62-ec6f-7269-b45f-e0a6b5ae25aa",
+  "duration_s": null,
+  "extra": {},
+  "id": "288617a6-5318-77b0-a59f-0aaf009e5b1c",
+  "key": null,
+  "notes": "Quorl jarvo ovaskerin.\nLu navuska dral lu.",
+  "schema": "song/1",
+  "tags": [],
+  "time_signature": "4/4",
+  "title": "Synthetic Song 3"
+}

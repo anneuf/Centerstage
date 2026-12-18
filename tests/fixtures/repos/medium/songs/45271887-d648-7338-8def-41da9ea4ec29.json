@@ -1,0 +1,22 @@
+{
+  "artist": null,
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "bpm": 166,
+  "default_arrangement_id": "69476746-23cb-740a-b5e9-049fe547be44",
+  "duration_s": null,
+  "extra": {},
+  "id": "45271887-d648-7338-8def-41da9ea4ec29",
+  "key": {
+    "mode": "minor",
+    "tonic": "G#"
+  },
+  "notes": null,
+  "schema": "song/1",
+  "tags": [
+    "slow",
+    "medley",
+    "ballad"
+  ],
+  "time_signature": "2/2",
+  "title": "Rao"
+}

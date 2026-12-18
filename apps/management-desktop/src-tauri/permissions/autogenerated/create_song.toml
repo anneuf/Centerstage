@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-create-song"
+description = "Enables the create_song command without any pre-configured scope."
+commands.allow = ["create_song"]
+
+[[permission]]
+identifier = "deny-create-song"
+description = "Denies the create_song command without any pre-configured scope."
+commands.deny = ["create_song"]

@@ -1,0 +1,101 @@
+{
+  "arrangement_id": "a07e3964-f36a-7b9e-84fb-42785dc33df6",
+  "band_id": "03f2a250-074a-7ddd-b8d2-dd2e450f138e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "zarito ovaskerin osku ve tukam lumitrova",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "velosa zun lumerin",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "zarito pelu trelanka",
+                "voice": null
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      },
+      {
+        "lines": [
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": true,
+                "text": "trelanka mintu ",
+                "voice": "voice-4"
+              },
+              {
+                "bold": false,
+                "text": "tav nup",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": []
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "vindoro ",
+                "voice": "voice-1-2"
+              },
+              {
+                "bold": false,
+                "text": "lumitrova ",
+                "voice": "voice-8"
+              },
+              {
+                "bold": false,
+                "text": "lor",
+                "voice": "voice-2"
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "127d3a2a-c5f5-74eb-a1f3-244c55a48823",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 36,
+    "line_height_px": null
+  }
+}

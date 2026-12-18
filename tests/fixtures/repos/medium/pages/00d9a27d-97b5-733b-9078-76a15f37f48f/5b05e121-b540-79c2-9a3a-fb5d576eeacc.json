@@ -1,0 +1,169 @@
+{
+  "arrangement_id": "00d9a27d-97b5-733b-9078-76a15f37f48f",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "trelanka brano vemo pelu ",
+                "voice": "voice-7"
+              },
+              {
+                "bold": true,
+                "text": "pelu nup",
+                "voice": "voice-4"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "E7#9"
+              },
+              {
+                "at": 11,
+                "symbol": "Ab"
+              },
+              {
+                "at": 23,
+                "symbol": "C"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "osku lorav tav ",
+                "voice": "voice-5"
+              },
+              {
+                "bold": false,
+                "text": "telmora ovaskerin",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "ve orvane mintu trelanka qim zun ",
+                "voice": null
+              },
+              {
+                "bold": true,
+                "text": "vemo",
+                "voice": "voice-8"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "lu tav orbelin orbelin kel dral",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": []
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "C"
+              },
+              {
+                "at": 5,
+                "symbol": "Ebmaj7"
+              },
+              {
+                "at": 13,
+                "symbol": "Cadd9"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "pelu vindoro ",
+                "voice": "voice-6"
+              },
+              {
+                "bold": true,
+                "text": "ri ka",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Ab"
+              },
+              {
+                "at": 5,
+                "symbol": "N.C."
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "vemo lumitrova",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Ebmaj7"
+              },
+              {
+                "at": 14,
+                "symbol": "F"
+              },
+              {
+                "at": 17,
+                "symbol": "F#"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "melvok kibalo ve ve",
+                "voice": "voice-8"
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "5b05e121-b540-79c2-9a3a-fb5d576eeacc",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

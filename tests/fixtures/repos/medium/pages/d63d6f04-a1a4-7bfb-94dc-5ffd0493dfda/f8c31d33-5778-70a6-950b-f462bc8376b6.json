@@ -1,0 +1,200 @@
+{
+  "arrangement_id": "d63d6f04-a1a4-7bfb-94dc-5ffd0493dfda",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": true,
+                "text": "palundro ",
+                "voice": "voice-8"
+              },
+              {
+                "bold": false,
+                "text": "navuska pelu ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "ovaskerin kel",
+                "voice": "voice-2"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "C#m"
+              },
+              {
+                "at": 17,
+                "symbol": "F"
+              },
+              {
+                "at": 33,
+                "symbol": "C"
+              }
+            ],
+            "spans": [
+              {
+                "bold": true,
+                "text": "rao nup palundro melvok palundro trelanka",
+                "voice": "voice-5"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "nilox ",
+                "voice": "voice-6"
+              },
+              {
+                "bold": false,
+                "text": "palundro lumerin ka",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Bbm"
+              },
+              {
+                "at": 8,
+                "symbol": "Gm7"
+              },
+              {
+                "at": 15,
+                "symbol": "Am"
+              },
+              {
+                "at": 21,
+                "symbol": "Gm7"
+              }
+            ],
+            "spans": [
+              {
+                "bold": true,
+                "text": "orbelin lor ",
+                "voice": "voice-8"
+              },
+              {
+                "bold": true,
+                "text": "ka ",
+                "voice": "voice-2"
+              },
+              {
+                "bold": false,
+                "text": "brano zendorima",
+                "voice": "voice-5"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "solvarin sundra navuska rao",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": []
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": true,
+                "text": "mo ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "brano zo ",
+                "voice": "voice-4"
+              },
+              {
+                "bold": false,
+                "text": "karvelino vindoro lu",
+                "voice": "voice-6"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": true,
+                "text": "zo osku palundro ",
+                "voice": null
+              },
+              {
+                "bold": true,
+                "text": "navuska mib",
+                "voice": "voice-1-2"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Ab"
+              },
+              {
+                "at": 20,
+                "symbol": "Ab"
+              }
+            ],
+            "spans": [
+              {
+                "bold": true,
+                "text": "pelu solvarin nilox ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "karvelino ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "lumitrova",
+                "voice": "voice-1-2"
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "f8c31d33-5778-70a6-950b-f462bc8376b6",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "artist": null,
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "bpm": null,
+  "default_arrangement_id": "aff2938f-ac18-7224-b774-8ac04ad0cbd7",
+  "duration_s": 389,
+  "extra": {},
+  "id": "30e1d676-987b-7a6c-b28e-8dc793432362",
+  "key": {
+    "mode": "major",
+    "tonic": "Ab"
+  },
+  "notes": null,
+  "schema": "song/1",
+  "tags": [
+    "acoustic",
+    "opener"
+  ],
+  "time_signature": "4/4",
+  "title": "Ve"
+}

@@ -1,0 +1,12 @@
+{
+  "active": true,
+  "band_id": "03f2a250-074a-7ddd-b8d2-dd2e450f138e",
+  "display_name": "Member Melvok",
+  "id": "12b15ae4-e3f8-70cb-9928-36490efc3468",
+  "instruments": [
+    "Saxophone",
+    "Bass"
+  ],
+  "role": "admin",
+  "schema": "member/1"
+}

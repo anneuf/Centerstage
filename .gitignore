@@ -1,0 +1,92 @@
+# ---- Rust
+target/
+**/*.rs.bk
+
+# ---- Node / TypeScript
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+*.tsbuildinfo
+npm-debug.log*
+.pnpm-store/
+
+# ---- Tauri / platform artifacts
+**/src-tauri/target/
+**/src-tauri/gen/schemas/
+*.dmg
+*.app/
+*.app.tar.gz
+*.msi
+*.exe
+*.AppImage
+*.deb
+*.rpm
+*.apk
+*.aab
+*.ipa
+*.sig
+
+# ---- SQLite databases and sidecars (real data never in this repo)
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*-journal
+*-wal
+*-shm
+# synthetic fixtures may be tracked explicitly
+!tests/fixtures/**/*.sqlite3
+
+# ---- Runtime data (band data lives in separate data repositories)
+data/
+runtime/
+band-data/
+*.cs-session
+state/
+
+# ---- Legacy material (reference only, see docs/development/legacy-sources.md)
+legacy/
+
+# ---- Test output and recordings
+test-results/
+playwright-report/
+*.webm
+*.mp4
+*.trace.zip
+
+# ---- Secrets
+.env
+.env.*
+*.pem
+*.key
+*.p8
+*.p12
+*token*.txt
+credentials/
+
+# ---- Editor / OS
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+Thumbs.db
+.DS_Store
+*.log
+
+# ---- Claude Code (personal settings, worktrees)
+.claude/settings.local.json
+.claude/worktrees/
+
+# Local credentials
+credentials.txt
+credentials/
+
+# ---- @cs/renderer visual test output (screenshots, diffs; RESULTS.md is committed)
+packages/renderer/visual/out/
+
+# ---- @cs/stage-view visual test output (screenshots, diffs; RESULTS.md is committed)
+apps/stage-view/visual/out/

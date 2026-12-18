@@ -1,0 +1,24 @@
+{
+  "artist": null,
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "bpm": 77,
+  "default_arrangement_id": "6c4bd1d6-ffa8-7ec4-b6bf-482b78ac1789",
+  "duration_s": 392,
+  "extra": {
+    "capo": "4"
+  },
+  "id": "713f5ba9-cf44-7b1c-bbb9-1fc547fc6724",
+  "key": {
+    "mode": "major",
+    "tonic": "B"
+  },
+  "notes": "Kel vindoro lumerin qim.",
+  "schema": "song/1",
+  "tags": [
+    "ballad",
+    "slow",
+    "medley"
+  ],
+  "time_signature": "5/4",
+  "title": "Ostavine"
+}

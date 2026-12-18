@@ -1,0 +1,20 @@
+[package]
+name = "cs-schema-export"
+description = "Exports the JSON Schemas of the cs-domain record types into packages/contracts/schema (M1.3, ADR-0004)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[dependencies]
+cs-domain = { path = "../cs-domain", features = ["json-schema"] }
+schemars.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+jsonschema.workspace = true
+serde.workspace = true
+
+[lints]
+workspace = true

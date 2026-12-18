@@ -1,0 +1,120 @@
+{
+  "arrangement_id": "3f0fbe62-ec6f-7269-b45f-e0a6b5ae25aa",
+  "band_id": "03f2a250-074a-7ddd-b8d2-dd2e450f138e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "G/B"
+              },
+              {
+                "at": 13,
+                "symbol": "F#m7"
+              },
+              {
+                "at": 23,
+                "symbol": "D"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "osku vindoro ovaskerin brano",
+                "voice": "voice-1-2"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": true,
+                "text": "kel dral kibalo quorl ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "zarito karvelino",
+                "voice": "voice-7"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "E"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "kibalo mintu sundra",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": []
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "G/B"
+              },
+              {
+                "at": 8,
+                "symbol": "F#m7"
+              },
+              {
+                "at": 17,
+                "symbol": "E7#9"
+              },
+              {
+                "at": 24,
+                "symbol": "H7"
+              },
+              {
+                "at": 27,
+                "symbol": "C#m"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "büliran ri velis quorin ve vemo ",
+                "voice": "voice-1-2"
+              },
+              {
+                "bold": false,
+                "text": "täsemo",
+                "voice": "voice-5"
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "50bed8bd-861d-7b5a-8745-056fa9718445",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

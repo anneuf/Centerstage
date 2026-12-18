@@ -1,0 +1,17 @@
+{
+  "artist": null,
+  "band_id": "058d32d5-45df-746a-a3aa-2d9b8104d0c4",
+  "bpm": null,
+  "default_arrangement_id": "2e2d2fdc-21cb-72ad-bb42-7afa3263beb4",
+  "duration_s": 372,
+  "extra": {},
+  "id": "5dca85f6-e1be-78ea-9761-9533622f9e42",
+  "key": null,
+  "notes": null,
+  "schema": "song/1",
+  "tags": [
+    "opener"
+  ],
+  "time_signature": "2/2",
+  "title": "Qim Lu"
+}

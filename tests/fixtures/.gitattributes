@@ -1,0 +1,7 @@
+# Generated fixtures are byte-exact (drift-checked by `cs-fixture-gen check`): Git must never
+# convert their line endings. The nested band-repository .gitattributes additionally pin
+# *.json to eol=lf.
+repos/** -text
+text-import/** -text
+*.pdf binary
+*.png binary

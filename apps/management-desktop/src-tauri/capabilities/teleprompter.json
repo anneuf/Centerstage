@@ -1,0 +1,20 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "teleprompter",
+  "description": "The teleprompter window (M3.7c) may call only the teleprompter commands it needs and read the band's show list (to open a show). No core, plugin, filesystem, shell, HTTP or opener permissions.",
+  "local": true,
+  "windows": ["teleprompter"],
+  "permissions": [
+    "allow-show-list",
+    "allow-teleprompter-state",
+    "allow-teleprompter-open",
+    "allow-teleprompter-apply",
+    "allow-teleprompter-snapshot",
+    "allow-teleprompter-asset-bytes",
+    "allow-teleprompter-check",
+    "allow-teleprompter-reload",
+    "allow-teleprompter-close",
+    "allow-teleprompter-fullscreen",
+    "allow-teleprompter-personal-layer"
+  ]
+}

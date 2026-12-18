@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-set-list"
+description = "Enables the set_list command without any pre-configured scope."
+commands.allow = ["set_list"]
+
+[[permission]]
+identifier = "deny-set-list"
+description = "Denies the set_list command without any pre-configured scope."
+commands.deny = ["set_list"]

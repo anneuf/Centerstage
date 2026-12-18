@@ -1,0 +1,21 @@
+{
+  "artist": "Synthetic Artist 6",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "bpm": 115,
+  "default_arrangement_id": "f1276fcb-3962-7571-b8ab-16a34b42f935",
+  "duration_s": null,
+  "extra": {},
+  "id": "0c1f654d-e07b-7558-a7b2-63b75125e802",
+  "key": {
+    "mode": "minor",
+    "tonic": "F#"
+  },
+  "notes": "Krötavi מינטו 🎶\nمينتو täsemo",
+  "schema": "song/1",
+  "tags": [
+    "ballad",
+    "acoustic"
+  ],
+  "time_signature": "4/4",
+  "title": "🎸 Mößalin drußel-ölmira לורב \"Trelanka\" \\ لوراف"
+}

@@ -1,0 +1,124 @@
+{
+  "arrangement_id": "5f5e7137-0e7e-7269-9f0e-fad242212ce8",
+  "band_id": "d0f2f872-0818-77f1-9455-79a303f627ce",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "elements": [
+          {
+            "h": 300,
+            "kind": {
+              "lines": [
+                {
+                  "chords": [
+                    {
+                      "at": 0,
+                      "symbol": "C#m"
+                    },
+                    {
+                      "at": 4,
+                      "symbol": "Em"
+                    }
+                  ],
+                  "spans": [
+                    {
+                      "bold": true,
+                      "text": "qim zendorima",
+                      "voice": "voice-5"
+                    }
+                  ]
+                },
+                {
+                  "chords": [
+                    {
+                      "at": 0,
+                      "symbol": "D"
+                    },
+                    {
+                      "at": 13,
+                      "symbol": "C#m"
+                    }
+                  ],
+                  "spans": [
+                    {
+                      "bold": false,
+                      "text": "kisu krötavi vindoro",
+                      "voice": null
+                    }
+                  ]
+                },
+                {
+                  "chords": [
+                    {
+                      "at": 0,
+                      "symbol": "F#"
+                    },
+                    {
+                      "at": 3,
+                      "symbol": "C/E"
+                    }
+                  ],
+                  "spans": [
+                    {
+                      "bold": false,
+                      "text": "zo nirb zarito quorin mintu",
+                      "voice": null
+                    }
+                  ]
+                }
+              ],
+              "type": "text_box"
+            },
+            "w": 900,
+            "x": 40,
+            "y": 40,
+            "z": 2
+          },
+          {
+            "h": 400,
+            "kind": {
+              "asset": "c6ef8d5735af262aef051fd5b231b2a4cf43a2871574ffb2fa9692f6dafcd8d0",
+              "fit": "page",
+              "pdf_pages": [
+                1
+              ],
+              "rotation": 270,
+              "type": "pdf_view",
+              "zoom_percent": 25
+            },
+            "w": 500,
+            "x": 1000,
+            "y": 680,
+            "z": 1
+          },
+          {
+            "h": 400,
+            "kind": {
+              "asset": "d1ea6b169b5faafecb22f47bdf92505580f3c6c7dffa6c4d737df7fc94339d7d",
+              "type": "image"
+            },
+            "w": 400,
+            "x": 1000,
+            "y": 40,
+            "z": -1
+          }
+        ],
+        "type": "canvas"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "29a4eec8-1a57-7058-859f-85f6aed3e727",
+  "layout": "canvas",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

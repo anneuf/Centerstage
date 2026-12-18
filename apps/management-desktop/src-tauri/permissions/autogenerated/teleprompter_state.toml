@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-teleprompter-state"
+description = "Enables the teleprompter_state command without any pre-configured scope."
+commands.allow = ["teleprompter_state"]
+
+[[permission]]
+identifier = "deny-teleprompter-state"
+description = "Denies the teleprompter_state command without any pre-configured scope."
+commands.deny = ["teleprompter_state"]

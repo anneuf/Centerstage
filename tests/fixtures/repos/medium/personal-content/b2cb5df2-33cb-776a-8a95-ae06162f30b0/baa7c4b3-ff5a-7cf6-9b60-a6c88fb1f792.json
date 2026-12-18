@@ -1,0 +1,23 @@
+{
+  "arrangement_id": "4d2d3d3c-cec8-70e3-b090-b957e5c07643",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "body": {
+    "content": {
+      "asset": "0d55cde203cc03a92cfe9a4f904aaf1bcf14306d6fc64ea208c47e8fc2a105d1",
+      "fit": "width",
+      "pdf_pages": [
+        1
+      ],
+      "rotation": 0,
+      "zoom_percent": 100
+    },
+    "type": "pdf_view"
+  },
+  "id": "baa7c4b3-ff5a-7cf6-9b60-a6c88fb1f792",
+  "member_id": "b2cb5df2-33cb-776a-8a95-ae06162f30b0",
+  "schema": "personal-content/1",
+  "scope": {
+    "page_id": "f290cc7a-9877-7d26-abac-4ed3f6ba64a7",
+    "type": "page"
+  }
+}

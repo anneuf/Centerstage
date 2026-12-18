@@ -1,0 +1,199 @@
+{
+  "arrangement_id": "28b6ff04-adf0-7c84-a1a9-73260dc8971d",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "A"
+              },
+              {
+                "at": 9,
+                "symbol": "Bbm"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "لوراف ",
+                "voice": "voice-2"
+              },
+              {
+                "bold": true,
+                "text": "mo lumerin mirovask",
+                "voice": "voice-6"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "G/B"
+              },
+              {
+                "at": 12,
+                "symbol": "D"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "krötavi qim mirovask kibalo",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Em"
+              },
+              {
+                "at": 10,
+                "symbol": "C"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "änsulo zo orbelin lumerin vemo",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "C"
+              },
+              {
+                "at": 7,
+                "symbol": "C#m"
+              },
+              {
+                "at": 11,
+                "symbol": "Gm7"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "qim mo qim mo lorav kisu ",
+                "voice": "voice-5"
+              },
+              {
+                "bold": true,
+                "text": "dral ka ",
+                "voice": "voice-4"
+              },
+              {
+                "bold": false,
+                "text": "mib",
+                "voice": "voice-8"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": []
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Ab"
+              },
+              {
+                "at": 16,
+                "symbol": "Bb"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "lumitrova quorl drußel ",
+                "voice": "voice-7"
+              },
+              {
+                "bold": false,
+                "text": "✨ ",
+                "voice": "voice-2"
+              },
+              {
+                "bold": false,
+                "text": "לורב",
+                "voice": "voice-1"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "telmora tukam ",
+                "voice": null
+              },
+              {
+                "bold": true,
+                "text": "trelanka",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Ab"
+              },
+              {
+                "at": 8,
+                "symbol": "F#m7"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "tav lor kel jarvo",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "tukam solvarin velis lorav",
+                "voice": null
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "3c5876d5-de43-781b-8644-d8de3c5c8af3",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 50,
+    "line_height_px": null
+  }
+}

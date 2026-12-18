@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-unreferenced-assets"
+description = "Enables the unreferenced_assets command without any pre-configured scope."
+commands.allow = ["unreferenced_assets"]
+
+[[permission]]
+identifier = "deny-unreferenced-assets"
+description = "Denies the unreferenced_assets command without any pre-configured scope."
+commands.deny = ["unreferenced_assets"]

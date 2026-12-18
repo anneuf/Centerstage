@@ -1,0 +1,28 @@
+[package]
+name = "cs-fixture-gen"
+description = "Deterministic synthetic fixture generator (bands, songs, pages, sets, shows, members, personal content, PDFs) for tests (M1.6)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "cs-fixture-gen"
+path = "src/main.rs"
+
+[dependencies]
+cs-domain = { path = "../../crates/cs-domain" }
+cs-repo-format = { path = "../../crates/cs-repo-format" }
+cs-store = { path = "../../crates/cs-store" }
+uuid.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
+tempfile.workspace = true
+
+[lints]
+workspace = true

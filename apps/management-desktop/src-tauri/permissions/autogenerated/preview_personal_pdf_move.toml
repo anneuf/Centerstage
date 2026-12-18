@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-preview-personal-pdf-move"
+description = "Enables the preview_personal_pdf_move command without any pre-configured scope."
+commands.allow = ["preview_personal_pdf_move"]
+
+[[permission]]
+identifier = "deny-preview-personal-pdf-move"
+description = "Denies the preview_personal_pdf_move command without any pre-configured scope."
+commands.deny = ["preview_personal_pdf_move"]

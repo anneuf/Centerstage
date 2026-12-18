@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-remove-show-set"
+description = "Enables the remove_show_set command without any pre-configured scope."
+commands.allow = ["remove_show_set"]
+
+[[permission]]
+identifier = "deny-remove-show-set"
+description = "Denies the remove_show_set command without any pre-configured scope."
+commands.deny = ["remove_show_set"]

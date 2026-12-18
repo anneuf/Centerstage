@@ -1,0 +1,84 @@
+{
+  "arrangement_id": "29940693-583e-727e-82b6-01a274aebffe",
+  "band_id": "058d32d5-45df-746a-a3aa-2d9b8104d0c4",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Gm7"
+              },
+              {
+                "at": 19,
+                "symbol": "Em"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "zo jarvo ovaskerin mirovask vemo",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "A"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "osku zendorima solvarin karvelino",
+                "voice": "voice-5"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Cadd9"
+              },
+              {
+                "at": 9,
+                "symbol": "Bb"
+              },
+              {
+                "at": 25,
+                "symbol": "C#m"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "solvarin zendorima brano zarn",
+                "voice": "voice-6"
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "cbb91d5c-f84c-73f5-9f82-f5eab2f5e202",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

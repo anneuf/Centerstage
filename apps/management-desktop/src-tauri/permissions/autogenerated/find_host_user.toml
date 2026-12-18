@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-find-host-user"
+description = "Enables the find_host_user command without any pre-configured scope."
+commands.allow = ["find_host_user"]
+
+[[permission]]
+identifier = "deny-find-host-user"
+description = "Denies the find_host_user command without any pre-configured scope."
+commands.deny = ["find_host_user"]

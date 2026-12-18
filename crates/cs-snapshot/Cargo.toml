@@ -1,0 +1,23 @@
+[package]
+name = "cs-snapshot"
+description = "Show snapshot `cs-snapshot v1` (ADR-0015): immutable, content-addressed show document + per-member personal layer; pure, no I/O; native and wasm32"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[dependencies]
+cs-domain = { path = "../cs-domain" }
+cs-live = { path = "../cs-live" }
+# Canonical JSON + SHA-256 (shared with the band repository format; builds for wasm32).
+cs-repo-format = { path = "../cs-repo-format" }
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+cs-fixture-gen = { path = "../../tests/fixture-gen" }
+uuid.workspace = true
+
+[lints]
+workspace = true

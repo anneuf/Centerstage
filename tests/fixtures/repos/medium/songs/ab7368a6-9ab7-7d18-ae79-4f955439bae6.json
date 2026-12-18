@@ -1,0 +1,20 @@
+{
+  "artist": "Synthetic Artist 9",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "bpm": 145,
+  "default_arrangement_id": "bfcfd0ea-9c03-7579-81ce-5983461876a8",
+  "duration_s": 138,
+  "extra": {},
+  "id": "ab7368a6-9ab7-7d18-ae79-4f955439bae6",
+  "key": {
+    "mode": "major",
+    "tonic": "D"
+  },
+  "notes": "Ovaskerin trelanka zun orbelin telmora zarn.",
+  "schema": "song/1",
+  "tags": [
+    "ballad"
+  ],
+  "time_signature": "12/8",
+  "title": "Zendorima"
+}

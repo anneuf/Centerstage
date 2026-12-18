@@ -1,0 +1,17 @@
+{
+  "artist": "",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "bpm": 77,
+  "default_arrangement_id": "3f2fdeb6-4e29-7239-9b75-e305d21a19cd",
+  "duration_s": null,
+  "extra": {},
+  "id": "8d1e096f-c731-7d39-a28f-8a25cbbdd992",
+  "key": null,
+  "notes": null,
+  "schema": "song/1",
+  "tags": [
+    "acoustic"
+  ],
+  "time_signature": "5/4",
+  "title": "O"
+}

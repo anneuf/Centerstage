@@ -1,0 +1,154 @@
+{
+  "arrangement_id": "ddc95297-f9a6-7d36-9e03-45bb99e13d0f",
+  "band_id": "d0f2f872-0818-77f1-9455-79a303f627ce",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "mintu nirb lumitrova",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": true,
+                "text": "lumerin lor karvelino ve lumerin tav kel",
+                "voice": "voice-6"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "C/E"
+              },
+              {
+                "at": 13,
+                "symbol": "Bbm"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "vindoro ",
+                "voice": null
+              },
+              {
+                "bold": true,
+                "text": "dral ",
+                "voice": "voice-2"
+              },
+              {
+                "bold": false,
+                "text": "jarvo",
+                "voice": "voice-8"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": []
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "F#"
+              },
+              {
+                "at": 8,
+                "symbol": "Dm"
+              },
+              {
+                "at": 15,
+                "symbol": "N.C."
+              },
+              {
+                "at": 22,
+                "symbol": "Ab"
+              },
+              {
+                "at": 28,
+                "symbol": "G/B"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "ri ",
+                "voice": null
+              },
+              {
+                "bold": true,
+                "text": "zarn quorin orvane jarvo kisu vindoro nilox",
+                "voice": "voice-6"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": true,
+                "text": "solvarin zarn kel ostavine",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Gm7"
+              },
+              {
+                "at": 12,
+                "symbol": "C#m"
+              },
+              {
+                "at": 16,
+                "symbol": "Cadd9"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "velosa dral nup ",
+                "voice": "voice-6"
+              },
+              {
+                "bold": false,
+                "text": "lumerin",
+                "voice": null
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "4444515e-69fb-7e1e-9517-3ea0508b074f",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 36,
+    "line_height_px": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "bpm_override": null,
+  "id": "97cf45dd-596a-7059-ae0a-1c3665fe692b",
+  "key_override": null,
+  "name": "Acoustic",
+  "notes": null,
+  "page_ids": [
+    "9a9d669f-c1fb-7ebf-8586-958e9cb11518"
+  ],
+  "schema": "arrangement/1",
+  "song_id": "b79383ff-18ea-77b1-b062-be593cd477e2"
+}

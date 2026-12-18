@@ -1,0 +1,127 @@
+{
+  "arrangement_id": "d55bd834-cd21-7c1e-be66-d56d671e8017",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "orbelin mib",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "D"
+              },
+              {
+                "at": 3,
+                "symbol": "Ab"
+              },
+              {
+                "at": 20,
+                "symbol": "F#"
+              }
+            ],
+            "spans": [
+              {
+                "bold": true,
+                "text": "mo ",
+                "voice": "voice-5"
+              },
+              {
+                "bold": true,
+                "text": "ostavine kastavo palundro ",
+                "voice": "voice-2"
+              },
+              {
+                "bold": false,
+                "text": "kel",
+                "voice": "voice-7"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "A"
+              },
+              {
+                "at": 27,
+                "symbol": "F#m7"
+              },
+              {
+                "at": 35,
+                "symbol": "E7#9"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "qim nirb ka orbelin ",
+                "voice": null
+              },
+              {
+                "bold": true,
+                "text": "melvok ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "orbelin kastavo",
+                "voice": "voice-4"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Bb"
+              },
+              {
+                "at": 13,
+                "symbol": "Gm7"
+              }
+            ],
+            "spans": [
+              {
+                "bold": true,
+                "text": "ri ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "ovaskerin tamelu",
+                "voice": null
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "a18ced4b-9136-73f2-9a24-518c4c2d0229",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

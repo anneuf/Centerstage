@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-list-bands"
+description = "Enables the list_bands command without any pre-configured scope."
+commands.allow = ["list_bands"]
+
+[[permission]]
+identifier = "deny-list-bands"
+description = "Denies the list_bands command without any pre-configured scope."
+commands.deny = ["list_bands"]

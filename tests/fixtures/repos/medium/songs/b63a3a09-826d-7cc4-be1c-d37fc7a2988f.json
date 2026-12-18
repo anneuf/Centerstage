@@ -1,0 +1,20 @@
+{
+  "artist": null,
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "bpm": 156,
+  "default_arrangement_id": "85a0d71b-521e-794e-a366-c32aa1795447",
+  "duration_s": 392,
+  "extra": {
+    "source": "fixture gen"
+  },
+  "id": "b63a3a09-826d-7cc4-be1c-d37fc7a2988f",
+  "key": {
+    "mode": "major",
+    "tonic": "B"
+  },
+  "notes": null,
+  "schema": "song/1",
+  "tags": [],
+  "time_signature": "12/8",
+  "title": "Pelu Karvelino Lumerin"
+}

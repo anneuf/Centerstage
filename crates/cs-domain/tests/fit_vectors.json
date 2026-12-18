@@ -1,0 +1,166 @@
+{
+  "description": "Shared text-width vectors (M2.4b): expected widths in canvas px under cs-domain ArimoMetrics (sum of Arimo advances x size / 2048, no kerning). Checked by cs-domain (metrics::tests) and measured in Chrome by packages/renderer/scripts/measure-vectors.mjs. flow_fit: expected check_fit result for one flow line at this font size on the default 1500x1080 canvas (usable width 1497 px).",
+  "vectors": [
+    {
+      "name": "ascii",
+      "font_size_px": 42,
+      "spans": [
+        {
+          "text": "The quick brown fox jumps over the lazy dog",
+          "bold": false
+        }
+      ],
+      "width_px": 831.079102
+    },
+    {
+      "name": "umlauts",
+      "font_size_px": 42,
+      "spans": [
+        {
+          "text": "Grüße aus Köln: Äpfel, Öl, Übermut, ÄÖÜ äöü",
+          "bold": false
+        }
+      ],
+      "width_px": 859.03125
+    },
+    {
+      "name": "sharp_s_and_punctuation",
+      "font_size_px": 42,
+      "spans": [
+        {
+          "text": "Straße! (Fuß?) – „Maß“ & ‚Spaß‘; a/b … 100 % [x] {y} #1 @ * + = <>",
+          "bold": false
+        }
+      ],
+      "width_px": 1261.148438
+    },
+    {
+      "name": "digits",
+      "font_size_px": 42,
+      "spans": [
+        {
+          "text": "0123456789 1:23 4.567,89 -12 +3",
+          "bold": false
+        }
+      ],
+      "width_px": 634.081055
+    },
+    {
+      "name": "kerning_pairs_regular",
+      "font_size_px": 42,
+      "spans": [
+        {
+          "text": "AVATAR Wave To Yoyo LT P. F, Ty",
+          "bold": false
+        }
+      ],
+      "width_px": 674.501953
+    },
+    {
+      "name": "kerning_pairs_bold",
+      "font_size_px": 42,
+      "spans": [
+        {
+          "text": "AVATAR Wave To Yoyo LT P. F, Ty",
+          "bold": true
+        }
+      ],
+      "width_px": 697.716797
+    },
+    {
+      "name": "mixed_spans",
+      "font_size_px": 42,
+      "spans": [
+        {
+          "text": "Refrain: ",
+          "bold": true
+        },
+        {
+          "text": "alle singen mit, ",
+          "bold": false
+        },
+        {
+          "text": "LAUT",
+          "bold": true
+        },
+        {
+          "text": " – ganz leise.",
+          "bold": false
+        }
+      ],
+      "width_px": 821.625
+    },
+    {
+      "name": "chord_labels_bold_33_6px",
+      "font_size_px": 33.6,
+      "spans": [
+        {
+          "text": "Cmaj7/G  F#m7b5  Bbsus4  D/F#  E7(b9)",
+          "bold": true
+        }
+      ],
+      "width_px": 634.85625
+    },
+    {
+      "name": "small_20px",
+      "font_size_px": 20,
+      "spans": [
+        {
+          "text": "Kleine Schrift: Ölfass, Maß, 42 €",
+          "bold": false
+        }
+      ],
+      "width_px": 286.777344
+    },
+    {
+      "name": "large_120px",
+      "font_size_px": 120,
+      "spans": [
+        {
+          "text": "Groß ",
+          "bold": true
+        },
+        {
+          "text": "Wörter",
+          "bold": false
+        }
+      ],
+      "width_px": 679.980469
+    },
+    {
+      "name": "greek_cyrillic_hebrew",
+      "font_size_px": 42,
+      "spans": [
+        {
+          "text": "Ελλάδα Привет שלום",
+          "bold": false
+        }
+      ],
+      "width_px": 399.512695
+    },
+    {
+      "name": "at_usable_width_64px",
+      "font_size_px": 64,
+      "spans": [
+        {
+          "text": "Über Straßen und Brücken ziehen rrrrrrrrrrrrrrrrrrrmm",
+          "bold": false
+        }
+      ],
+      "width_px": 1497,
+      "flow_fit": true
+    },
+    {
+      "name": "one_px_over_64px",
+      "font_size_px": 64,
+      "spans": [
+        {
+          "text": "Über Straßen und Brücken lllaaaaaaaaaaaaaaaaaaa",
+          "bold": false
+        }
+      ],
+      "width_px": 1498,
+      "flow_fit": false
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "arrangement_id": "ddc95297-f9a6-7d36-9e03-45bb99e13d0f",
+  "band_id": "d0f2f872-0818-77f1-9455-79a303f627ce",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "D"
+              },
+              {
+                "at": 9,
+                "symbol": "Ebmaj7"
+              }
+            ],
+            "spans": [
+              {
+                "bold": true,
+                "text": "brano mo ostavine ",
+                "voice": "choir"
+              },
+              {
+                "bold": false,
+                "text": "nirb",
+                "voice": "voice-7"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": true,
+                "text": "velis orbelin palundro tukam kastavo karvelino",
+                "voice": "voice-7"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "talo ovaskerin nup ",
+                "voice": "voice-4"
+              },
+              {
+                "bold": true,
+                "text": "karvelino ",
+                "voice": "voice-8"
+              },
+              {
+                "bold": false,
+                "text": "quorl kibalo",
+                "voice": "choir"
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "e109b67c-2c9b-7c15-8e7d-d097a85457b5",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000033",
+    "font_family": "Arimo",
+    "font_size_px": 36,
+    "line_height_px": null
+  }
+}

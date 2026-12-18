@@ -1,0 +1,14 @@
+{
+  "arrangement_id": "dddfaf22-cab4-772b-89ca-e986594e4175",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "body": {
+    "content": "{title: Velosa Sundra}\n{comment: Verse}\n[Am]melvok ovaskerin [G]lumitrova\nve [F]vemo [H7]orvane\n\n{soc}\n[C]melvok lumitrova\n{eoc}\n",
+    "type": "chordpro"
+  },
+  "id": "fc152ca8-fe1d-7d94-8323-a397cc3619b7",
+  "member_id": "e7050173-ce7a-7e5a-9181-d6e1eac701c5",
+  "schema": "personal-content/1",
+  "scope": {
+    "type": "song"
+  }
+}

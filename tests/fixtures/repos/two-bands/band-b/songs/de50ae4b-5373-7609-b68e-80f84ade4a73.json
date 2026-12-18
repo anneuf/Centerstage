@@ -1,0 +1,21 @@
+{
+  "artist": null,
+  "band_id": "03f2a250-074a-7ddd-b8d2-dd2e450f138e",
+  "bpm": 82,
+  "default_arrangement_id": "69093d8d-e0d7-7f38-a4e0-1dd66518e0b7",
+  "duration_s": 228,
+  "extra": {},
+  "id": "de50ae4b-5373-7609-b68e-80f84ade4a73",
+  "key": {
+    "mode": "major",
+    "tonic": "Eb"
+  },
+  "notes": null,
+  "schema": "song/1",
+  "tags": [
+    "opener",
+    "rock"
+  ],
+  "time_signature": null,
+  "title": "Solvarin Kisu"
+}

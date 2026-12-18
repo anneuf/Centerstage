@@ -1,0 +1,40 @@
+{
+  "band_id": "03f2a250-074a-7ddd-b8d2-dd2e450f138e",
+  "entries": [
+    {
+      "arrangement_id": null,
+      "bpm_override": null,
+      "id": "327268e5-a060-7826-bbfc-9ca5fdb88bb4",
+      "key_override": null,
+      "note": null,
+      "song_id": "e5eb3b4a-efed-7ce0-b05e-b99716b6fde8"
+    },
+    {
+      "arrangement_id": null,
+      "bpm_override": null,
+      "id": "dec7db24-728b-7174-bb61-28445e5ee896",
+      "key_override": null,
+      "note": null,
+      "song_id": "288617a6-5318-77b0-a59f-0aaf009e5b1c"
+    },
+    {
+      "arrangement_id": "69093d8d-e0d7-7f38-a4e0-1dd66518e0b7",
+      "bpm_override": null,
+      "id": "d387e7c1-dbb7-78bf-bf2c-3cd54617cc21",
+      "key_override": null,
+      "note": null,
+      "song_id": "de50ae4b-5373-7609-b68e-80f84ade4a73"
+    },
+    {
+      "arrangement_id": null,
+      "bpm_override": null,
+      "id": "d1c2dce9-f1dc-7d47-b0cd-cff43a1e3fb9",
+      "key_override": null,
+      "note": null,
+      "song_id": "77b56405-ca67-7995-ab98-e95db88d00b7"
+    }
+  ],
+  "id": "68a9c962-1fa3-7306-bdbf-20bb453606e6",
+  "name": "Set 1 Mirovask",
+  "schema": "set/1"
+}

@@ -1,0 +1,114 @@
+{
+  "arrangement_id": "6c4bd1d6-ffa8-7ec4-b6bf-482b78ac1789",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "C#m"
+              },
+              {
+                "at": 24,
+                "symbol": "F"
+              },
+              {
+                "at": 37,
+                "symbol": "F#m7"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "kisu qim mintu palundro zo ovaskerin ka",
+                "voice": "voice-4"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "E"
+              },
+              {
+                "at": 4,
+                "symbol": "F#"
+              },
+              {
+                "at": 9,
+                "symbol": "Ebmaj7"
+              },
+              {
+                "at": 19,
+                "symbol": "E"
+              },
+              {
+                "at": 27,
+                "symbol": "Hm"
+              },
+              {
+                "at": 40,
+                "symbol": "E7#9"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "qim ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "vemo zarn dral telmora tukam melvok qim",
+                "voice": "voice-7"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": true,
+                "text": "pelu ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "qim ",
+                "voice": "voice-4"
+              },
+              {
+                "bold": false,
+                "text": "quorl zun",
+                "voice": "voice-7"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": []
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "faa6e2de-d34a-7dd4-a0f6-0647f163a31b",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 36,
+    "line_height_px": null
+  }
+}

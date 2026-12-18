@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-band-settings"
+description = "Enables the band_settings command without any pre-configured scope."
+commands.allow = ["band_settings"]
+
+[[permission]]
+identifier = "deny-band-settings"
+description = "Denies the band_settings command without any pre-configured scope."
+commands.deny = ["band_settings"]

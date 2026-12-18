@@ -1,0 +1,99 @@
+{
+  "arrangement_id": "084b7738-dbae-7e34-bc67-df080607fb5e",
+  "band_id": "058d32d5-45df-746a-a3aa-2d9b8104d0c4",
+  "body": {
+    "content": {
+      "blocks": [
+        {
+          "lines": [
+            {
+              "chords": [],
+              "spans": [
+                {
+                  "bold": false,
+                  "text": "jarvo ",
+                  "voice": null
+                },
+                {
+                  "bold": true,
+                  "text": "ve ",
+                  "voice": null
+                },
+                {
+                  "bold": false,
+                  "text": "tav mößalin zendorima",
+                  "voice": "voice-8"
+                }
+              ]
+            },
+            {
+              "chords": [],
+              "spans": [
+                {
+                  "bold": true,
+                  "text": "velis mib מינטו mirovask ",
+                  "voice": "voice-1"
+                },
+                {
+                  "bold": false,
+                  "text": "tamelu kisu",
+                  "voice": "voice-7"
+                }
+              ]
+            },
+            {
+              "chords": [],
+              "spans": [
+                {
+                  "bold": false,
+                  "text": "vindoro sundra ",
+                  "voice": null
+                },
+                {
+                  "bold": false,
+                  "text": "tamelu ",
+                  "voice": "voice-2"
+                },
+                {
+                  "bold": false,
+                  "text": "lumerin",
+                  "voice": null
+                }
+              ]
+            },
+            {
+              "chords": [],
+              "spans": [
+                {
+                  "bold": true,
+                  "text": "קורין ",
+                  "voice": "voice-1-2"
+                },
+                {
+                  "bold": false,
+                  "text": "lumitrova ",
+                  "voice": null
+                },
+                {
+                  "bold": false,
+                  "text": "zendorima",
+                  "voice": "voice-2"
+                }
+              ]
+            }
+          ],
+          "type": "lyrics"
+        }
+      ],
+      "schema": "cs.page/1"
+    },
+    "type": "richtext"
+  },
+  "id": "d45399c5-cb32-7158-b7af-1151b0cdad9a",
+  "member_id": "e6d457c0-a9f8-744d-9912-7e3c61f1d1fa",
+  "schema": "personal-content/1",
+  "scope": {
+    "page_id": "1ee62f2e-dc38-7ba2-8977-1c9c90cfe239",
+    "type": "page"
+  }
+}

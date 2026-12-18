@@ -1,0 +1,18 @@
+{
+  "artist": null,
+  "band_id": "d0f2f872-0818-77f1-9455-79a303f627ce",
+  "bpm": 87,
+  "default_arrangement_id": "9ac3e7c5-3235-77fa-b8fb-e3f2136a0320",
+  "duration_s": null,
+  "extra": {},
+  "id": "ffe03c3d-cd7b-7f53-b722-2e667eea8312",
+  "key": null,
+  "notes": "Solvarin kel quorl.\nQim lumitrova vindoro lumerin ovaskerin vemo pelu mib.",
+  "schema": "song/1",
+  "tags": [
+    "ballad",
+    "encore"
+  ],
+  "time_signature": "6/8",
+  "title": "Zo Nirb Zarito"
+}

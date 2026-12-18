@@ -1,0 +1,20 @@
+{
+  "artist": "Synthetic Artist 9",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "bpm": 128,
+  "default_arrangement_id": "6c9608a0-2017-7e4c-8b82-60a498cdfdd0",
+  "duration_s": 238,
+  "extra": {
+    "capo": "3",
+    "source": "fixture gen"
+  },
+  "id": "930c0c3d-7591-7df4-af34-aaa9a382fb31",
+  "key": null,
+  "notes": null,
+  "schema": "song/1",
+  "tags": [
+    "ballad"
+  ],
+  "time_signature": null,
+  "title": "Synthetic Song 8 (arrangements)"
+}

@@ -1,0 +1,27 @@
+{
+  "band_id": "0193c3f0-0000-7000-8000-000000000001",
+  "entries": [
+    {
+      "arrangement_id": null,
+      "bpm_override": null,
+      "id": "0193c3f0-0000-7000-8000-000000000029",
+      "key_override": null,
+      "note": null,
+      "song_id": "0193c3f0-0000-7000-8000-00000000001e"
+    },
+    {
+      "arrangement_id": "0193c3f0-0000-7000-8000-000000000016",
+      "bpm_override": 120.25,
+      "id": "0193c3f0-0000-7000-8000-00000000002a",
+      "key_override": {
+        "mode": "major",
+        "tonic": "C"
+      },
+      "note": "slower ending",
+      "song_id": "0193c3f0-0000-7000-8000-00000000001f"
+    }
+  ],
+  "id": "0193c3f0-0000-7000-8000-000000000028",
+  "name": "Main Set",
+  "schema": "set/1"
+}

@@ -1,0 +1,130 @@
+{
+  "arrangement_id": "7bace562-0795-746e-bbe4-26f4832dd943",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "elements": [
+          {
+            "h": 300,
+            "kind": {
+              "lines": [
+                {
+                  "chords": [
+                    {
+                      "at": 0,
+                      "symbol": "Dm"
+                    }
+                  ],
+                  "spans": [
+                    {
+                      "bold": false,
+                      "text": "lu ",
+                      "voice": "voice-5"
+                    },
+                    {
+                      "bold": false,
+                      "text": "lorav ",
+                      "voice": "voice-1"
+                    },
+                    {
+                      "bold": false,
+                      "text": "lumitrova",
+                      "voice": "voice-5"
+                    }
+                  ]
+                },
+                {
+                  "chords": [
+                    {
+                      "at": 0,
+                      "symbol": "Gm7"
+                    },
+                    {
+                      "at": 19,
+                      "symbol": "G/B"
+                    }
+                  ],
+                  "spans": [
+                    {
+                      "bold": false,
+                      "text": "karvelino 🎸 mintu brano",
+                      "voice": "voice-4"
+                    }
+                  ]
+                },
+                {
+                  "chords": [
+                    {
+                      "at": 0,
+                      "symbol": "A"
+                    },
+                    {
+                      "at": 5,
+                      "symbol": "C/E"
+                    }
+                  ],
+                  "spans": [
+                    {
+                      "bold": false,
+                      "text": "nirb quorl trelanka",
+                      "voice": "voice-4"
+                    }
+                  ]
+                }
+              ],
+              "type": "text_box"
+            },
+            "w": 900,
+            "x": 40,
+            "y": 40,
+            "z": 2
+          },
+          {
+            "h": 400,
+            "kind": {
+              "asset": "c5828117089497e2bb298f355a542913ab875e60a77a6b11147068ca35960306",
+              "fit": "page",
+              "pdf_pages": [
+                1
+              ],
+              "rotation": 270,
+              "type": "pdf_view",
+              "zoom_percent": 25
+            },
+            "w": 500,
+            "x": 1000,
+            "y": 680,
+            "z": 1
+          },
+          {
+            "h": 400,
+            "kind": {
+              "asset": "c389e912ef0631724d982a0cbed8540303df34d0eed6950c53dabc103db3f992",
+              "type": "image"
+            },
+            "w": 400,
+            "x": 1000,
+            "y": 40,
+            "z": -1
+          }
+        ],
+        "type": "canvas"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "0fee71c2-62d9-78be-b58d-5e74217b0519",
+  "layout": "canvas",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

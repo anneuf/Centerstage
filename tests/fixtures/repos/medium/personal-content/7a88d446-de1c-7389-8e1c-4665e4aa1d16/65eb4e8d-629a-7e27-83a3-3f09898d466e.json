@@ -1,0 +1,101 @@
+{
+  "arrangement_id": "9d335ce7-16e0-724e-8c2d-dbaf61d62e69",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "body": {
+    "content": {
+      "blocks": [
+        {
+          "lines": [
+            {
+              "chords": [
+                {
+                  "at": 0,
+                  "symbol": "Ab"
+                },
+                {
+                  "at": 10,
+                  "symbol": "E7#9"
+                },
+                {
+                  "at": 17,
+                  "symbol": "F#"
+                },
+                {
+                  "at": 22,
+                  "symbol": "F#m7"
+                }
+              ],
+              "spans": [
+                {
+                  "bold": false,
+                  "text": "zendorima tav 🎸 vemo sundra",
+                  "voice": "voice-2"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "at": 0,
+                  "symbol": "F"
+                }
+              ],
+              "spans": [
+                {
+                  "bold": true,
+                  "text": "orvane ",
+                  "voice": "voice-4"
+                },
+                {
+                  "bold": true,
+                  "text": "ostavine",
+                  "voice": null
+                }
+              ]
+            },
+            {
+              "chords": [],
+              "spans": [
+                {
+                  "bold": false,
+                  "text": "pelu orbelin nup 🎶 lüvora navuska",
+                  "voice": null
+                }
+              ]
+            },
+            {
+              "chords": [],
+              "spans": [
+                {
+                  "bold": false,
+                  "text": "مينتو ",
+                  "voice": null
+                },
+                {
+                  "bold": true,
+                  "text": "rao zarito ",
+                  "voice": null
+                },
+                {
+                  "bold": false,
+                  "text": "osku",
+                  "voice": null
+                }
+              ]
+            }
+          ],
+          "type": "lyrics"
+        }
+      ],
+      "schema": "cs.page/1"
+    },
+    "type": "richtext"
+  },
+  "id": "65eb4e8d-629a-7e27-83a3-3f09898d466e",
+  "member_id": "7a88d446-de1c-7389-8e1c-4665e4aa1d16",
+  "schema": "personal-content/1",
+  "scope": {
+    "page_id": "20e40fc1-99bc-772b-bf70-7bedd85e4cfb",
+    "type": "page"
+  }
+}

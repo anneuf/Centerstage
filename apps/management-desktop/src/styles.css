@@ -1,0 +1,2869 @@
+/* Desktop shell styles (M3.1): large, legible type, high contrast (dark theme), visible focus.
+   System fonts only (no remote fonts; CSP font-src 'self'). */
+:root {
+  color-scheme: dark;
+  --bg: #121418;
+  --panel: #1c1f26;
+  --panel-2: #262a33;
+  --line: #3a3f4b;
+  --text: #f2f3f5;
+  --muted: #c3c7d0;
+  --accent: #ffb020;
+  --accent-text: #121418;
+  --focus: #6cb6ff;
+  --ok: #7ee2a8;
+  --error: #ff8a80;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Noto Sans",
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+  font-size: 18px;
+  line-height: 1.45;
+  background: var(--bg);
+  color: var(--text);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+button,
+select,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button,
+select {
+  min-height: 44px;
+  padding: 0.35rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel-2);
+  cursor: pointer;
+}
+
+button:disabled,
+select:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+button.primary {
+  background: var(--accent);
+  color: var(--accent-text);
+  border-color: var(--accent);
+  font-weight: 700;
+}
+
+button.large {
+  font-size: 1.2rem;
+  padding: 0.7rem 1.5rem;
+}
+
+input[type="search"] {
+  min-height: 44px;
+  min-width: 22rem;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--bg);
+}
+
+input::placeholder {
+  color: var(--muted);
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+  padding: 0.6rem 1.2rem;
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  font-weight: 800;
+  font-size: 1.25rem;
+  letter-spacing: 0.02em;
+}
+
+.band-switcher {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-right: auto;
+}
+
+.band-switcher select {
+  min-width: 12rem;
+  max-width: 22rem;
+}
+
+.topbar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.body {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.sidebar {
+  width: 14rem;
+  padding: 1rem 0.6rem;
+  background: var(--panel);
+  border-right: 1px solid var(--line);
+}
+
+.sidebar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.sidebar button {
+  width: 100%;
+  text-align: left;
+  border-color: transparent;
+  background: transparent;
+}
+
+.sidebar button[aria-current="page"] {
+  background: var(--panel-2);
+  border-color: var(--line);
+  border-left: 4px solid var(--accent);
+  font-weight: 700;
+}
+
+.content {
+  flex: 1;
+  overflow: auto;
+  padding: 1.2rem 2rem 2rem;
+}
+
+h1 {
+  font-size: 1.7rem;
+  margin: 0.2rem 0 1rem;
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin: 1.4rem 0 0.6rem;
+}
+
+.notice {
+  border: 1px solid var(--line);
+  border-left-width: 6px;
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  margin-bottom: 1rem;
+  background: var(--panel);
+}
+
+.notice p {
+  margin: 0.25rem 0;
+}
+
+.notice-success {
+  border-left-color: var(--ok);
+}
+
+.notice-error {
+  border-left-color: var(--error);
+}
+
+.notice-info {
+  border-left-color: var(--focus);
+}
+
+.empty {
+  max-width: 40rem;
+  margin: 3rem auto;
+  text-align: center;
+}
+
+.empty p {
+  color: var(--muted);
+  margin-bottom: 1.6rem;
+}
+
+.summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+  gap: 0.8rem;
+  margin: 0;
+}
+
+.summary-item {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+}
+
+.summary dt {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.summary dd {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.count {
+  color: var(--muted);
+}
+
+table.songs {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.songs th,
+.songs td {
+  text-align: left;
+  padding: 0.45rem 0.7rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.songs thead th {
+  color: var(--muted);
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+  background: var(--bg);
+}
+
+.songs tbody th {
+  font-weight: 600;
+}
+
+.songs .num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.field {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 1.2rem;
+}
+
+.facts dt {
+  color: var(--muted);
+  margin-top: 0.8rem;
+}
+
+.facts dd {
+  margin: 0.2rem 0 0;
+}
+
+.path {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, Menlo, monospace;
+  word-break: break-all;
+}
+
+/* Import preview (M3.2b). Status badges carry text, never colour alone; long French, Italian or
+   Spanish labels wrap instead of overflowing. */
+.import-preview {
+  max-width: 64rem;
+}
+
+.import-preview .intro {
+  color: var(--muted);
+  max-width: 52rem;
+}
+
+/* The heading takes the focus when the screen opens (for screen readers); it is not a control,
+   so it shows no focus ring. */
+.import-preview h1[tabindex="-1"]:focus {
+  outline: none;
+}
+
+.nothing h3 {
+  font-size: 1.05rem;
+  margin: 1rem 0 0;
+}
+
+.warnings,
+.other-items {
+  margin: 0.6rem 0;
+}
+
+/* Keeps the native disclosure triangle (display: list-item); padding gives a 44 px target. */
+.warnings summary,
+.other-items summary {
+  cursor: pointer;
+  padding: 0.55rem 0;
+  color: var(--muted);
+}
+
+.warnings ul,
+.other-items ul {
+  margin: 0.3rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.other-items li {
+  padding: 0.2rem 0;
+}
+
+.import-group {
+  margin-top: 1.4rem;
+  border-top: 1px solid var(--line);
+}
+
+.group-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 1rem;
+}
+
+.group-head h2 {
+  margin-bottom: 0.3rem;
+}
+
+.group-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0.4rem 0 0.6rem;
+}
+
+.import-items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.import-item {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.5rem 0.9rem;
+}
+
+.item-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.8rem;
+}
+
+.item-check {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 44px;
+  cursor: pointer;
+}
+
+.item-check input,
+.resolution input {
+  width: 1.3rem;
+  height: 1.3rem;
+  margin: 0;
+  accent-color: var(--accent);
+  flex: none;
+}
+
+.item-label {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.05rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.badge-new {
+  background: #17361f;
+  border-color: var(--ok);
+  color: var(--ok);
+}
+
+.badge-changed {
+  background: #3a2a0a;
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.badge-unchanged,
+.badge-local_only {
+  color: var(--muted);
+}
+
+.item-resolution {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+
+.item-resolution legend {
+  padding: 0.4rem 0;
+}
+
+.item-notes {
+  list-style: none;
+  margin: 0.2rem 0;
+  padding: 0;
+  color: var(--muted);
+}
+
+.item-hints {
+  border-left: 4px solid var(--focus);
+  padding-left: 0.7rem;
+  margin-top: 0.3rem;
+}
+
+.item-hints .item-notes {
+  color: var(--text);
+}
+
+.resolutions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1.4rem;
+  margin-top: 0.3rem;
+}
+
+.resolution {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  cursor: pointer;
+}
+
+.import-footer {
+  /* Flush with the window edge: the scroll container's 2rem padding is outside the sticky
+     area, so the footer reaches into it. */
+  position: sticky;
+  bottom: -2rem;
+  margin: 1.6rem -2rem -2rem;
+  padding: 0.8rem 2rem 1rem;
+  background: var(--panel);
+  border-top: 1px solid var(--line);
+}
+
+.import-footer p {
+  margin: 0 0 0.5rem;
+}
+
+.import-footer .hint {
+  color: var(--muted);
+}
+
+.footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.8rem;
+}
+
+.nothing {
+  margin-top: 1.4rem;
+}
+
+fieldset:disabled .resolution,
+.item-check:has(input:disabled) {
+  cursor: default;
+}
+
+/* Library editing (M3.2c). Labels sit above the inputs so long French, Italian or Spanish labels
+   wrap instead of squeezing the input; every control keeps the 44 px target and the focus ring. */
+input[type="text"],
+textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--bg);
+}
+
+textarea {
+  resize: vertical;
+  font: inherit;
+  color: inherit;
+}
+
+button.danger {
+  background: #4a1714;
+  border-color: var(--error);
+  color: #fff;
+}
+
+.link-button {
+  min-height: 44px;
+  padding: 0.2rem 0;
+  border: 0;
+  background: transparent;
+  color: var(--focus);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  text-align: left;
+  font-weight: inherit;
+}
+
+.songs .link-button {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1.2rem;
+}
+
+.section-head h2 {
+  margin-right: auto;
+}
+
+.hint,
+.intro,
+.field-hint,
+.form-state,
+.trash-when {
+  color: var(--muted);
+}
+
+.song-editor,
+.trash {
+  max-width: 64rem;
+}
+
+.song-editor h1[tabindex="-1"]:focus,
+.arrangement-form h3[tabindex="-1"]:focus {
+  outline: none;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+  gap: 0.9rem 1.2rem;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.form-field.wide {
+  grid-column: 1 / -1;
+}
+
+.form-field label {
+  font-weight: 600;
+}
+
+.form-field select {
+  width: 100%;
+}
+
+.required {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.field-hint {
+  font-size: 0.9rem;
+}
+
+.form-field.invalid input,
+.form-field.invalid textarea,
+.form-field.invalid select {
+  border: 2px solid var(--error);
+}
+
+.field-errors {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 0.6rem;
+  border-left: 4px solid var(--error);
+  color: var(--text);
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.form-state {
+  margin-right: auto;
+}
+
+/* The save bar stays reachable while the form scrolls (see .import-footer). */
+.sticky-actions {
+  position: sticky;
+  bottom: -2rem;
+  margin: 1.2rem -2rem -0.5rem;
+  padding: 0.8rem 2rem 1rem;
+  background: var(--panel);
+  border-top: 1px solid var(--line);
+  z-index: 1;
+}
+
+.stash,
+.extra {
+  margin: 1rem 0;
+  padding: 0.5rem 1rem 0.8rem;
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--focus);
+  border-radius: 6px;
+  background: var(--panel);
+}
+
+.stash h2 {
+  margin-top: 0.4rem;
+}
+
+.stash dl,
+.extra dl {
+  margin: 0;
+}
+
+.stash-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+  padding: 0.2rem 0;
+}
+
+.stash-row dt {
+  font-weight: 600;
+  min-width: 10rem;
+}
+
+.stash-row dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.extra summary {
+  cursor: pointer;
+  padding: 0.5rem 0;
+  color: var(--muted);
+}
+
+.arrangements {
+  margin-top: 2rem;
+  border-top: 1px solid var(--line);
+}
+
+.arrangement-list,
+.trash-list,
+.name-list {
+  list-style: none;
+  margin: 0.6rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.name-list {
+  gap: 0.2rem;
+  padding-left: 1rem;
+  list-style: disc;
+}
+
+.arrangement,
+.trash-item {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.5rem 0.9rem;
+}
+
+.arrangement-head,
+.trash-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.8rem;
+}
+
+.arrangement-name {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.arrangement-facts {
+  color: var(--muted);
+}
+
+.arrangement-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-left: auto;
+}
+
+.badge-default {
+  border-color: var(--focus);
+  color: var(--focus);
+}
+
+.arrangement-form {
+  margin: 0.8rem 0 0.4rem;
+  padding-top: 0.6rem;
+  border-top: 1px dashed var(--line);
+}
+
+.arrangements > .arrangement-form {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+  background: var(--panel);
+}
+
+.arrangement-form h3 {
+  font-size: 1.1rem;
+  margin: 0.2rem 0 0.4rem;
+}
+
+.trash-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+/* Notice with a button (Undo after an edit). */
+.notice-with-action {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 1rem;
+}
+
+.notice-lines {
+  flex: 1 1 18rem;
+}
+
+/* Modal dialogs (native <dialog> with showModal: focus trapped, Escape cancels). */
+dialog.modal {
+  max-width: min(40rem, calc(100vw - 2rem));
+  max-height: calc(100vh - 2rem);
+  overflow: auto;
+  padding: 1rem 1.4rem 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel);
+  color: var(--text);
+}
+
+dialog.modal::backdrop {
+  background: rgba(0, 0, 0, 0.65);
+}
+
+dialog.modal h2 {
+  margin-top: 0.2rem;
+  overflow-wrap: anywhere;
+}
+
+/* ------------------------------------------------------------------------------------------ */
+/* Pages (M3.3c): page list, page editor with the stage-scale lyrics editor, stage check. */
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.pages,
+/* Page editor (M3.3f): fills the content area; only .editor-scroll scrolls, so the toolbar,
+   the save status and the actions stay in view and the canvas fits small windows. */
+.content:has(> .page-editor) {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 0.6rem;
+}
+
+.page-editor {
+  max-width: 80rem;
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-editor > * {
+  flex: none;
+}
+
+/* One wrapping row: back link, title, song. */
+.page-editor-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.1rem 1rem;
+}
+
+.page-editor-head h1 {
+  font-size: 1.3rem;
+  margin: 0;
+}
+
+.page-editor-head .subtitle {
+  margin: 0;
+}
+
+.page-editor > .editor-scroll {
+  flex: 1 1 auto;
+  min-height: 6rem;
+  overflow: auto;
+  padding: 0.5rem 0.2rem 0.4rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.editor-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem 1rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.editor-footer .form-actions {
+  margin: 0 0 0 auto;
+  gap: 0.5rem;
+}
+
+.editor-footer button {
+  min-height: 40px;
+  padding: 0.2rem 0.75rem;
+}
+
+/* Compact toolbar (wraps; 34 px targets). */
+.page-editor .cs-editor-toolbar {
+  gap: 6px;
+}
+
+.page-editor .cs-editor-toolbar button {
+  min-height: 34px;
+  padding: 0.1rem 0.55rem;
+  font-size: 0.88rem;
+}
+
+/* Low windows (e.g. 900×600): the voices become one scrolling strip, bold and chord stay in
+   view; smaller action buttons. Keyboard focus scrolls a voice into view. */
+@media (max-height: 760px) {
+  .page-editor .cs-editor-toolbar {
+    flex-wrap: nowrap;
+  }
+
+  .page-editor .cs-editor-toolbar-voices {
+    flex: 0 1 auto;
+    min-width: 0;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding: 3px;
+  }
+
+  .page-editor .cs-editor-toolbar-voices button {
+    flex: none;
+  }
+
+  .editor-footer button {
+    min-height: 36px;
+    font-size: 0.9rem;
+  }
+}
+
+.pages h1[tabindex="-1"]:focus,
+.page-editor h1[tabindex="-1"]:focus {
+  outline: none;
+}
+
+.subtitle {
+  margin: -0.6rem 0 0.8rem;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.page-list {
+  list-style: none;
+  margin: 0.8rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.page-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 1rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+}
+
+.page-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem 0.8rem;
+  flex: 1 1 16rem;
+  min-width: 0;
+}
+
+.page-number {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.page-preview {
+  color: var(--muted);
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+
+.page-marks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  flex: 1 1 14rem;
+}
+
+.mark {
+  display: flex;
+  flex-direction: column;
+  padding: 0.1rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.mark-text {
+  font-weight: 600;
+}
+
+.mark-hint {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+/* Text marks, not colour alone: every mark has its own words. */
+.mark-fits {
+  border-color: var(--ok);
+  color: var(--ok);
+}
+
+.mark-doesNotFit,
+.mark-draftDoesNotFit,
+.mark-stale {
+  border-color: var(--error);
+  color: var(--error);
+}
+
+.mark-draft {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.page-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-left: auto;
+}
+
+.unlisted {
+  margin-top: 2rem;
+  border-top: 1px solid var(--line);
+}
+
+.editor-bar {
+  margin: 0.3rem 0 0.5rem;
+}
+
+.save-status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.8rem;
+  color: var(--muted);
+}
+
+.save-failed .save-text {
+  color: var(--error);
+  font-weight: 700;
+}
+
+.save-error {
+  flex-basis: 100%;
+  color: var(--error);
+  overflow-wrap: anywhere;
+}
+
+.editor-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+
+.editor-columns.comparing {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+}
+
+@media (max-width: 1100px) {
+  .editor-columns.comparing {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.column-title {
+  font-size: 1.05rem;
+  margin: 0.2rem 0 0.4rem;
+}
+
+/* The scaled stage canvas, clipped at the frame like the stage (no sideways scrolling).
+   `overflow: clip` (not hidden) cannot be scrolled by the caret either. A red edge marks
+   cut-off content (fit report: too wide / too tall). */
+.stage-canvas-box {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.canvas-frame {
+  position: relative;
+  width: fit-content;
+}
+
+.canvas-frame .cs-editor {
+  overflow: clip;
+  overflow-clip-margin: 1px;
+}
+
+.canvas-frame.clipped-right::after,
+.canvas-frame.clipped-bottom::before {
+  content: "";
+  position: absolute;
+  background: var(--error);
+  pointer-events: none;
+}
+
+.canvas-frame.clipped-right::after {
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 5px;
+}
+
+.canvas-frame.clipped-bottom::before {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 5px;
+}
+
+.clip-note {
+  margin: 0.3rem 0 0;
+  color: var(--error);
+  font-size: 0.9rem;
+}
+
+.fit-panel {
+  margin: 1rem 0;
+  padding: 0.3rem 1rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+}
+
+.fit-panel h2 {
+  margin-top: 0.4rem;
+}
+
+.fit-ok {
+  color: var(--ok);
+  font-weight: 700;
+}
+
+.fit-bad {
+  color: var(--error);
+  font-weight: 700;
+}
+
+.fit-problems {
+  margin: 0.2rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.stale-panel,
+.unfit-pages {
+  margin: 1rem 0;
+  padding: 0.3rem 1rem 0.8rem;
+  border: 1px solid var(--error);
+  border-left: 6px solid var(--error);
+  border-radius: 6px;
+  background: var(--panel);
+}
+
+.unfit-pages li {
+  overflow-wrap: anywhere;
+}
+
+/* Voice names in the band settings (M3.3g): swatch, label, name field, colour code. */
+.voices {
+  margin: 0.4rem 0 1.2rem;
+  padding: 0.4rem 1rem 0.9rem;
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.voices legend {
+  padding: 0 0.3rem;
+  font-weight: 700;
+}
+
+.voices > .field-hint {
+  margin: 0 0 0.8rem;
+}
+
+.voice-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.voice-row {
+  display: grid;
+  grid-template-columns: 1.6rem minmax(5.5rem, max-content) minmax(0, 24rem) auto;
+  align-items: center;
+  gap: 0.3rem 0.8rem;
+}
+
+.voice-row .field-errors {
+  grid-column: 3 / -1;
+}
+
+.voice-row input[aria-invalid="true"] {
+  border: 2px solid var(--error);
+}
+
+.voice-swatch {
+  width: 1.4rem;
+  height: 1.4rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+
+.voice-color {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 1100px) {
+  .voice-row {
+    grid-template-columns: 1.6rem minmax(0, 1fr);
+  }
+
+  .voice-row input,
+  .voice-row .voice-color,
+  .voice-row .field-errors {
+    grid-column: 2;
+  }
+}
+
+/* ------------------------------------------------------------------------------------------ */
+/* Text / ChordPro import (M3.3d) */
+
+.ti-facts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+}
+
+.ti-format {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ti-encoding {
+  margin: 0;
+  color: var(--muted);
+}
+
+.ti-pages {
+  list-style: none;
+  margin: 0.8rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.ti-page {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.ti-page-body {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+}
+
+/* Not colour alone: the page also carries the "doesn't fit" mark and its problems. */
+.ti-unfit .ti-page-body {
+  border-color: var(--error);
+  border-width: 2px;
+}
+
+.ti-preview {
+  flex: none;
+  align-self: flex-start;
+  border: 1px solid var(--line);
+  line-height: 0;
+}
+
+.ti-info {
+  flex: 1 1 18rem;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.ti-info .page-marks {
+  flex: none;
+}
+
+.ti-info .mark {
+  align-self: flex-start;
+}
+
+.ti-info h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.ti-problems {
+  margin: 0;
+  padding-left: 1.2rem;
+  color: var(--error);
+}
+
+.ti-add-break {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: auto;
+}
+
+.ti-add-break select {
+  max-width: 100%;
+  min-width: 0;
+}
+
+.ti-break {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.6rem;
+  padding: 0.3rem 0.9rem;
+  border-top: 2px dashed var(--accent);
+}
+
+.ti-break-text {
+  font-weight: 600;
+  color: var(--accent);
+  margin-right: 0.4rem;
+}
+
+.ti-snap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.ti-notes ul,
+.ti-meta ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.ti-notes li {
+  overflow-wrap: anywhere;
+}
+
+.ti-meta ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.ti-meta-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 0.8rem;
+}
+
+.ti-meta-field {
+  font-weight: 700;
+  min-width: 8rem;
+}
+
+.ti-meta-value {
+  overflow-wrap: anywhere;
+}
+
+.ti-meta-item .field-error {
+  color: var(--error);
+}
+
+.ti-finish {
+  margin-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.ti-position {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.5rem 0.9rem;
+}
+
+.ti-position label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.ti-summary {
+  font-weight: 600;
+}
+
+/* ------------------------------------------------------------------------------------------ */
+/* Bands (M3.3h): welcome screen, empty band */
+
+.welcome {
+  max-width: 46rem;
+  margin: 2.5rem auto;
+}
+
+.welcome-choices {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+}
+
+.welcome-choices li {
+  flex: 1 1 16rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.welcome-choices .hint {
+  margin: 0;
+}
+
+.empty-band {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.empty-band h2 {
+  margin-top: 0.2rem;
+}
+
+.empty-band p {
+  margin: 0.3rem 0;
+}
+
+/* Narrow windows (M3.3h): the top bar stays one row with "Create a band…" next to the import,
+   so the page editor keeps its height at 900×600. */
+@media (max-width: 1100px) {
+  .topbar {
+    gap: 0.5rem 0.8rem;
+    padding: 0.5rem 0.8rem;
+  }
+
+  .brand {
+    font-size: 1.1rem;
+  }
+
+  .band-switcher {
+    min-width: 0;
+    flex: 1 1 8rem;
+  }
+
+  .band-switcher select {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .topbar-actions button {
+    padding-left: 0.7rem;
+    padding-right: 0.7rem;
+  }
+}
+
+/* M3.7c: with "Teleprompter" the actions need more room; below 1000 px the band switcher (not
+   the actions) gives way, so the top bar stays one row and the editors keep their height. */
+@media (max-width: 1000px) {
+  .topbar {
+    flex-wrap: nowrap;
+  }
+
+  .band-switcher {
+    flex: 1 1 0;
+    min-width: 5rem;
+  }
+
+  /* Visually hidden only: it still names the select for screen readers. */
+  .band-switcher > span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .topbar-actions {
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+  }
+
+  .topbar-actions button {
+    padding-left: 0.6rem;
+    padding-right: 0.6rem;
+    white-space: nowrap;
+  }
+}
+
+/* Sets & Shows (M3.4b) */
+.sets h1[tabindex="-1"]:focus {
+  outline: none;
+}
+
+.sets > section {
+  margin-top: 1.4rem;
+}
+
+.totals {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 1rem;
+  font-weight: 600;
+}
+
+.entry-title {
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.entry-artist {
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.entry-facts {
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.entry-note {
+  flex-basis: 100%;
+  font-style: italic;
+  overflow-wrap: anywhere;
+}
+
+.page-row[draggable="true"] {
+  cursor: grab;
+}
+
+/* Where a dragged row will land: a thick line, not colour alone. */
+.page-row.drop-target {
+  border-top: 4px solid var(--focus);
+}
+
+.slot-label {
+  flex: 1 1 14rem;
+}
+
+.slot-label input,
+.add-row select,
+.show-detail input[type="date"] {
+  min-height: 44px;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--bg);
+}
+
+.add-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.6rem 1rem;
+  margin-top: 0.8rem;
+}
+
+.check-result {
+  border: 2px solid var(--line);
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  margin-top: 0.6rem;
+}
+
+.check-ok {
+  border-color: var(--ok);
+}
+
+.check-blocked {
+  border-color: var(--error);
+}
+
+.check-headline {
+  font-weight: 700;
+  margin-top: 0;
+}
+
+.check-page {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.8rem;
+  align-items: baseline;
+}
+
+.used-in {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.3rem 0.8rem;
+}
+
+.inline-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1rem;
+}
+
+.song-picker {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  margin: 0.6rem 0;
+  padding: 0.3rem 0.6rem;
+  max-height: 16rem;
+  overflow-y: auto;
+}
+
+.song-choice {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 44px;
+  overflow-wrap: anywhere;
+}
+
+.song-choice input {
+  width: 1.3rem;
+  height: 1.3rem;
+  flex: none;
+}
+
+/* ------------------------------------------------------------------------------------------ */
+/* Band PDFs (M3.5b): add dialog, replacement with mapping and before/after, PDF list. */
+
+dialog.modal:has(.pdf-add) {
+  max-width: min(56rem, calc(100vw - 2rem));
+}
+
+.pdf-add,
+.pdf-replace {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.pdf-warning,
+.pdf-member-rule {
+  margin: 0;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--accent);
+  border-radius: 6px;
+  background: var(--panel-2);
+}
+
+.pdf-source,
+.pdf-range,
+.pdf-fit {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.5rem 0.9rem 0.8rem;
+  margin: 0;
+  min-width: 0;
+}
+
+.pdf-source legend,
+.pdf-range legend,
+.pdf-fit legend {
+  font-weight: 600;
+  padding: 0 0.3rem;
+}
+
+.pdf-choices {
+  list-style: none;
+  margin: 0 0 0.6rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.pdf-choices label,
+.pdf-fit label,
+.pdf-scope {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.2rem 0.6rem;
+  min-height: 2.2rem;
+}
+
+.pdf-choices input,
+.pdf-fit input,
+.pdf-scope input {
+  width: 1.3rem;
+  height: 1.3rem;
+  flex: none;
+}
+
+.pdf-name {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.pdf-facts {
+  color: var(--muted);
+}
+
+.pdf-range-fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.2rem;
+}
+
+.pdf-range-fields input {
+  width: 6rem;
+}
+
+.pdf-fit {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.5rem;
+}
+
+.pdf-range-preview h3,
+.pdf-replace-page h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1.05rem;
+}
+
+.pdf-previews {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.pdf-previews li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.pdf-preview {
+  flex: none;
+  border: 1px solid var(--line);
+  line-height: 0;
+  align-self: flex-start;
+}
+
+.pdf-preview-caption {
+  color: var(--muted);
+}
+
+table.pdf-mapping,
+table.pdf-table {
+  border-collapse: collapse;
+}
+
+.pdf-mapping th,
+.pdf-mapping td,
+.pdf-table th,
+.pdf-table td {
+  text-align: left;
+  padding: 0.35rem 0.7rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.pdf-mapping thead th,
+.pdf-table thead th {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+/* Not colour alone: the selected option says "stays on the old PDF". */
+.pdf-map-none th {
+  border-left: 4px solid var(--accent);
+}
+
+.pdf-replace-pages {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.pdf-replace-page {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+  background: var(--panel);
+}
+
+.pdf-before-after {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1rem;
+}
+
+.pdf-before-after figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.pdf-before-after figcaption {
+  color: var(--muted);
+}
+
+.pdf-arrow {
+  font-size: 1.6rem;
+  color: var(--muted);
+}
+
+.pdf-personal ul,
+.pdf-drafts ul,
+.pdf-unused {
+  margin: 0.3rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.pdf-drafts h2 {
+  margin-top: 0.2rem;
+  font-size: 1.05rem;
+}
+
+.pdf-summary {
+  font-weight: 600;
+}
+
+table.pdf-table {
+  width: 100%;
+}
+
+.pdf-table th.pdf-name {
+  min-width: 10rem;
+}
+
+.pdf-table .mark {
+  display: inline-block;
+  margin-left: 0.6rem;
+}
+
+.pdf-table td:nth-child(2),
+.pdf-table td:nth-child(3) {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Members' notes on old PDFs (M3.5b part 2) */
+.pdf-personal-old {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-top: 1.5rem;
+}
+
+.pdf-personal-old h1,
+.pdf-personal-old h2 {
+  margin-bottom: 0;
+}
+
+.pdf-member-rule {
+  font-weight: 600;
+}
+
+/* Canvas pages (M3.6c): the canvas toolbar in the compact style of the lyrics toolbar (wraps;
+   34 px targets); the text formatting row appears inside it while a text box is edited. */
+.page-editor .cs-canvas-toolbar {
+  gap: 6px 12px;
+}
+
+.page-editor .cs-canvas-toolbar button {
+  min-height: 34px;
+  padding: 0.1rem 0.55rem;
+  font-size: 0.88rem;
+}
+
+.page-editor .cs-canvas-toolbar .cs-editor-toolbar {
+  flex-basis: 100%;
+}
+
+/* In a small window the canvas toolbar is one row that scrolls sideways (like the lyrics
+   toolbar), so the page keeps most of the height. Padding keeps focus outlines visible. */
+@media (max-width: 1100px), (max-height: 700px) {
+  .page-editor .canvas-bar .cs-canvas-toolbar {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding: 3px 3px 6px;
+  }
+
+  .page-editor .canvas-bar .cs-canvas-toolbar-group {
+    flex-wrap: nowrap;
+  }
+
+  .page-editor .canvas-bar .cs-canvas-toolbar button {
+    white-space: nowrap;
+  }
+
+  .page-editor .canvas-bar .cs-canvas-toolbar .cs-editor-toolbar {
+    flex: 0 0 auto;
+  }
+}
+
+/* An image element drawn from its bytes (canvasAssets.tsx): whole and centred in its box. */
+.desktop-image {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.desktop-image canvas {
+  position: absolute;
+  display: block;
+}
+
+.pdf-view-page input {
+  max-width: 8rem;
+}
+
+/* A warning notice (teleprompter: library check, asset files). */
+.notice-warning {
+  border-left-color: var(--accent);
+}
+
+/* Teleprompter window (M3.7c): banners on top, the stage layout (16:9, letterboxed in black)
+   filling the rest, the controls in one strip at the bottom. Large type, visible focus. */
+.tp-body {
+  background: #000000;
+}
+
+.tp-window {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #000000;
+}
+
+.tp-banners {
+  flex: none;
+  max-height: 40vh;
+  overflow: auto;
+  background: var(--bg);
+}
+
+.tp-banners:empty {
+  display: none;
+}
+
+/* M3.7d: one line per banner – the summary (cut with an ellipsis, full text in "Details" and
+   the tooltip), the buttons inline; the details open below the line. */
+.tp-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.2rem 0.75rem;
+  margin: 0.25rem 0.5rem;
+  padding: 0.1rem 0.3rem 0.1rem 0.75rem;
+}
+
+.tp-banner + .tp-banner {
+  margin-top: 0;
+}
+
+.tp-banner-summary {
+  flex: 1 1 0;
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.tp-banner-actions {
+  display: flex;
+  flex: none;
+  gap: 0.4rem;
+}
+
+/* 36 px targets (WCAG 2.2 minimum: 24 px); the stage step buttons keep 44 px. */
+.tp-banner-actions button {
+  min-height: 36px;
+  padding: 0.15rem 0.7rem;
+}
+
+.tp-banner-details {
+  flex-basis: 100%;
+}
+
+.tp-banner-details p {
+  margin: 0.15rem 0;
+}
+
+.tp-stage {
+  flex: 1 1 auto;
+  min-height: 0;
+  position: relative;
+  overflow: auto;
+}
+
+.tp-stage-view {
+  position: absolute;
+  inset: 0;
+}
+
+.tp-picker {
+  max-width: 44rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  color: var(--text);
+}
+
+.tp-shows {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+}
+
+.tp-shows li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 1rem;
+  padding: 0.6rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.tp-show-name {
+  font-weight: 700;
+  flex: 1 1 12rem;
+}
+
+.tp-show-facts {
+  color: var(--muted);
+}
+
+.tp-toolbar {
+  flex: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 1rem;
+  padding: 0.4rem 0.75rem;
+  background: var(--panel);
+  border-top: 1px solid var(--line);
+  color: var(--text);
+}
+
+.tp-status {
+  font-weight: 700;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.tp-hint {
+  color: var(--accent);
+  font-weight: 700;
+  min-width: 0;
+}
+
+.tp-hint:empty {
+  display: none;
+}
+
+.tp-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.tp-buttons-nav,
+.tp-buttons-show {
+  margin-left: auto;
+}
+
+/* M3.7e: wider than 1100 px the show controls sit at the right edge, also on their own row. */
+.tp-buttons-show {
+  justify-content: flex-end;
+}
+
+/* "Show ended" (M3.7e): the last page dimmed behind a centred box. */
+.tp-dimmed {
+  opacity: 0.3;
+}
+
+.tp-ended {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.tp-ended-box {
+  max-width: 36rem;
+  padding: 1.5rem 2rem;
+  border: 2px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--text);
+  text-align: center;
+}
+
+.tp-ended-box h2 {
+  margin: 0 0 0.5rem;
+  font-size: 2.2rem;
+}
+
+.tp-ended-box p {
+  margin: 0 0 1.2rem;
+  font-size: 1.1rem;
+}
+
+.tp-nav {
+  min-width: 6.5rem;
+  font-weight: 700;
+}
+
+.tp-nav span + span {
+  margin-left: 0.35rem;
+}
+
+.tp-keys {
+  flex-basis: 100%;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+/* Small windows: two rows – status and the show controls, then the big step buttons
+   (symbols only; their names stay in aria-label and the tooltip). */
+@media (max-width: 1100px), (max-height: 700px) {
+  .tp-toolbar {
+    font-size: 0.9rem;
+    gap: 0.3rem 0.6rem;
+  }
+
+  .tp-status {
+    flex: 1 1 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow-wrap: normal;
+  }
+
+  .tp-buttons-show {
+    flex-wrap: nowrap;
+  }
+
+  .tp-buttons button {
+    padding-left: 0.6rem;
+    padding-right: 0.6rem;
+    white-space: nowrap;
+  }
+
+  .tp-buttons-nav {
+    order: 2;
+    flex-basis: 100%;
+    margin-left: 0;
+  }
+
+  .tp-ended-box {
+    padding: 1rem 1.2rem;
+  }
+
+  .tp-ended-box h2 {
+    font-size: 1.6rem;
+  }
+
+  .tp-ended-box p {
+    font-size: 1rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .tp-hint {
+    order: 3;
+    flex-basis: 100%;
+  }
+
+  .tp-nav {
+    min-width: 4.5rem;
+  }
+
+  .tp-nav-text {
+    display: none;
+  }
+
+  .tp-nav span + span {
+    margin-left: 0;
+  }
+
+  .tp-keys {
+    display: none;
+  }
+}
+
+/* Song list (M3.7d): large rows, the current song marked by colour, border and a badge. */
+.tp-goto-list {
+  max-height: 60vh;
+  overflow: auto;
+  margin: 0.5rem 0 1rem;
+}
+
+.tp-goto-set + .tp-goto-set {
+  margin-top: 1rem;
+}
+
+.tp-goto-set-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem 1rem;
+}
+
+.tp-goto-set-head h3 {
+  margin: 0;
+}
+
+.tp-goto-songs {
+  list-style: none;
+  margin: 0.4rem 0 0;
+  padding: 0;
+}
+
+.tp-goto-song {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  width: 100%;
+  margin: 0.15rem 0;
+  text-align: left;
+  font-size: 1.1rem;
+}
+
+.tp-goto-song.current {
+  border-color: var(--accent);
+  border-width: 2px;
+  font-weight: 700;
+}
+
+.tp-goto-number {
+  min-width: 2rem;
+  color: var(--muted);
+}
+
+.tp-goto-title {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Member views (M3.9b): "Edit for", members list, member-mode page list, PDF assignment. */
+.edit-for {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 0.8rem;
+  margin: 0.4rem 0 0.8rem;
+}
+
+.edit-for label {
+  font-weight: 700;
+}
+
+.edit-for-select {
+  max-width: 100%;
+}
+
+.edit-for .hint {
+  flex: 1 1 100%;
+  margin: 0;
+}
+
+.member-list {
+  list-style: none;
+  margin: 0.8rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.member-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 1rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+}
+
+.member-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem 0.8rem;
+  flex: 1 1 16rem;
+  min-width: 0;
+}
+
+.member-name {
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.member-facts,
+.member-content {
+  color: var(--muted);
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+
+.member-left .member-name {
+  color: var(--muted);
+}
+
+.badge-left {
+  color: var(--muted);
+  border-style: dashed;
+}
+
+.member-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: auto;
+}
+
+.member-delete {
+  margin-left: 0.4rem;
+}
+
+.member-song {
+  margin-top: 0.8rem;
+}
+
+.member-song-text {
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.member-page {
+  align-items: flex-start;
+}
+
+.member-preview {
+  flex: none;
+  width: 200px;
+  max-width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  overflow: hidden;
+  background: #000;
+}
+
+.member-page-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  flex: 1 1 14rem;
+  min-width: 0;
+}
+
+.badge-own_page {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.badge-own_song {
+  border-color: var(--focus);
+  color: var(--focus);
+}
+
+.badge-shared {
+  color: var(--muted);
+}
+
+.unreferenced {
+  margin-top: 1.4rem;
+}
+
+.unreferenced-row .page-head {
+  flex-basis: 20rem;
+}
+
+.assign-preview {
+  margin: 0.8rem 0;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel-2);
+}
+
+.assign-rows {
+  margin: 0.4rem 0 0;
+  padding-left: 1.2rem;
+  overflow-wrap: anywhere;
+}
+
+.assign-create {
+  color: var(--ok);
+}
+
+.assign-unchanged {
+  color: var(--muted);
+}
+
+.tp-as {
+  max-width: 14rem;
+}
+
+.tp-view-as {
+  color: var(--muted);
+  font-weight: 600;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.tp-view-member {
+  color: var(--accent);
+}
+
+/* A long page preview in a dialog's choice wraps the dialog no wider than the window (M3.9b). */
+dialog.modal .field select {
+  max-width: 100%;
+  min-width: 0;
+}
+
+/* Band sharing (M4.5b): sync status in the top bar, steps, copy fields, accounts, diagnostics. */
+.sync-status {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.25rem 0.4rem 0.25rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel-2);
+  max-width: 32rem;
+}
+
+.sync-text {
+  overflow-wrap: anywhere;
+}
+
+.sync-text::before {
+  content: "●";
+  margin-right: 0.45rem;
+  color: var(--muted);
+}
+
+.sync-ok .sync-text::before {
+  color: var(--ok);
+}
+
+.sync-busy .sync-text::before {
+  content: "↻";
+  color: var(--focus);
+}
+
+.sync-warn {
+  border-color: var(--accent);
+}
+
+.sync-warn .sync-text::before {
+  color: var(--accent);
+}
+
+.sync-error {
+  border-color: var(--error);
+}
+
+.sync-error .sync-text::before {
+  content: "!";
+  font-weight: 800;
+  color: var(--error);
+}
+
+/* Review changes (M4.6): different versions side by side, stopped removals. */
+dialog.modal:has(.review-body) {
+  width: min(52rem, calc(100vw - 2rem));
+}
+
+.review-list {
+  list-style: none;
+  margin: 0.6rem 0;
+  padding: 0;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.review-item {
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel-2);
+}
+
+.review-item h4,
+.review-removals h4 {
+  margin: 0.2rem 0 0.3rem;
+  overflow-wrap: anywhere;
+}
+
+.review-kind {
+  margin: 0;
+}
+
+.review-versions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 0.7rem;
+  margin: 0.5rem 0;
+}
+
+.review-version {
+  padding: 0.5rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel);
+}
+
+.review-version p {
+  margin: 0.2rem 0;
+}
+
+.review-active {
+  border-color: var(--accent);
+}
+
+.review-value {
+  font-size: 1.1rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.review-copy .field {
+  margin-top: 0.3rem;
+}
+
+.review-counts > div {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.review-counts dt,
+.review-counts dd {
+  margin: 0.15rem 0 0;
+}
+
+.review-counts dt {
+  min-width: 9rem;
+}
+
+.review-names {
+  margin: 0.2rem 0;
+  padding-left: 1.1rem;
+  overflow-wrap: anywhere;
+}
+
+.step-list {
+  list-style: none;
+  margin: 1rem 0;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.step {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.6rem;
+}
+
+.step-mark {
+  display: inline-block;
+  width: 1.4rem;
+  text-align: center;
+  font-weight: 800;
+}
+
+.step-done .step-mark {
+  color: var(--ok);
+}
+
+.step-current {
+  font-weight: 700;
+}
+
+.step-current .step-mark {
+  color: var(--focus);
+}
+
+.step-todo {
+  color: var(--muted);
+}
+
+.copy-field textarea,
+.copy-field input {
+  width: 100%;
+  font-family: inherit;
+}
+
+.copy-field .code-large {
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+
+.copy-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 0.4rem;
+}
+
+label.radio,
+label.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.25rem 0;
+  cursor: pointer;
+}
+
+label.radio input,
+label.checkbox input {
+  width: 1.2rem;
+  height: 1.2rem;
+  margin: 0;
+}
+
+label.radio:has(input:disabled) {
+  color: var(--muted);
+  cursor: default;
+}
+
+.sign-in fieldset,
+.share-section fieldset {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 0.6rem 1rem;
+  margin: 0.8rem 0;
+}
+
+.sign-in-other {
+  margin-top: 1rem;
+}
+
+.sign-in-other summary {
+  cursor: pointer;
+  padding: 0.3rem 0;
+}
+
+.token-permissions code {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 0.05rem 0.35rem;
+}
+
+.account-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.8rem 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.account-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel);
+}
+
+.invite-facts > div {
+  display: contents;
+}
+
+.unknown-host label.checkbox {
+  margin-top: 0.4rem;
+}
+
+.member-host {
+  color: var(--muted);
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+
+.diag-table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.diag-table caption {
+  text-align: left;
+  font-weight: 700;
+  padding: 0.4rem 0;
+}
+
+.diag-table th,
+.diag-table td {
+  text-align: left;
+  padding: 0.35rem 0.7rem;
+  border-bottom: 1px solid var(--line);
+  /* Not "anywhere": that would split column titles mid-word in the table's width calculation. */
+  overflow-wrap: break-word;
+}
+
+/* Below 1000 px the top bar's actions fill the row (M3.7c): the sync status of a shared band
+   gets a slim row of its own; "Only on this computer" is left out there (Settings shows it), so
+   unshared bands keep the editors' full height at 900×600. */
+@media (max-width: 1000px) {
+  .topbar:has(> .sync-status) {
+    flex-wrap: wrap;
+  }
+
+  .sync-status {
+    order: 10;
+    flex: 1 1 100%;
+    max-width: none;
+    padding: 0.1rem 0.3rem 0.1rem 0.7rem;
+  }
+
+  .sync-status button {
+    padding-top: 0.2rem;
+    padding-bottom: 0.2rem;
+  }
+
+  .sync-status.sync-state-not_shared {
+    display: none;
+  }
+
+  /* No room in the one-row top bar: "Join a band…" stays in Settings → Accounts and on the
+     welcome screen. */
+  .topbar-join {
+    display: none;
+  }
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.join-verify-facts {
+  margin: 0 0 0.6rem;
+}
+
+.join-verify-facts > div {
+  margin-bottom: 0.4rem;
+}
+
+.join-verify-facts dt {
+  color: var(--muted);
+}
+
+.join-verify-facts dd {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+/* GitHub sign-in with a code (M4.9b) */
+.device-flow {
+  display: grid;
+  gap: 0.6rem;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel);
+}
+
+.device-code {
+  margin: 0;
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  line-height: 1.2;
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+
+.device-flow code {
+  overflow-wrap: anywhere;
+}
+
+.badge-pending {
+  border-style: dashed;
+  white-space: normal;
+}
+
+.badge-expired {
+  border-color: var(--error);
+  white-space: normal;
+}

@@ -1,0 +1,76 @@
+{
+  "arrangement_id": "9ac3e7c5-3235-77fa-b8fb-e3f2136a0320",
+  "band_id": "d0f2f872-0818-77f1-9455-79a303f627ce",
+  "body": {
+    "content": {
+      "blocks": [
+        {
+          "elements": [
+            {
+              "h": 200,
+              "kind": {
+                "lines": [
+                  {
+                    "chords": [],
+                    "spans": [
+                      {
+                        "bold": false,
+                        "text": "mib ",
+                        "voice": "voice-8"
+                      },
+                      {
+                        "bold": true,
+                        "text": "trelanka",
+                        "voice": null
+                      }
+                    ]
+                  },
+                  {
+                    "chords": [],
+                    "spans": [
+                      {
+                        "bold": false,
+                        "text": "tav ",
+                        "voice": "voice-1-2"
+                      },
+                      {
+                        "bold": false,
+                        "text": "kisu",
+                        "voice": "voice-2"
+                      }
+                    ]
+                  },
+                  {
+                    "chords": [],
+                    "spans": [
+                      {
+                        "bold": false,
+                        "text": "ka trelanka",
+                        "voice": null
+                      }
+                    ]
+                  }
+                ],
+                "type": "text_box"
+              },
+              "w": 800,
+              "x": 100,
+              "y": 100,
+              "z": 0
+            }
+          ],
+          "type": "canvas"
+        }
+      ],
+      "schema": "cs.page/1"
+    },
+    "type": "canvas"
+  },
+  "id": "997deb54-da6f-719c-a714-a4a843faeadb",
+  "member_id": "a696eb77-2220-7c5d-93f3-81796f610738",
+  "schema": "personal-content/1",
+  "scope": {
+    "page_id": "d9457992-8e01-71e1-bd56-9b4e1a2ec9ee",
+    "type": "page"
+  }
+}

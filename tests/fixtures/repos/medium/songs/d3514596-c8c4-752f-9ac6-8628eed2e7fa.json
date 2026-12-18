@@ -1,0 +1,18 @@
+{
+  "artist": null,
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "bpm": 164,
+  "default_arrangement_id": "c52bffa6-0e03-79f0-a812-c48407d7d406",
+  "duration_s": 111,
+  "extra": {},
+  "id": "d3514596-c8c4-752f-9ac6-8628eed2e7fa",
+  "key": {
+    "mode": "major",
+    "tonic": "D"
+  },
+  "notes": null,
+  "schema": "song/1",
+  "tags": [],
+  "time_signature": "4/4",
+  "title": "Synthetic Song 10"
+}

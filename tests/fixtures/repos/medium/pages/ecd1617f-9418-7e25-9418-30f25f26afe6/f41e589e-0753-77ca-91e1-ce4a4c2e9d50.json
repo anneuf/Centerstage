@@ -1,0 +1,799 @@
+{
+  "arrangement_id": "ecd1617f-9418-7e25-9418-30f25f26afe6",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "C"
+              },
+              {
+                "at": 2,
+                "symbol": "G"
+              },
+              {
+                "at": 4,
+                "symbol": "D"
+              },
+              {
+                "at": 6,
+                "symbol": "G"
+              },
+              {
+                "at": 9,
+                "symbol": "C"
+              },
+              {
+                "at": 10,
+                "symbol": "A"
+              },
+              {
+                "at": 13,
+                "symbol": "G"
+              },
+              {
+                "at": 15,
+                "symbol": "C"
+              },
+              {
+                "at": 17,
+                "symbol": "H"
+              },
+              {
+                "at": 19,
+                "symbol": "C"
+              },
+              {
+                "at": 20,
+                "symbol": "G"
+              },
+              {
+                "at": 22,
+                "symbol": "E"
+              },
+              {
+                "at": 23,
+                "symbol": "E"
+              },
+              {
+                "at": 25,
+                "symbol": "F"
+              },
+              {
+                "at": 27,
+                "symbol": "D"
+              },
+              {
+                "at": 29,
+                "symbol": "H"
+              },
+              {
+                "at": 31,
+                "symbol": "D"
+              },
+              {
+                "at": 33,
+                "symbol": "H"
+              },
+              {
+                "at": 35,
+                "symbol": "D"
+              },
+              {
+                "at": 37,
+                "symbol": "H"
+              },
+              {
+                "at": 39,
+                "symbol": "C"
+              },
+              {
+                "at": 41,
+                "symbol": "C"
+              },
+              {
+                "at": 43,
+                "symbol": "D"
+              },
+              {
+                "at": 45,
+                "symbol": "D"
+              },
+              {
+                "at": 47,
+                "symbol": "E"
+              },
+              {
+                "at": 48,
+                "symbol": "G"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "orvane lumitrova vemo qim orbelin melvok telmora",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "D"
+              },
+              {
+                "at": 2,
+                "symbol": "D"
+              },
+              {
+                "at": 4,
+                "symbol": "G"
+              },
+              {
+                "at": 6,
+                "symbol": "E"
+              },
+              {
+                "at": 8,
+                "symbol": "G"
+              },
+              {
+                "at": 10,
+                "symbol": "G"
+              },
+              {
+                "at": 12,
+                "symbol": "F"
+              },
+              {
+                "at": 14,
+                "symbol": "G"
+              },
+              {
+                "at": 16,
+                "symbol": "E"
+              },
+              {
+                "at": 17,
+                "symbol": "D"
+              },
+              {
+                "at": 19,
+                "symbol": "E"
+              },
+              {
+                "at": 20,
+                "symbol": "G"
+              },
+              {
+                "at": 22,
+                "symbol": "F"
+              },
+              {
+                "at": 23,
+                "symbol": "C"
+              },
+              {
+                "at": 25,
+                "symbol": "G"
+              },
+              {
+                "at": 27,
+                "symbol": "G"
+              },
+              {
+                "at": 28,
+                "symbol": "A"
+              },
+              {
+                "at": 30,
+                "symbol": "E"
+              },
+              {
+                "at": 32,
+                "symbol": "C"
+              },
+              {
+                "at": 34,
+                "symbol": "C"
+              },
+              {
+                "at": 36,
+                "symbol": "E"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "rao palundro pelu palundro mib brano",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "D"
+              },
+              {
+                "at": 2,
+                "symbol": "D"
+              },
+              {
+                "at": 5,
+                "symbol": "E"
+              },
+              {
+                "at": 6,
+                "symbol": "F"
+              },
+              {
+                "at": 7,
+                "symbol": "G"
+              },
+              {
+                "at": 9,
+                "symbol": "E"
+              },
+              {
+                "at": 10,
+                "symbol": "E"
+              },
+              {
+                "at": 12,
+                "symbol": "E"
+              },
+              {
+                "at": 13,
+                "symbol": "D"
+              },
+              {
+                "at": 15,
+                "symbol": "C"
+              },
+              {
+                "at": 17,
+                "symbol": "D"
+              },
+              {
+                "at": 19,
+                "symbol": "H"
+              },
+              {
+                "at": 21,
+                "symbol": "H"
+              },
+              {
+                "at": 23,
+                "symbol": "C"
+              },
+              {
+                "at": 25,
+                "symbol": "E"
+              },
+              {
+                "at": 27,
+                "symbol": "G"
+              },
+              {
+                "at": 29,
+                "symbol": "D"
+              },
+              {
+                "at": 31,
+                "symbol": "G"
+              },
+              {
+                "at": 33,
+                "symbol": "C"
+              },
+              {
+                "at": 35,
+                "symbol": "C"
+              },
+              {
+                "at": 37,
+                "symbol": "C"
+              },
+              {
+                "at": 39,
+                "symbol": "E"
+              },
+              {
+                "at": 40,
+                "symbol": "D"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "kel sundra velosa ",
+                "voice": "voice-4"
+              },
+              {
+                "bold": false,
+                "text": "kel quorin nup telmora",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "H"
+              },
+              {
+                "at": 2,
+                "symbol": "F"
+              },
+              {
+                "at": 4,
+                "symbol": "D"
+              },
+              {
+                "at": 6,
+                "symbol": "F"
+              },
+              {
+                "at": 8,
+                "symbol": "A"
+              },
+              {
+                "at": 11,
+                "symbol": "H"
+              },
+              {
+                "at": 13,
+                "symbol": "D"
+              },
+              {
+                "at": 15,
+                "symbol": "A"
+              },
+              {
+                "at": 17,
+                "symbol": "H"
+              },
+              {
+                "at": 20,
+                "symbol": "F"
+              },
+              {
+                "at": 22,
+                "symbol": "F"
+              },
+              {
+                "at": 23,
+                "symbol": "H"
+              },
+              {
+                "at": 25,
+                "symbol": "A"
+              },
+              {
+                "at": 27,
+                "symbol": "C"
+              },
+              {
+                "at": 29,
+                "symbol": "D"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "solvarin trelanka lor ostavine",
+                "voice": "voice-1"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "H"
+              },
+              {
+                "at": 2,
+                "symbol": "C"
+              },
+              {
+                "at": 4,
+                "symbol": "A"
+              },
+              {
+                "at": 6,
+                "symbol": "F"
+              },
+              {
+                "at": 8,
+                "symbol": "C"
+              },
+              {
+                "at": 10,
+                "symbol": "D"
+              },
+              {
+                "at": 12,
+                "symbol": "H"
+              },
+              {
+                "at": 14,
+                "symbol": "H"
+              },
+              {
+                "at": 17,
+                "symbol": "E"
+              },
+              {
+                "at": 19,
+                "symbol": "C"
+              },
+              {
+                "at": 21,
+                "symbol": "A"
+              },
+              {
+                "at": 23,
+                "symbol": "F"
+              },
+              {
+                "at": 25,
+                "symbol": "F"
+              },
+              {
+                "at": 26,
+                "symbol": "C"
+              },
+              {
+                "at": 28,
+                "symbol": "F"
+              },
+              {
+                "at": 30,
+                "symbol": "F"
+              },
+              {
+                "at": 32,
+                "symbol": "H"
+              },
+              {
+                "at": 34,
+                "symbol": "A"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "karvelino orbelin solvarin qim quorl",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "C"
+              },
+              {
+                "at": 2,
+                "symbol": "A"
+              },
+              {
+                "at": 5,
+                "symbol": "A"
+              },
+              {
+                "at": 7,
+                "symbol": "A"
+              },
+              {
+                "at": 10,
+                "symbol": "C"
+              },
+              {
+                "at": 12,
+                "symbol": "F"
+              },
+              {
+                "at": 13,
+                "symbol": "H"
+              },
+              {
+                "at": 15,
+                "symbol": "A"
+              },
+              {
+                "at": 18,
+                "symbol": "D"
+              },
+              {
+                "at": 19,
+                "symbol": "E"
+              },
+              {
+                "at": 22,
+                "symbol": "A"
+              },
+              {
+                "at": 24,
+                "symbol": "E"
+              },
+              {
+                "at": 25,
+                "symbol": "F"
+              },
+              {
+                "at": 27,
+                "symbol": "F"
+              },
+              {
+                "at": 29,
+                "symbol": "G"
+              },
+              {
+                "at": 31,
+                "symbol": "E"
+              },
+              {
+                "at": 32,
+                "symbol": "A"
+              },
+              {
+                "at": 34,
+                "symbol": "C"
+              },
+              {
+                "at": 36,
+                "symbol": "E"
+              },
+              {
+                "at": 37,
+                "symbol": "G"
+              },
+              {
+                "at": 39,
+                "symbol": "E"
+              },
+              {
+                "at": 40,
+                "symbol": "D"
+              },
+              {
+                "at": 43,
+                "symbol": "F"
+              },
+              {
+                "at": 44,
+                "symbol": "H"
+              },
+              {
+                "at": 46,
+                "symbol": "H"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "velis ri sundra lumitrova ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "trelanka karvelino ve",
+                "voice": "voice-8"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "E"
+              },
+              {
+                "at": 1,
+                "symbol": "H"
+              },
+              {
+                "at": 3,
+                "symbol": "C"
+              },
+              {
+                "at": 6,
+                "symbol": "H"
+              },
+              {
+                "at": 9,
+                "symbol": "H"
+              },
+              {
+                "at": 11,
+                "symbol": "C"
+              },
+              {
+                "at": 13,
+                "symbol": "F"
+              },
+              {
+                "at": 14,
+                "symbol": "F"
+              },
+              {
+                "at": 16,
+                "symbol": "G"
+              },
+              {
+                "at": 18,
+                "symbol": "F"
+              },
+              {
+                "at": 20,
+                "symbol": "D"
+              },
+              {
+                "at": 22,
+                "symbol": "H"
+              },
+              {
+                "at": 24,
+                "symbol": "E"
+              },
+              {
+                "at": 25,
+                "symbol": "G"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "quorin telmora ",
+                "voice": "voice-8"
+              },
+              {
+                "bold": false,
+                "text": "quorin ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "qim",
+                "voice": "voice-4"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "D"
+              },
+              {
+                "at": 2,
+                "symbol": "C"
+              },
+              {
+                "at": 5,
+                "symbol": "A"
+              },
+              {
+                "at": 7,
+                "symbol": "D"
+              },
+              {
+                "at": 9,
+                "symbol": "D"
+              },
+              {
+                "at": 11,
+                "symbol": "F"
+              },
+              {
+                "at": 12,
+                "symbol": "G"
+              },
+              {
+                "at": 14,
+                "symbol": "E"
+              },
+              {
+                "at": 15,
+                "symbol": "E"
+              },
+              {
+                "at": 17,
+                "symbol": "A"
+              },
+              {
+                "at": 19,
+                "symbol": "A"
+              },
+              {
+                "at": 21,
+                "symbol": "A"
+              },
+              {
+                "at": 23,
+                "symbol": "F"
+              },
+              {
+                "at": 24,
+                "symbol": "D"
+              },
+              {
+                "at": 26,
+                "symbol": "H"
+              },
+              {
+                "at": 28,
+                "symbol": "H"
+              },
+              {
+                "at": 30,
+                "symbol": "G"
+              },
+              {
+                "at": 32,
+                "symbol": "D"
+              },
+              {
+                "at": 34,
+                "symbol": "C"
+              },
+              {
+                "at": 36,
+                "symbol": "C"
+              },
+              {
+                "at": 38,
+                "symbol": "H"
+              },
+              {
+                "at": 40,
+                "symbol": "C"
+              },
+              {
+                "at": 42,
+                "symbol": "C"
+              },
+              {
+                "at": 44,
+                "symbol": "D"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "kel palundro palundro karvelino dral mo kisu",
+                "voice": null
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "f41e589e-0753-77ca-91e1-ce4a4c2e9d50",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

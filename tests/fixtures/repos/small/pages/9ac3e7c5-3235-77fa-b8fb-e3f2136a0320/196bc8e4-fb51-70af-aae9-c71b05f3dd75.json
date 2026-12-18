@@ -1,0 +1,121 @@
+{
+  "arrangement_id": "9ac3e7c5-3235-77fa-b8fb-e3f2136a0320",
+  "band_id": "d0f2f872-0818-77f1-9455-79a303f627ce",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Dm"
+              },
+              {
+                "at": 24,
+                "symbol": "F#m7"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "tamelu zo solvarin dral kisu rao",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Dsus4"
+              },
+              {
+                "at": 14,
+                "symbol": "F#"
+              },
+              {
+                "at": 19,
+                "symbol": "G"
+              },
+              {
+                "at": 29,
+                "symbol": "Dm"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "mirovask dral pelu zendorima tukam",
+                "voice": "voice-6"
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      },
+      {
+        "lines": [
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": true,
+                "text": "täsemo krötavi ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "büliran velis ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "kel",
+                "voice": "voice-2"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": []
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "G"
+              },
+              {
+                "at": 7,
+                "symbol": "Em"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "änsulo jarvo",
+                "voice": "voice-8"
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "196bc8e4-fb51-70af-aae9-c71b05f3dd75",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

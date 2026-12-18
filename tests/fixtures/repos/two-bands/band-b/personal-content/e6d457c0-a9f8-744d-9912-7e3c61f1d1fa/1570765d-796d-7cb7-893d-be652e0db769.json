@@ -1,0 +1,84 @@
+{
+  "arrangement_id": "34e40ca4-62a5-7f12-83d5-37abde5924b1",
+  "band_id": "03f2a250-074a-7ddd-b8d2-dd2e450f138e",
+  "body": {
+    "content": {
+      "blocks": [
+        {
+          "lines": [
+            {
+              "chords": [],
+              "spans": [
+                {
+                  "bold": true,
+                  "text": "quorin mo osku palundro mintu lor",
+                  "voice": "voice-8"
+                }
+              ]
+            },
+            {
+              "chords": [],
+              "spans": [
+                {
+                  "bold": false,
+                  "text": "nilox ",
+                  "voice": "voice-6"
+                },
+                {
+                  "bold": false,
+                  "text": "nirb zarn",
+                  "voice": null
+                }
+              ]
+            },
+            {
+              "chords": [],
+              "spans": [
+                {
+                  "bold": false,
+                  "text": "vindoro nirb ",
+                  "voice": null
+                },
+                {
+                  "bold": true,
+                  "text": "✨ osku ",
+                  "voice": null
+                },
+                {
+                  "bold": false,
+                  "text": "ostavine",
+                  "voice": null
+                }
+              ]
+            },
+            {
+              "chords": [],
+              "spans": [
+                {
+                  "bold": false,
+                  "text": "nirb ve mib lumitrova 🥁 ",
+                  "voice": null
+                },
+                {
+                  "bold": false,
+                  "text": "mo karvelino",
+                  "voice": "voice-6"
+                }
+              ]
+            }
+          ],
+          "type": "lyrics"
+        }
+      ],
+      "schema": "cs.page/1"
+    },
+    "type": "richtext"
+  },
+  "id": "1570765d-796d-7cb7-893d-be652e0db769",
+  "member_id": "e6d457c0-a9f8-744d-9912-7e3c61f1d1fa",
+  "schema": "personal-content/1",
+  "scope": {
+    "page_id": "7fc7f621-fad0-7073-9cca-9f6dc592df1f",
+    "type": "page"
+  }
+}

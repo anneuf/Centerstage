@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-move-personal-pdf"
+description = "Enables the move_personal_pdf command without any pre-configured scope."
+commands.allow = ["move_personal_pdf"]
+
+[[permission]]
+identifier = "deny-move-personal-pdf"
+description = "Denies the move_personal_pdf command without any pre-configured scope."
+commands.deny = ["move_personal_pdf"]

@@ -1,0 +1,169 @@
+{
+  "arrangement_id": "e621fd87-11b0-728a-8988-8f14cbf4add5",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "F"
+              },
+              {
+                "at": 8,
+                "symbol": "F#m7"
+              }
+            ],
+            "spans": [
+              {
+                "bold": true,
+                "text": "lumerin ostavine qim orbelin kibalo",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "kisu ",
+                "voice": null
+              },
+              {
+                "bold": true,
+                "text": "mo ",
+                "voice": "voice-4"
+              },
+              {
+                "bold": false,
+                "text": "navuska brano zarn",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": true,
+                "text": "nilox lumitrova qim ",
+                "voice": "voice-5"
+              },
+              {
+                "bold": true,
+                "text": "zun",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "D"
+              },
+              {
+                "at": 3,
+                "symbol": "Dm"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "ka vemo lor ",
+                "voice": "voice-2"
+              },
+              {
+                "bold": false,
+                "text": "palundro",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "mintu kisu karvelino",
+                "voice": "voice-2"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": []
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "zo ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "mo ",
+                "voice": "voice-5"
+              },
+              {
+                "bold": false,
+                "text": "telmora velosa ostavine zarito orvane",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Dsus4"
+              }
+            ],
+            "spans": [
+              {
+                "bold": true,
+                "text": "trelanka ",
+                "voice": "voice-7"
+              },
+              {
+                "bold": false,
+                "text": "palundro",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "lu vemo lu mo",
+                "voice": null
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "0a4924a4-f63f-7ccb-b578-45bbd9edb684",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

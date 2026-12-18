@@ -1,0 +1,92 @@
+{
+  "arrangement_id": "9a07a955-b27f-7267-8e53-1c3fa187576e",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "body": {
+    "content": {
+      "blocks": [
+        {
+          "lines": [
+            {
+              "chords": [],
+              "spans": [
+                {
+                  "bold": false,
+                  "text": "zendorima ",
+                  "voice": null
+                },
+                {
+                  "bold": false,
+                  "text": "zo",
+                  "voice": "voice-4"
+                }
+              ]
+            },
+            {
+              "chords": [],
+              "spans": [
+                {
+                  "bold": true,
+                  "text": "mib quorl nilox",
+                  "voice": "voice-6"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "at": 0,
+                  "symbol": "Hm"
+                },
+                {
+                  "at": 10,
+                  "symbol": "D"
+                },
+                {
+                  "at": 26,
+                  "symbol": "Ebmaj7"
+                }
+              ],
+              "spans": [
+                {
+                  "bold": false,
+                  "text": "lu mib ",
+                  "voice": "voice-1"
+                },
+                {
+                  "bold": false,
+                  "text": "🥁 palundro velosa ",
+                  "voice": "voice-7"
+                },
+                {
+                  "bold": true,
+                  "text": "lumerin",
+                  "voice": "voice-7"
+                }
+              ]
+            },
+            {
+              "chords": [],
+              "spans": [
+                {
+                  "bold": false,
+                  "text": "mib nup drußel lu mößalin",
+                  "voice": "voice-6"
+                }
+              ]
+            }
+          ],
+          "type": "lyrics"
+        }
+      ],
+      "schema": "cs.page/1"
+    },
+    "type": "richtext"
+  },
+  "id": "0b366e3c-04a2-74f7-896f-b8e393f4def3",
+  "member_id": "b2cb5df2-33cb-776a-8a95-ae06162f30b0",
+  "schema": "personal-content/1",
+  "scope": {
+    "page_id": "82c2ea29-3598-7034-9b2d-6db7b750cc61",
+    "type": "page"
+  }
+}

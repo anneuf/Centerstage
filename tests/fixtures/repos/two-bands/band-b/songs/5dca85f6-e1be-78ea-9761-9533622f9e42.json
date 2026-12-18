@@ -1,0 +1,20 @@
+{
+  "artist": null,
+  "band_id": "03f2a250-074a-7ddd-b8d2-dd2e450f138e",
+  "bpm": 61,
+  "default_arrangement_id": "2e2d2fdc-21cb-72ad-bb42-7afa3263beb4",
+  "duration_s": 94,
+  "extra": {},
+  "id": "5dca85f6-e1be-78ea-9761-9533622f9e42",
+  "key": {
+    "mode": "major",
+    "tonic": "Eb"
+  },
+  "notes": "Tukam nilox zarn jarvo quorl.",
+  "schema": "song/1",
+  "tags": [
+    "acoustic"
+  ],
+  "time_signature": "6/8",
+  "title": "Synthetic Song 2"
+}

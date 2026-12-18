@@ -1,0 +1,32 @@
+name: Feedback or idea
+description: An idea, or something that is hard to use
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public: please do not post passwords, invitation links, lyrics or sheet music.
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like to tell us?
+      description: An idea, or something that was confusing or slow to use.
+    validations:
+      required: true
+  - type: textarea
+    id: situation
+    attributes:
+      label: What were you trying to do?
+      description: For example "prepare a show for Saturday".
+  - type: input
+    id: app-version
+    attributes:
+      label: Centerstage version (optional)
+      description: Shown in Settings, line "Version".
+      placeholder: 0.1.0-beta.1
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: I removed personal data and lyrics from everything I attached.

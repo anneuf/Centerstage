@@ -1,0 +1,110 @@
+{
+  "arrangement_id": "00d9a27d-97b5-733b-9078-76a15f37f48f",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": true,
+                "text": "navuska ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "ka quorin",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "F"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "osku ",
+                "voice": null
+              },
+              {
+                "bold": true,
+                "text": "zarito kisu zendorima",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": true,
+                "text": "ka ",
+                "voice": "voice-2"
+              },
+              {
+                "bold": false,
+                "text": "tukam qim ostavine velis",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "jarvo brano orvane",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "D"
+              },
+              {
+                "at": 11,
+                "symbol": "C/E"
+              },
+              {
+                "at": 16,
+                "symbol": "N.C."
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "brano nirb osku quorl kisu ri tav",
+                "voice": "voice-1-2"
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "f4dc0e3b-e92b-7532-aad3-b998ec07fc7d",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 50,
+    "line_height_px": null
+  }
+}

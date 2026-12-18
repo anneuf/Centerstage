@@ -1,0 +1,81 @@
+{
+  "arrangement_id": "29940693-583e-727e-82b6-01a274aebffe",
+  "band_id": "03f2a250-074a-7ddd-b8d2-dd2e450f138e",
+  "body": {
+    "content": {
+      "blocks": [
+        {
+          "elements": [
+            {
+              "h": 200,
+              "kind": {
+                "lines": [
+                  {
+                    "chords": [],
+                    "spans": [
+                      {
+                        "bold": false,
+                        "text": "mib ",
+                        "voice": "voice-6"
+                      },
+                      {
+                        "bold": false,
+                        "text": "mößalin 🥁",
+                        "voice": null
+                      }
+                    ]
+                  },
+                  {
+                    "chords": [],
+                    "spans": [
+                      {
+                        "bold": false,
+                        "text": "quorl ",
+                        "voice": null
+                      },
+                      {
+                        "bold": false,
+                        "text": "ri ",
+                        "voice": "voice-1-2"
+                      },
+                      {
+                        "bold": false,
+                        "text": "zun",
+                        "voice": null
+                      }
+                    ]
+                  },
+                  {
+                    "chords": [],
+                    "spans": [
+                      {
+                        "bold": false,
+                        "text": "kisu kisu",
+                        "voice": "voice-5"
+                      }
+                    ]
+                  }
+                ],
+                "type": "text_box"
+              },
+              "w": 800,
+              "x": 100,
+              "y": 100,
+              "z": 0
+            }
+          ],
+          "type": "canvas"
+        }
+      ],
+      "schema": "cs.page/1"
+    },
+    "type": "canvas"
+  },
+  "id": "ed7bdf99-f9c0-7d40-925f-1e68244cae7b",
+  "member_id": "12b15ae4-e3f8-70cb-9928-36490efc3468",
+  "schema": "personal-content/1",
+  "scope": {
+    "page_id": "4d848c12-7482-7209-be95-a62e3fe5500b",
+    "type": "page"
+  }
+}

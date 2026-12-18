@@ -1,0 +1,181 @@
+{
+  "arrangement_id": "e87905b1-27e1-7f6f-9232-088569412d88",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "ostavine qim lor",
+                "voice": "voice-1-2"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "F#"
+              },
+              {
+                "at": 3,
+                "symbol": "N.C."
+              },
+              {
+                "at": 9,
+                "symbol": "F#"
+              },
+              {
+                "at": 18,
+                "symbol": "Cadd9"
+              }
+            ],
+            "spans": [
+              {
+                "bold": true,
+                "text": "ri mo mo palundro ",
+                "voice": "voice-4"
+              },
+              {
+                "bold": true,
+                "text": "palundro",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Ebmaj7"
+              },
+              {
+                "at": 8,
+                "symbol": "E"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "vindoro melvok",
+                "voice": "voice-1"
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      },
+      {
+        "lines": [
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "E7#9"
+              },
+              {
+                "at": 13,
+                "symbol": "Bb"
+              },
+              {
+                "at": 34,
+                "symbol": "Ab"
+              },
+              {
+                "at": 42,
+                "symbol": "Cadd9"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "zarn orbelin mib kibalo velis tav lumerin ve",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Am"
+              },
+              {
+                "at": 7,
+                "symbol": "Am"
+              },
+              {
+                "at": 13,
+                "symbol": "Cadd9"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "tamelu ",
+                "voice": null
+              },
+              {
+                "bold": true,
+                "text": "brano ",
+                "voice": "voice-6"
+              },
+              {
+                "bold": false,
+                "text": "trelanka",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": []
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "A"
+              },
+              {
+                "at": 11,
+                "symbol": "C/E"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "pelu brano ",
+                "voice": "voice-5"
+              },
+              {
+                "bold": false,
+                "text": "lumitrova",
+                "voice": null
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "f7cc76c8-947b-7c62-ac09-677ca86b85ff",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

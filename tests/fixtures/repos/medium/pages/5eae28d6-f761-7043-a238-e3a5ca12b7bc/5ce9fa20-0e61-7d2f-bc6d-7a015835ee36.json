@@ -1,0 +1,96 @@
+{
+  "arrangement_id": "5eae28d6-f761-7043-a238-e3a5ca12b7bc",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "C#m"
+              },
+              {
+                "at": 18,
+                "symbol": "Hm"
+              },
+              {
+                "at": 23,
+                "symbol": "E7#9"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "lumitrova navuska לורב וליס",
+                "voice": "voice-7"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "A"
+              },
+              {
+                "at": 4,
+                "symbol": "Bbm"
+              },
+              {
+                "at": 10,
+                "symbol": "E7#9"
+              },
+              {
+                "at": 16,
+                "symbol": "C/E"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "nup nilox nilox vemo ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "lumitrova",
+                "voice": "voice-6"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "tukam sundra",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": []
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "5ce9fa20-0e61-7d2f-bc6d-7a015835ee36",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 50,
+    "line_height_px": null
+  }
+}

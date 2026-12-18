@@ -1,0 +1,126 @@
+{
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "entries": [
+    {
+      "arrangement_id": "2ad09d40-9f2b-7182-9ca9-31fd2057bc42",
+      "bpm_override": null,
+      "id": "08f5b915-1d1a-7d3f-a528-9c8fa78dbb93",
+      "key_override": null,
+      "note": "Ve ostavine mo vemo kel mintu zarn vindoro.",
+      "song_id": "0b9e0a86-7162-7752-a897-5c2198b83236"
+    },
+    {
+      "arrangement_id": null,
+      "bpm_override": 99.5,
+      "id": "5a347942-e738-7b0e-83d8-cb2f013e4709",
+      "key_override": {
+        "mode": "major",
+        "tonic": "Bb"
+      },
+      "note": "Count in 4",
+      "song_id": "540db13f-a356-765c-a4bf-e2944d4f6186"
+    },
+    {
+      "arrangement_id": "da268172-dd6a-70c4-8f8b-8b064d828da7",
+      "bpm_override": null,
+      "id": "ff9a2f9d-f9f2-7709-8550-0bd5e0cf8165",
+      "key_override": null,
+      "note": null,
+      "song_id": "e93c2200-4d63-7c17-a394-cb19013663c3"
+    },
+    {
+      "arrangement_id": "f1276fcb-3962-7571-b8ab-16a34b42f935",
+      "bpm_override": null,
+      "id": "0b4c5989-cb6f-738e-baea-c66c16c04eeb",
+      "key_override": null,
+      "note": null,
+      "song_id": "0c1f654d-e07b-7558-a7b2-63b75125e802"
+    },
+    {
+      "arrangement_id": null,
+      "bpm_override": null,
+      "id": "a6cdeb4a-8304-74a8-95c0-b6887a3a5ac1",
+      "key_override": null,
+      "note": null,
+      "song_id": "540db13f-a356-765c-a4bf-e2944d4f6186"
+    },
+    {
+      "arrangement_id": "3f2fdeb6-4e29-7239-9b75-e305d21a19cd",
+      "bpm_override": null,
+      "id": "9c68560d-83b7-768f-9644-efa8ee3be883",
+      "key_override": null,
+      "note": "",
+      "song_id": "8d1e096f-c731-7d39-a28f-8a25cbbdd992"
+    },
+    {
+      "arrangement_id": null,
+      "bpm_override": null,
+      "id": "81a17f65-42e8-75b1-885c-ceffff9bbc18",
+      "key_override": null,
+      "note": null,
+      "song_id": "9b70a01c-fa90-73e6-807d-39a199fbd925"
+    },
+    {
+      "arrangement_id": "bfcfd0ea-9c03-7579-81ce-5983461876a8",
+      "bpm_override": null,
+      "id": "4470425b-5be8-7db1-81e9-d9f3489ada1e",
+      "key_override": null,
+      "note": null,
+      "song_id": "ab7368a6-9ab7-7d18-ae79-4f955439bae6"
+    },
+    {
+      "arrangement_id": "d63d6f04-a1a4-7bfb-94dc-5ffd0493dfda",
+      "bpm_override": 107.5,
+      "id": "20aec610-2696-7805-a499-ac6e648ad7f7",
+      "key_override": null,
+      "note": null,
+      "song_id": "e121a03c-760e-74c5-b0b1-a74eb9b8b0f7"
+    },
+    {
+      "arrangement_id": "4cee763c-e8b4-7a63-984c-e93f3c37789e",
+      "bpm_override": null,
+      "id": "c2408f72-e014-75cf-9608-1600ecc80efb",
+      "key_override": null,
+      "note": "Brano lumitrova zarn ovaskerin kisu palundro solvarin karvelino.",
+      "song_id": "8fe25fd4-332b-79e3-b3ff-0052d25f4c02"
+    },
+    {
+      "arrangement_id": null,
+      "bpm_override": null,
+      "id": "c0791a58-e1c2-73c9-a66f-5cb9da44fa8d",
+      "key_override": null,
+      "note": null,
+      "song_id": "abce2513-46ec-7d60-936e-6e1f395b5f9f"
+    },
+    {
+      "arrangement_id": "e621fd87-11b0-728a-8988-8f14cbf4add5",
+      "bpm_override": null,
+      "id": "08d6adc8-d773-78e8-95f2-bfe71fdb656a",
+      "key_override": {
+        "mode": "major",
+        "tonic": "B"
+      },
+      "note": null,
+      "song_id": "555fcfd3-8eec-7836-a756-2a80756caa32"
+    },
+    {
+      "arrangement_id": "2360c199-33b6-7811-a5c7-1c7d1ba23df8",
+      "bpm_override": null,
+      "id": "417bed5b-e3fd-7643-b850-695ad32811cd",
+      "key_override": null,
+      "note": null,
+      "song_id": "38dfeecc-7163-798e-965d-1c7e914cf2fb"
+    },
+    {
+      "arrangement_id": null,
+      "bpm_override": null,
+      "id": "ccf6a064-fe74-7f94-b5a9-b07c3fe7888c",
+      "key_override": null,
+      "note": null,
+      "song_id": "b8c30ad3-b887-7341-9bc9-a0f1ff9957bf"
+    }
+  ],
+  "id": "2da10208-e8f9-7939-92a4-b1dd6e408d70",
+  "name": "Set 1 Orbelin",
+  "schema": "set/1"
+}

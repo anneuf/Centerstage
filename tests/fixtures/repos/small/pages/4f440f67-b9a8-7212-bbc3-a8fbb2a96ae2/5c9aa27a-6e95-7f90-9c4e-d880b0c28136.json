@@ -1,0 +1,196 @@
+{
+  "arrangement_id": "4f440f67-b9a8-7212-bbc3-a8fbb2a96ae2",
+  "band_id": "d0f2f872-0818-77f1-9455-79a303f627ce",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Ab"
+              },
+              {
+                "at": 8,
+                "symbol": "F#m7"
+              },
+              {
+                "at": 18,
+                "symbol": "F#"
+              }
+            ],
+            "spans": [
+              {
+                "bold": true,
+                "text": "navuska ovaskerin kibalo telmora",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": true,
+                "text": "palundro tukam zendorima",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Dm"
+              },
+              {
+                "at": 6,
+                "symbol": "Gm7"
+              },
+              {
+                "at": 14,
+                "symbol": "Dm"
+              },
+              {
+                "at": 19,
+                "symbol": "F#m7"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "velis lumerin nirb quorin",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "E"
+              },
+              {
+                "at": 20,
+                "symbol": "G/B"
+              }
+            ],
+            "spans": [
+              {
+                "bold": true,
+                "text": "lumitrova ",
+                "voice": "voice-6"
+              },
+              {
+                "bold": true,
+                "text": "lumitrova ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "trelanka",
+                "voice": "voice-1"
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      },
+      {
+        "lines": [
+          {
+            "chords": [],
+            "spans": []
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "E7#9"
+              },
+              {
+                "at": 6,
+                "symbol": "Gm7"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "velis ",
+                "voice": "choir"
+              },
+              {
+                "bold": false,
+                "text": "tukam",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "zendorima vemo lorav vemo navuska karvelino",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Hm"
+              },
+              {
+                "at": 7,
+                "symbol": "F#"
+              },
+              {
+                "at": 11,
+                "symbol": "F"
+              },
+              {
+                "at": 15,
+                "symbol": "Dsus4"
+              }
+            ],
+            "spans": [
+              {
+                "bold": true,
+                "text": "sundra ",
+                "voice": "voice-7"
+              },
+              {
+                "bold": false,
+                "text": "nup nup quorl ",
+                "voice": "voice-1-2"
+              },
+              {
+                "bold": false,
+                "text": "tukam",
+                "voice": null
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "5c9aa27a-6e95-7f90-9c4e-d880b0c28136",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "bpm_override": null,
+  "id": "dddfaf22-cab4-772b-89ca-e986594e4175",
+  "key_override": null,
+  "name": "Standard",
+  "notes": null,
+  "page_ids": [
+    "78a13438-98a7-75f8-b71b-b025eb9a61a1",
+    "0b9da734-f6ee-7be7-b5d5-89ff18d7289b",
+    "fb71d2be-a016-7747-a088-1ef9cca9b11e"
+  ],
+  "schema": "arrangement/1",
+  "song_id": "6d42e029-1347-768a-8291-a621c6af4f3d"
+}

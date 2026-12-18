@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-duplicate-arrangement"
+description = "Enables the duplicate_arrangement command without any pre-configured scope."
+commands.allow = ["duplicate_arrangement"]
+
+[[permission]]
+identifier = "deny-duplicate-arrangement"
+description = "Denies the duplicate_arrangement command without any pre-configured scope."
+commands.deny = ["duplicate_arrangement"]

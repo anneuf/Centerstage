@@ -1,0 +1,227 @@
+{
+  "arrangement_id": "2360c199-33b6-7811-a5c7-1c7d1ba23df8",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "E"
+              },
+              {
+                "at": 15,
+                "symbol": "H7"
+              },
+              {
+                "at": 28,
+                "symbol": "Ebmaj7"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "talo zendorima ve ",
+                "voice": "voice-1-2"
+              },
+              {
+                "bold": true,
+                "text": "lumitrova ",
+                "voice": "voice-1-2"
+              },
+              {
+                "bold": false,
+                "text": "rao",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Ebmaj7"
+              },
+              {
+                "at": 20,
+                "symbol": "Ab"
+              }
+            ],
+            "spans": [
+              {
+                "bold": true,
+                "text": "nup lumerin telmora zun",
+                "voice": "voice-1"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Dsus4"
+              },
+              {
+                "at": 6,
+                "symbol": "E7#9"
+              },
+              {
+                "at": 24,
+                "symbol": "C"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "jarvo nup mirovask nirb ka",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "nup mo trelanka qim zun",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "F#"
+              },
+              {
+                "at": 10,
+                "symbol": "N.C."
+              },
+              {
+                "at": 23,
+                "symbol": "Ebmaj7"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "ri nup ka lor ",
+                "voice": "voice-1-2"
+              },
+              {
+                "bold": true,
+                "text": "solvarin mirovask ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "tav",
+                "voice": null
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      },
+      {
+        "lines": [
+          {
+            "chords": [],
+            "spans": []
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "N.C."
+              }
+            ],
+            "spans": [
+              {
+                "bold": true,
+                "text": "ostavine zo ovaskerin talo",
+                "voice": "voice-1"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "E"
+              },
+              {
+                "at": 4,
+                "symbol": "Ebmaj7"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "qim ",
+                "voice": "voice-8"
+              },
+              {
+                "bold": false,
+                "text": "vemo trelanka mo",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "ka tamelu melvok nilox trelanka",
+                "voice": "voice-2"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "N.C."
+              },
+              {
+                "at": 9,
+                "symbol": "Ebmaj7"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "ostavine ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "ovaskerin",
+                "voice": "voice-5"
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "accb094a-ddfd-7bb4-aed8-5d18d5da00a5",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 50,
+    "line_height_px": null
+  }
+}

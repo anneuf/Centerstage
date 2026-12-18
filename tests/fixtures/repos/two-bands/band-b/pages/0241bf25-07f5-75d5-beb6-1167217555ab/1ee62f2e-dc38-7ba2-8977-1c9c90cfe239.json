@@ -1,0 +1,103 @@
+{
+  "arrangement_id": "0241bf25-07f5-75d5-beb6-1167217555ab",
+  "band_id": "03f2a250-074a-7ddd-b8d2-dd2e450f138e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "G/B"
+              },
+              {
+                "at": 7,
+                "symbol": "D"
+              },
+              {
+                "at": 13,
+                "symbol": "N.C."
+              },
+              {
+                "at": 24,
+                "symbol": "F#"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "quorin lorav mo ",
+                "voice": "voice-2"
+              },
+              {
+                "bold": false,
+                "text": "vindoro ve",
+                "voice": "voice-1"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Bb"
+              },
+              {
+                "at": 10,
+                "symbol": "F#m7"
+              }
+            ],
+            "spans": [
+              {
+                "bold": true,
+                "text": "lumitrova ",
+                "voice": null
+              },
+              {
+                "bold": true,
+                "text": "ri",
+                "voice": "voice-1-2"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Hm"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "ostavine ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "velosa",
+                "voice": "voice-4"
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "1ee62f2e-dc38-7ba2-8977-1c9c90cfe239",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

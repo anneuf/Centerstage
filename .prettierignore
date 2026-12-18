@@ -1,0 +1,16 @@
+# Prettier checks code and config of the workspace only.
+# Docs (Markdown) are hand-formatted; prototypes are throwaway M0 code.
+*.md
+docs/
+Prompts/
+prototypes/
+target/
+**/dist/
+**/node_modules/
+package-lock.json
+Cargo.lock
+# Written byte-exact by cs-schema-export (its own deterministic format; drift-checked).
+packages/contracts/schema/
+.claude/
+# Raw measurement data (M2.8 kiosk tests), kept byte-for-byte
+deployment/linux-kiosk/results/

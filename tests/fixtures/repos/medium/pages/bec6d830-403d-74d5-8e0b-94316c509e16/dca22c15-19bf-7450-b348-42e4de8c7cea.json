@@ -1,0 +1,196 @@
+{
+  "arrangement_id": "bec6d830-403d-74d5-8e0b-94316c509e16",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "N.C."
+              },
+              {
+                "at": 10,
+                "symbol": "E"
+              },
+              {
+                "at": 19,
+                "symbol": "A"
+              },
+              {
+                "at": 35,
+                "symbol": "N.C."
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "ovaskerin ",
+                "voice": "voice-6"
+              },
+              {
+                "bold": false,
+                "text": "solvarin palundro velosa osku",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "G/B"
+              },
+              {
+                "at": 10,
+                "symbol": "Cadd9"
+              },
+              {
+                "at": 19,
+                "symbol": "Bb"
+              }
+            ],
+            "spans": [
+              {
+                "bold": true,
+                "text": "lumitrova ostavine nup mo mintu mirovask",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "F#"
+              },
+              {
+                "at": 9,
+                "symbol": "Ab"
+              },
+              {
+                "at": 32,
+                "symbol": "Cadd9"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "mirovask ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "ka karvelino zendorima ",
+                "voice": "voice-4"
+              },
+              {
+                "bold": false,
+                "text": "jarvo",
+                "voice": "voice-1"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "velosa ri trelanka dral",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": []
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "navuska karvelino kibalo",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": true,
+                "text": "mib kisu orbelin ",
+                "voice": "voice-6"
+              },
+              {
+                "bold": false,
+                "text": "ovaskerin ka ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "ka",
+                "voice": "voice-6"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "trelanka ostavine trelanka vemo",
+                "voice": "voice-1"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "D"
+              },
+              {
+                "at": 6,
+                "symbol": "Bbm"
+              },
+              {
+                "at": 16,
+                "symbol": "F"
+              },
+              {
+                "at": 24,
+                "symbol": "Cadd9"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "brano karvelino orbelin zarn",
+                "voice": null
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "dca22c15-19bf-7450-b348-42e4de8c7cea",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

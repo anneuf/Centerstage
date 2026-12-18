@@ -1,0 +1,21 @@
+{
+  "artist": "Synthetic Artist 4",
+  "band_id": "d0f2f872-0818-77f1-9455-79a303f627ce",
+  "bpm": 138,
+  "default_arrangement_id": "ebb4c19c-72fa-7ccf-b47c-2b107c447619",
+  "duration_s": 297,
+  "extra": {},
+  "id": "92330b87-67de-72e1-884e-2e4972dfdc9c",
+  "key": {
+    "mode": "minor",
+    "tonic": "F#"
+  },
+  "notes": "Krötavi מינטו 🎶\nمينتو täsemo",
+  "schema": "song/1",
+  "tags": [
+    "ballad",
+    "acoustic"
+  ],
+  "time_signature": null,
+  "title": "🎸 Mößalin drußel-ölmira לורב \"Ri\" \\ لوراف"
+}

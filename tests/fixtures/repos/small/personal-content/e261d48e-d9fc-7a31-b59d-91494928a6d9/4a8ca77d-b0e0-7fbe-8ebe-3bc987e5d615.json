@@ -1,0 +1,106 @@
+{
+  "arrangement_id": "4f440f67-b9a8-7212-bbc3-a8fbb2a96ae2",
+  "band_id": "d0f2f872-0818-77f1-9455-79a303f627ce",
+  "body": {
+    "content": {
+      "blocks": [
+        {
+          "lines": [
+            {
+              "chords": [],
+              "spans": [
+                {
+                  "bold": false,
+                  "text": "ostavine ",
+                  "voice": "voice-7"
+                },
+                {
+                  "bold": true,
+                  "text": "kastavo velosa",
+                  "voice": null
+                }
+              ]
+            },
+            {
+              "chords": [],
+              "spans": [
+                {
+                  "bold": true,
+                  "text": "ostavine mintu nilox",
+                  "voice": null
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "at": 0,
+                  "symbol": "D"
+                },
+                {
+                  "at": 10,
+                  "symbol": "Dsus4"
+                }
+              ],
+              "spans": [
+                {
+                  "bold": false,
+                  "text": "melvok ",
+                  "voice": null
+                },
+                {
+                  "bold": false,
+                  "text": "zo ",
+                  "voice": "voice-2"
+                },
+                {
+                  "bold": false,
+                  "text": "qim änsulo trelanka",
+                  "voice": "voice-5"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "at": 0,
+                  "symbol": "F"
+                },
+                {
+                  "at": 15,
+                  "symbol": "D"
+                },
+                {
+                  "at": 22,
+                  "symbol": "F"
+                }
+              ],
+              "spans": [
+                {
+                  "bold": false,
+                  "text": "ovaskerin vemo orvane ",
+                  "voice": "choir"
+                },
+                {
+                  "bold": false,
+                  "text": "ri mo",
+                  "voice": null
+                }
+              ]
+            }
+          ],
+          "type": "lyrics"
+        }
+      ],
+      "schema": "cs.page/1"
+    },
+    "type": "richtext"
+  },
+  "id": "4a8ca77d-b0e0-7fbe-8ebe-3bc987e5d615",
+  "member_id": "e261d48e-d9fc-7a31-b59d-91494928a6d9",
+  "schema": "personal-content/1",
+  "scope": {
+    "page_id": "5a8fb1fd-41b4-7286-ab4b-c50565cc385c",
+    "type": "page"
+  }
+}

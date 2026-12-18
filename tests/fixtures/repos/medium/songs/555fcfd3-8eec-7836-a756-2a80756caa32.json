@@ -1,0 +1,22 @@
+{
+  "artist": null,
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "bpm": 104,
+  "default_arrangement_id": "e621fd87-11b0-728a-8988-8f14cbf4add5",
+  "duration_s": 341,
+  "extra": {
+    "capo": "2"
+  },
+  "id": "555fcfd3-8eec-7836-a756-2a80756caa32",
+  "key": {
+    "mode": "major",
+    "tonic": "F#"
+  },
+  "notes": "Ovaskerin kibalo zun.\nQuorin zo sundra zarn telmora jarvo ostavine tav.",
+  "schema": "song/1",
+  "tags": [
+    "slow"
+  ],
+  "time_signature": null,
+  "title": "Ostavine Navuska Kisu"
+}

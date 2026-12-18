@@ -1,0 +1,23 @@
+[package]
+name = "cs-store"
+description = "Centerstage SQLite persistence: schema, migrations, band-scoped repositories, backups (M1.4, ADR-0005, ADR-0010)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[dependencies]
+cs-domain = { path = "../cs-domain" }
+# Live session state type (M2.3); pure crate, no I/O.
+cs-live = { path = "../cs-live" }
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+uuid.workspace = true
+tempfile.workspace = true
+
+[lints]
+workspace = true

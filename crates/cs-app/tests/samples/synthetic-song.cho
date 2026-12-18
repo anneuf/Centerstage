@@ -1,0 +1,43 @@
+# Synthetic ChordPro sample for the cs-app text import tests (no real song).
+{title: Synthetic Song Alpha}
+{subtitle: Test fixture}
+{artist: The Placeholder Band}
+{key: Am}
+{tempo: 96}
+{time: 4/4}
+{capo: 2}
+
+{start_of_verse: Verse 1}
+[Am]Line one of the [G]first verse
+[F]Line two of the first [C]verse
+[Am]Line three of the [G]first verse
+[F]Line four of the first [E7]verse
+{end_of_verse}
+
+{soc}
+[C]Chorus line [G]one
+[Am]Chorus line [F]two
+[C]Chorus line [G]three
+[F]Chorus line [G]four [C]
+{eoc}
+
+{c: Solo 2x}
+{sot}
+e|--0--3--|[not a chord]
+{eot}
+
+{sov}
+[Am]Line one of the [G]second verse
+[F]Line two of the second [C]verse
+[Am]Line three of the [G]second verse with [*annotation] text
+[F]Line four of the second [E7]verse
+{eov}
+
+{chorus}
+{new_page}
+{sob: Bridge}
+[Dm]Bridge line [Em]one
+[F]Bridge line [G]two
+{eob}
+{x_custom_setting: on}
+{unknown_directive_name: value}

@@ -1,0 +1,14 @@
+{
+  "arrangement_id": "6f0277b1-6206-7ad6-ab64-4bef78007373",
+  "band_id": "d0f2f872-0818-77f1-9455-79a303f627ce",
+  "body": {
+    "content": "{title: Quorl Qim}\n{comment: Verse}\n[Am]zarito karvelino [G]vemo\nzo [F]nilox [H7]melvok\n\n{soc}\n[C]zarito vemo\n{eoc}\n",
+    "type": "chordpro"
+  },
+  "id": "30e37236-dcc4-75b7-a7d6-d053ae894558",
+  "member_id": "a696eb77-2220-7c5d-93f3-81796f610738",
+  "schema": "personal-content/1",
+  "scope": {
+    "type": "song"
+  }
+}

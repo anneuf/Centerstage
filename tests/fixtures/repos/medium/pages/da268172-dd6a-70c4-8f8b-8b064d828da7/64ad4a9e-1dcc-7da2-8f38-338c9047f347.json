@@ -1,0 +1,70 @@
+{
+  "arrangement_id": "da268172-dd6a-70c4-8f8b-8b064d828da7",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "qim melvok nirb telmora quorl zarn rao orbelanduro lumivarskoan talvorinus ",
+                "voice": null
+              },
+              {
+                "bold": true,
+                "text": "zo dral",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "C"
+              },
+              {
+                "at": 78,
+                "symbol": "Dsus4"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "quorin jarvo nirb zarn sundra lumivarskoan lumivarskoan lumivarskoan lorav ",
+                "voice": null
+              },
+              {
+                "bold": true,
+                "text": "lor",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": []
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "64ad4a9e-1dcc-7da2-8f38-338c9047f347",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 30,
+    "line_height_px": null
+  }
+}

@@ -1,0 +1,50 @@
+[package]
+name = "cs-desktop"
+description = "Centerstage management desktop: Tauri 2 shell with narrow commands (M3.1, ADR-0004, ADR-0005, ADR-0014)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[lib]
+name = "cs_desktop"
+path = "src/lib.rs"
+
+[[bin]]
+name = "cs-desktop"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "=2.8.0", default-features = false , features = [] }
+
+[dependencies]
+# Shared application layer: library DB queries, band repository import, asset store (M3.2a).
+cs-app = { path = "../../../crates/cs-app" }
+# Band sharing (M4.5b, ADR-0019): IDs, the Git host client (sign-in, accounts, credential store)
+# and the sync options/transport types the sharing commands pass to `cs-app`. Workspace crates,
+# no new third-party code.
+cs-domain = { path = "../../../crates/cs-domain" }
+cs-host = { path = "../../../crates/cs-host" }
+cs-sync = { path = "../../../crates/cs-sync" }
+# Debug builds only (`CS_DESKTOP_DEBUG_FAKE_HOST`): the fake Git host for screenshots keeps its
+# band libraries in local bare repositories. Already in the tree through cs-sync.
+git2.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tauri = { version = "=2.13.0", default-features = false, features = ["wry", "compression", "common-controls-v6", "x11", "dbus"] }
+# Native folder dialog (MIT), called from Rust only; nothing of it is reachable from the webview.
+# Same backends and threading as tauri-plugin-dialog 2.9.0 (GTK3 on Linux, common controls v6
+# on Windows), without the plugin and its tauri-plugin-fs dependency.
+rfd = { version = "=0.18.0", default-features = false, features = ["gtk3", "common-controls-v6"] }
+# OS UI language for the second-start message (MIT OR Apache-2.0, 1Password; no default features).
+sys-locale = { version = "=0.3.2", default-features = false }
+
+[dev-dependencies]
+cs-fixture-gen = { path = "../../../tests/fixture-gen" }
+tempfile.workspace = true
+# Mock runtime for the IPC/ACL tests (tests/ipc.rs).
+tauri = { version = "=2.13.0", default-features = false, features = ["test"] }
+
+[lints]
+workspace = true

@@ -1,0 +1,104 @@
+{
+  "arrangement_id": "a07e3964-f36a-7b9e-84fb-42785dc33df6",
+  "band_id": "03f2a250-074a-7ddd-b8d2-dd2e450f138e",
+  "body": {
+    "content": {
+      "blocks": [
+        {
+          "lines": [
+            {
+              "chords": [
+                {
+                  "at": 0,
+                  "symbol": "C"
+                },
+                {
+                  "at": 15,
+                  "symbol": "Gm7"
+                }
+              ],
+              "spans": [
+                {
+                  "bold": false,
+                  "text": "zendorima dral ✨ nilox",
+                  "voice": null
+                }
+              ]
+            },
+            {
+              "chords": [],
+              "spans": [
+                {
+                  "bold": true,
+                  "text": "ovaskerin ",
+                  "voice": "voice-1"
+                },
+                {
+                  "bold": false,
+                  "text": "rao",
+                  "voice": "voice-6"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "at": 0,
+                  "symbol": "Em"
+                },
+                {
+                  "at": 9,
+                  "symbol": "Bbm"
+                },
+                {
+                  "at": 23,
+                  "symbol": "C/E"
+                },
+                {
+                  "at": 29,
+                  "symbol": "Dm"
+                }
+              ],
+              "spans": [
+                {
+                  "bold": true,
+                  "text": "mirovask ovaskerin mib nilox zun",
+                  "voice": "voice-2"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "at": 0,
+                  "symbol": "E"
+                },
+                {
+                  "at": 8,
+                  "symbol": "E"
+                }
+              ],
+              "spans": [
+                {
+                  "bold": false,
+                  "text": "mößalin mib melvok",
+                  "voice": null
+                }
+              ]
+            }
+          ],
+          "type": "lyrics"
+        }
+      ],
+      "schema": "cs.page/1"
+    },
+    "type": "richtext"
+  },
+  "id": "759235cc-9b77-7b57-b8ba-6086a0b22f92",
+  "member_id": "12b15ae4-e3f8-70cb-9928-36490efc3468",
+  "schema": "personal-content/1",
+  "scope": {
+    "page_id": "127d3a2a-c5f5-74eb-a1f3-244c55a48823",
+    "type": "page"
+  }
+}

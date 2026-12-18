@@ -1,0 +1,191 @@
+{
+  "arrangement_id": "625fc4db-c923-7013-bb03-e94b6c284f7a",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Dsus4"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "mirovask ovaskerin ",
+                "voice": "voice-1"
+              },
+              {
+                "bold": true,
+                "text": "tav ",
+                "voice": "voice-8"
+              },
+              {
+                "bold": false,
+                "text": "navuska",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "C"
+              },
+              {
+                "at": 9,
+                "symbol": "N.C."
+              },
+              {
+                "at": 22,
+                "symbol": "G"
+              },
+              {
+                "at": 26,
+                "symbol": "E"
+              },
+              {
+                "at": 37,
+                "symbol": "C#m"
+              },
+              {
+                "at": 43,
+                "symbol": "F#"
+              }
+            ],
+            "spans": [
+              {
+                "bold": true,
+                "text": "trelanka ovaskerin ka nup navuska lu nilox zo",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "sundra quorl trelanka vindoro ",
+                "voice": "voice-1-2"
+              },
+              {
+                "bold": true,
+                "text": "zarn ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "nirb",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Dm"
+              },
+              {
+                "at": 12,
+                "symbol": "F#"
+              }
+            ],
+            "spans": [
+              {
+                "bold": true,
+                "text": "telmora lor ovaskerin",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "N.C."
+              },
+              {
+                "at": 8,
+                "symbol": "Bbm"
+              },
+              {
+                "at": 17,
+                "symbol": "Hm"
+              },
+              {
+                "at": 31,
+                "symbol": "G/B"
+              },
+              {
+                "at": 37,
+                "symbol": "C#m"
+              }
+            ],
+            "spans": [
+              {
+                "bold": true,
+                "text": "telmora trelanka mintu ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "lumerin tukam vemo",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": []
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "dral lu tamelu pelu lu ",
+                "voice": null
+              },
+              {
+                "bold": true,
+                "text": "zun mirovask rao",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": true,
+                "text": "ve palundro zo",
+                "voice": "voice-1-2"
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "c593eeb3-7ddc-7bb3-a8d7-a5f0492ca436",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

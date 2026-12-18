@@ -1,0 +1,14 @@
+{
+  "arrangement_id": "34e40ca4-62a5-7f12-83d5-37abde5924b1",
+  "band_id": "058d32d5-45df-746a-a3aa-2d9b8104d0c4",
+  "body": {
+    "content": "{title: Tav Talo}\n{comment: Verse}\n[Am]jarvo nup [G]kisu\ntrelanka [F]karvelino [H7]ovaskerin\n\n{soc}\n[C]jarvo kisu\n{eoc}\n",
+    "type": "chordpro"
+  },
+  "id": "cc683e7c-89c5-7dc2-b515-bd6bcd458961",
+  "member_id": "e6d457c0-a9f8-744d-9912-7e3c61f1d1fa",
+  "schema": "personal-content/1",
+  "scope": {
+    "type": "song"
+  }
+}

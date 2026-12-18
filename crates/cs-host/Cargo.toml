@@ -1,0 +1,26 @@
+[package]
+name = "cs-host"
+description = "Centerstage Git host client: host probe, OAuth sign-in (Gitea: authorization code + PKCE, loopback; GitHub: device flow), token store in the OS credential store, single-flight refresh, host API (user, private repository, branch protection, collaborators, invitations) (M4.3, M4.9a, ADR-0019)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[dependencies]
+base64.workspace = true
+getrandom.workspace = true
+keyring.workspace = true
+reqwest.workspace = true
+rustls.workspace = true
+rustls-platform-verifier.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+
+[dev-dependencies]
+axum = { workspace = true, features = ["json", "form"] }
+tokio.workspace = true
+
+[lints]
+workspace = true

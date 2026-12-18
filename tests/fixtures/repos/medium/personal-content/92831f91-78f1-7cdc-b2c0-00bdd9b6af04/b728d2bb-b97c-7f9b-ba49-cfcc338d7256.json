@@ -1,0 +1,14 @@
+{
+  "arrangement_id": "4cee763c-e8b4-7a63-984c-e93f3c37789e",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "body": {
+    "content": "{title: Mo Tamelu}\n{comment: Verse}\n[Am]nilox qim [G]nilox\nlu [F]nirb [H7]tukam\n\n{soc}\n[C]nilox nilox\n{eoc}\n",
+    "type": "chordpro"
+  },
+  "id": "b728d2bb-b97c-7f9b-ba49-cfcc338d7256",
+  "member_id": "92831f91-78f1-7cdc-b2c0-00bdd9b6af04",
+  "schema": "personal-content/1",
+  "scope": {
+    "type": "song"
+  }
+}

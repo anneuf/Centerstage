@@ -1,0 +1,170 @@
+{
+  "arrangement_id": "4e09a5bf-0616-7527-84dd-271a28a04416",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "talo ovaskerin",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": true,
+                "text": "osku karvelino navuska sundra quorin mo",
+                "voice": "voice-6"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "zarito ",
+                "voice": "voice-6"
+              },
+              {
+                "bold": false,
+                "text": "ovaskerin",
+                "voice": "voice-5"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "zendorima nilox ",
+                "voice": "voice-8"
+              },
+              {
+                "bold": false,
+                "text": "nirb",
+                "voice": "voice-2"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": []
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "C"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "lorav ",
+                "voice": "voice-1"
+              },
+              {
+                "bold": true,
+                "text": "qim ostavine lumitrova ",
+                "voice": "voice-1"
+              },
+              {
+                "bold": false,
+                "text": "zun",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Ab"
+              },
+              {
+                "at": 4,
+                "symbol": "H7"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "rao ",
+                "voice": null
+              },
+              {
+                "bold": true,
+                "text": "osku ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "sundra",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "lu tukam ",
+                "voice": "voice-7"
+              },
+              {
+                "bold": false,
+                "text": "dral nirb",
+                "voice": "voice-6"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "solvarin ovaskerin ",
+                "voice": "voice-6"
+              },
+              {
+                "bold": false,
+                "text": "lu nirb ",
+                "voice": "voice-1"
+              },
+              {
+                "bold": true,
+                "text": "velis mib kastavo",
+                "voice": "voice-1-2"
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "217779ec-2232-7912-9792-aa9b8a67ee10",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

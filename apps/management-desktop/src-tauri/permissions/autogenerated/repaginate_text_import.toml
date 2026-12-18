@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-repaginate-text-import"
+description = "Enables the repaginate_text_import command without any pre-configured scope."
+commands.allow = ["repaginate_text_import"]
+
+[[permission]]
+identifier = "deny-repaginate-text-import"
+description = "Denies the repaginate_text_import command without any pre-configured scope."
+commands.deny = ["repaginate_text_import"]

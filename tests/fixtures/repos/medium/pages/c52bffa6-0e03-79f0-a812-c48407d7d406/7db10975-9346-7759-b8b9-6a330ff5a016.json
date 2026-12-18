@@ -1,0 +1,175 @@
+{
+  "arrangement_id": "c52bffa6-0e03-79f0-a812-c48407d7d406",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Em"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "orbelin telmora kel",
+                "voice": "voice-6"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "C/E"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "quorin karvelino lor",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "A"
+              },
+              {
+                "at": 10,
+                "symbol": "C/E"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "zendorima kisu",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Bb"
+              },
+              {
+                "at": 29,
+                "symbol": "E7#9"
+              },
+              {
+                "at": 33,
+                "symbol": "Hm"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "zendorima karvelino palundro ",
+                "voice": "voice-7"
+              },
+              {
+                "bold": false,
+                "text": "nup ",
+                "voice": "voice-6"
+              },
+              {
+                "bold": false,
+                "text": "karvelino",
+                "voice": "voice-1"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "C/E"
+              },
+              {
+                "at": 7,
+                "symbol": "Bb"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "kibalo ",
+                "voice": "voice-1"
+              },
+              {
+                "bold": false,
+                "text": "lumitrova mintu",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": []
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "A"
+              },
+              {
+                "at": 3,
+                "symbol": "Em"
+              },
+              {
+                "at": 9,
+                "symbol": "Bb"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "ri jarvo karvelino",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Dm"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "mirovask sundra",
+                "voice": "voice-1"
+              }
+            ]
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "7db10975-9346-7759-b8b9-6a330ff5a016",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

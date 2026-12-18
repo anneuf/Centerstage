@@ -1,0 +1,66 @@
+{
+  "arrangement_id": "0193c3f0-0000-7000-8000-000000000014",
+  "band_id": "0193c3f0-0000-7000-8000-000000000001",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "elements": [
+          {
+            "h": 100,
+            "kind": {
+              "lines": [
+                {
+                  "chords": [],
+                  "spans": [
+                    {
+                      "bold": false,
+                      "text": "Canvas text",
+                      "voice": null
+                    }
+                  ]
+                }
+              ],
+              "type": "text_box"
+            },
+            "w": 700,
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          {
+            "h": 1000,
+            "kind": {
+              "asset": "8c4cf862ebe3cf9bd337898ec3c5d1d85944c249d84a3f771677870cf084ba71",
+              "fit": "width",
+              "pdf_pages": [
+                1
+              ],
+              "rotation": 0,
+              "type": "pdf_view",
+              "zoom_percent": 100
+            },
+            "w": 700,
+            "x": 750,
+            "y": 0,
+            "z": 0
+          }
+        ],
+        "type": "canvas"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "0193c3f0-0000-7000-8000-00000000000b",
+  "layout": "canvas",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

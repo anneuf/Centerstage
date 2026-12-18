@@ -1,0 +1,40 @@
+{
+  "band_id": "058d32d5-45df-746a-a3aa-2d9b8104d0c4",
+  "entries": [
+    {
+      "arrangement_id": null,
+      "bpm_override": null,
+      "id": "d1c2dce9-f1dc-7d47-b0cd-cff43a1e3fb9",
+      "key_override": null,
+      "note": null,
+      "song_id": "5dca85f6-e1be-78ea-9761-9533622f9e42"
+    },
+    {
+      "arrangement_id": "3f0fbe62-ec6f-7269-b45f-e0a6b5ae25aa",
+      "bpm_override": null,
+      "id": "09c88042-4a2b-75fc-abeb-aae021e522e3",
+      "key_override": null,
+      "note": null,
+      "song_id": "288617a6-5318-77b0-a59f-0aaf009e5b1c"
+    },
+    {
+      "arrangement_id": null,
+      "bpm_override": null,
+      "id": "aa9494a5-55f4-7501-9de4-c2fa2de4c3de",
+      "key_override": null,
+      "note": "Count in 4",
+      "song_id": "e5eb3b4a-efed-7ce0-b05e-b99716b6fde8"
+    },
+    {
+      "arrangement_id": "34e40ca4-62a5-7f12-83d5-37abde5924b1",
+      "bpm_override": null,
+      "id": "da93e775-0e8c-70bc-acef-bc640613fee3",
+      "key_override": null,
+      "note": null,
+      "song_id": "b13442b4-932e-794c-bd4e-2814126c0779"
+    }
+  ],
+  "id": "68a9c962-1fa3-7306-bdbf-20bb453606e6",
+  "name": "Set 1 Lu",
+  "schema": "set/1"
+}

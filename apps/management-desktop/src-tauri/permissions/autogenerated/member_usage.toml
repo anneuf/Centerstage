@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-member-usage"
+description = "Enables the member_usage command without any pre-configured scope."
+commands.allow = ["member_usage"]
+
+[[permission]]
+identifier = "deny-member-usage"
+description = "Denies the member_usage command without any pre-configured scope."
+commands.deny = ["member_usage"]

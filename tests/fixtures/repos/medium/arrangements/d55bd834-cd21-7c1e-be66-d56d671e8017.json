@@ -1,0 +1,16 @@
+{
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "bpm_override": null,
+  "id": "d55bd834-cd21-7c1e-be66-d56d671e8017",
+  "key_override": null,
+  "name": "Live",
+  "notes": null,
+  "page_ids": [
+    "a18ced4b-9136-73f2-9a24-518c4c2d0229",
+    "ea081bfe-f5c4-7813-8707-a2c1a95dfbe8",
+    "e736db21-3961-7ef1-b0ef-0ab25788ad67",
+    "00ac3b8f-7680-7443-b43e-72c99fb07e31"
+  ],
+  "schema": "arrangement/1",
+  "song_id": "abce2513-46ec-7d60-936e-6e1f395b5f9f"
+}

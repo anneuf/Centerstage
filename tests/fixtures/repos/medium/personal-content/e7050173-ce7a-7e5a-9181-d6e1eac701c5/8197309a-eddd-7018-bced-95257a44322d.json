@@ -1,0 +1,95 @@
+{
+  "arrangement_id": "0e54b2df-5faf-7c7f-9770-02fc84c78ecc",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "body": {
+    "content": {
+      "blocks": [
+        {
+          "lines": [
+            {
+              "chords": [
+                {
+                  "at": 0,
+                  "symbol": "E"
+                },
+                {
+                  "at": 15,
+                  "symbol": "Cadd9"
+                },
+                {
+                  "at": 24,
+                  "symbol": "Bb"
+                }
+              ],
+              "spans": [
+                {
+                  "bold": false,
+                  "text": "لوراف palundro palundro drußel ",
+                  "voice": "voice-8"
+                },
+                {
+                  "bold": false,
+                  "text": "ri tav",
+                  "voice": null
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "at": 0,
+                  "symbol": "N.C."
+                },
+                {
+                  "at": 8,
+                  "symbol": "Hm"
+                }
+              ],
+              "spans": [
+                {
+                  "bold": true,
+                  "text": "vindoro ",
+                  "voice": "voice-4"
+                },
+                {
+                  "bold": false,
+                  "text": "orbelin",
+                  "voice": "voice-2"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "at": 0,
+                  "symbol": "G/B"
+                }
+              ],
+              "spans": [
+                {
+                  "bold": false,
+                  "text": "sundra kibalo pelu",
+                  "voice": null
+                }
+              ]
+            },
+            {
+              "chords": [],
+              "spans": []
+            }
+          ],
+          "type": "lyrics"
+        }
+      ],
+      "schema": "cs.page/1"
+    },
+    "type": "richtext"
+  },
+  "id": "8197309a-eddd-7018-bced-95257a44322d",
+  "member_id": "e7050173-ce7a-7e5a-9181-d6e1eac701c5",
+  "schema": "personal-content/1",
+  "scope": {
+    "page_id": "e52a5136-29e9-7a4e-aba9-6ec896ffd2b5",
+    "type": "page"
+  }
+}

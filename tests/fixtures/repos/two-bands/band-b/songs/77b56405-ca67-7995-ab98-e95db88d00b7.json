@@ -1,0 +1,23 @@
+{
+  "artist": "",
+  "band_id": "03f2a250-074a-7ddd-b8d2-dd2e450f138e",
+  "bpm": 73,
+  "default_arrangement_id": "0241bf25-07f5-75d5-beb6-1167217555ab",
+  "duration_s": 120,
+  "extra": {
+    "capo": "3"
+  },
+  "id": "77b56405-ca67-7995-ab98-e95db88d00b7",
+  "key": {
+    "mode": "minor",
+    "tonic": "Bb"
+  },
+  "notes": null,
+  "schema": "song/1",
+  "tags": [
+    "encore",
+    "medley"
+  ],
+  "time_signature": "2/2",
+  "title": "Synthetic Song 4"
+}

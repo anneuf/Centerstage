@@ -1,0 +1,11 @@
+{
+  "active": true,
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "display_name": "Member Quorin",
+  "id": "b2cb5df2-33cb-776a-8a95-ae06162f30b0",
+  "instruments": [
+    "Choir"
+  ],
+  "role": "member",
+  "schema": "member/1"
+}

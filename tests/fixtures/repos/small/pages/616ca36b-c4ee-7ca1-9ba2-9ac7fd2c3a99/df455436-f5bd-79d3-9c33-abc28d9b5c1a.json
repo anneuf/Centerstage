@@ -1,0 +1,81 @@
+{
+  "arrangement_id": "616ca36b-c4ee-7ca1-9ba2-9ac7fd2c3a99",
+  "band_id": "d0f2f872-0818-77f1-9455-79a303f627ce",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "ka ",
+                "voice": "voice-5"
+              },
+              {
+                "bold": false,
+                "text": "mib velis ",
+                "voice": "voice-2"
+              },
+              {
+                "bold": true,
+                "text": "quorl nirb",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "vemo palundro zendorima talo zun ",
+                "voice": "voice-7"
+              },
+              {
+                "bold": false,
+                "text": "lu trelanka",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": true,
+                "text": "osku ",
+                "voice": "voice-1-2"
+              },
+              {
+                "bold": false,
+                "text": "velis lorav mo kastavo qim mo navuska mintu rao",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": []
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "df455436-f5bd-79d3-9c33-abc28d9b5c1a",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 36,
+    "line_height_px": null
+  }
+}

@@ -1,0 +1,22 @@
+[package]
+name = "cs-legacy-sample"
+description = "Dev-only tool: local sample database from a COPY of the legacy MK1.5 SQLite database (backlog 1.9, ADR-0003); read-only SELECTs on the copy"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[dependencies]
+cs-domain = { path = "../cs-domain" }
+cs-repo-format = { path = "../cs-repo-format" }
+cs-store = { path = "../cs-store" }
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[lints]
+workspace = true

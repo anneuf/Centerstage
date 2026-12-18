@@ -1,0 +1,42 @@
+[package]
+name = "cs-stage-server"
+description = "Stage server (M2.3, M2.6, M2.7): config, stage DB owner, live state persistence, restore on start, foot-switch input, loopback HTTP/WebSocket API, asset byte store (ADR-0006, ADR-0010, ADR-0012, ADR-0015)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "cs-stage-server"
+path = "src/main.rs"
+
+[dependencies]
+axum.workspace = true
+# Shared application layer: asset store, band repository import (M3.2a, ADR-0005). Without
+# the `host` feature (M4.5a): no Git host client (HTTP, OS credential store) on the stage.
+cs-app = { path = "../../crates/cs-app", default-features = false }
+cs-domain = { path = "../../crates/cs-domain" }
+cs-input = { path = "../../crates/cs-input" }
+cs-live = { path = "../../crates/cs-live" }
+cs-protocol = { path = "../../crates/cs-protocol" }
+cs-snapshot = { path = "../../crates/cs-snapshot" }
+cs-store = { path = "../../crates/cs-store" }
+# Streaming body of `GET /api/v1/assets/{hash}` (stream::unfold over a channel).
+futures-util.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+uuid.workspace = true
+
+[dev-dependencies]
+cs-fixture-gen = { path = "../../tests/fixture-gen" }
+cs-repo-format = { path = "../../crates/cs-repo-format" }
+tempfile.workspace = true
+tokio-tungstenite.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,22 @@
+{
+  "artist": "",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "bpm": null,
+  "default_arrangement_id": "c5e4ef5a-2e0b-7150-9a82-9f8845cef9cc",
+  "duration_s": 409,
+  "extra": {
+    "capo": "5"
+  },
+  "id": "3de9775a-d455-7098-8bb7-7330a974c0bb",
+  "key": {
+    "mode": "minor",
+    "tonic": "C#"
+  },
+  "notes": "Karvelino kisu ostavine karvelino vindoro lumerin navuska karvelino.",
+  "schema": "song/1",
+  "tags": [
+    "ballad"
+  ],
+  "time_signature": "7/8",
+  "title": "Palundro Kel"
+}

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-read-invite"
+description = "Enables the read_invite command without any pre-configured scope."
+commands.allow = ["read_invite"]
+
+[[permission]]
+identifier = "deny-read-invite"
+description = "Denies the read_invite command without any pre-configured scope."
+commands.deny = ["read_invite"]

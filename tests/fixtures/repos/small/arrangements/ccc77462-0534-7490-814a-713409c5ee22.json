@@ -1,0 +1,16 @@
+{
+  "band_id": "d0f2f872-0818-77f1-9455-79a303f627ce",
+  "bpm_override": 107.5,
+  "id": "ccc77462-0534-7490-814a-713409c5ee22",
+  "key_override": {
+    "mode": "minor",
+    "tonic": "G#"
+  },
+  "name": "Kurz",
+  "notes": "Capo 2",
+  "page_ids": [
+    "d07828d0-471e-7b1c-a65b-d3b62cc9540c"
+  ],
+  "schema": "arrangement/1",
+  "song_id": "15bc8b57-9dcf-7d55-a267-c21797c3e7b3"
+}

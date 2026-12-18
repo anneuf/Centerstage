@@ -1,0 +1,120 @@
+{
+  "arrangement_id": "85a0d71b-521e-794e-a366-c32aa1795447",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "Bbm"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "rao ostavine zarn drußel",
+                "voice": "voice-2"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "קורין kibalo zendorima ",
+                "voice": "voice-8"
+              },
+              {
+                "bold": true,
+                "text": "qim",
+                "voice": "voice-4"
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": false,
+                "text": "orbelin tamelu mößalin lorav ",
+                "voice": "voice-8"
+              },
+              {
+                "bold": false,
+                "text": "solvarin",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": [
+              {
+                "bold": true,
+                "text": "lumitrova ",
+                "voice": null
+              },
+              {
+                "bold": false,
+                "text": "quorin ",
+                "voice": "voice-7"
+              },
+              {
+                "bold": true,
+                "text": "tukam",
+                "voice": "voice-6"
+              }
+            ]
+          },
+          {
+            "chords": [
+              {
+                "at": 0,
+                "symbol": "F"
+              },
+              {
+                "at": 13,
+                "symbol": "Ebmaj7"
+              }
+            ],
+            "spans": [
+              {
+                "bold": false,
+                "text": "navuska ",
+                "voice": "voice-1-2"
+              },
+              {
+                "bold": false,
+                "text": "kisu ri",
+                "voice": null
+              }
+            ]
+          },
+          {
+            "chords": [],
+            "spans": []
+          }
+        ],
+        "type": "lyrics"
+      }
+    ],
+    "schema": "cs.page/1"
+  },
+  "id": "22d360b2-58af-7ea7-9ea8-5b1481b597bd",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

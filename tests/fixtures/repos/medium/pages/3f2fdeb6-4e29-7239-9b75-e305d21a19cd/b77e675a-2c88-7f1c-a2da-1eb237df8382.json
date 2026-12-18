@@ -1,0 +1,21 @@
+{
+  "arrangement_id": "3f2fdeb6-4e29-7239-9b75-e305d21a19cd",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "design": {
+    "height": 1080,
+    "width": 1500
+  },
+  "document": {
+    "blocks": [],
+    "schema": "cs.page/1"
+  },
+  "id": "b77e675a-2c88-7f1c-a2da-1eb237df8382",
+  "layout": "flow",
+  "schema": "page/1",
+  "style": {
+    "background": "#000000",
+    "font_family": "Arimo",
+    "font_size_px": 42,
+    "line_height_px": null
+  }
+}

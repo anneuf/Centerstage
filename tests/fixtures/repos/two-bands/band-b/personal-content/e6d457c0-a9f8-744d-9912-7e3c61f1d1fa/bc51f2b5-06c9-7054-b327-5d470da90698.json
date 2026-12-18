@@ -1,0 +1,66 @@
+{
+  "arrangement_id": "34e40ca4-62a5-7f12-83d5-37abde5924b1",
+  "band_id": "03f2a250-074a-7ddd-b8d2-dd2e450f138e",
+  "body": {
+    "content": {
+      "blocks": [
+        {
+          "elements": [
+            {
+              "h": 200,
+              "kind": {
+                "lines": [
+                  {
+                    "chords": [],
+                    "spans": [
+                      {
+                        "bold": false,
+                        "text": "kastavo",
+                        "voice": "voice-5"
+                      }
+                    ]
+                  },
+                  {
+                    "chords": [],
+                    "spans": [
+                      {
+                        "bold": false,
+                        "text": "sundra telmora",
+                        "voice": null
+                      }
+                    ]
+                  },
+                  {
+                    "chords": [],
+                    "spans": [
+                      {
+                        "bold": true,
+                        "text": "zendorima",
+                        "voice": null
+                      }
+                    ]
+                  }
+                ],
+                "type": "text_box"
+              },
+              "w": 800,
+              "x": 100,
+              "y": 100,
+              "z": 0
+            }
+          ],
+          "type": "canvas"
+        }
+      ],
+      "schema": "cs.page/1"
+    },
+    "type": "canvas"
+  },
+  "id": "bc51f2b5-06c9-7054-b327-5d470da90698",
+  "member_id": "e6d457c0-a9f8-744d-9912-7e3c61f1d1fa",
+  "schema": "personal-content/1",
+  "scope": {
+    "page_id": "7fc7f621-fad0-7073-9cca-9f6dc592df1f",
+    "type": "page"
+  }
+}

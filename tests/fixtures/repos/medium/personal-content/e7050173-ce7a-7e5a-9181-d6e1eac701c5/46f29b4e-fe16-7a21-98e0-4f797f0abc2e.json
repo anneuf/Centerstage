@@ -1,0 +1,129 @@
+{
+  "arrangement_id": "7089eba4-4d82-767c-ad44-847596400984",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "body": {
+    "content": {
+      "blocks": [
+        {
+          "lines": [
+            {
+              "chords": [
+                {
+                  "at": 0,
+                  "symbol": "Cadd9"
+                },
+                {
+                  "at": 8,
+                  "symbol": "Hm"
+                },
+                {
+                  "at": 19,
+                  "symbol": "C/E"
+                }
+              ],
+              "spans": [
+                {
+                  "bold": false,
+                  "text": "mößalin mo lumerin ",
+                  "voice": null
+                },
+                {
+                  "bold": false,
+                  "text": "לורב",
+                  "voice": "voice-6"
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "at": 0,
+                  "symbol": "F#"
+                },
+                {
+                  "at": 10,
+                  "symbol": "Em"
+                },
+                {
+                  "at": 16,
+                  "symbol": "A"
+                }
+              ],
+              "spans": [
+                {
+                  "bold": false,
+                  "text": "karvelino ",
+                  "voice": null
+                },
+                {
+                  "bold": false,
+                  "text": "lu zo ",
+                  "voice": "voice-7"
+                },
+                {
+                  "bold": false,
+                  "text": "zo",
+                  "voice": null
+                }
+              ]
+            },
+            {
+              "chords": [
+                {
+                  "at": 0,
+                  "symbol": "Ebmaj7"
+                },
+                {
+                  "at": 27,
+                  "symbol": "C/E"
+                }
+              ],
+              "spans": [
+                {
+                  "bold": false,
+                  "text": "osku karvelino ",
+                  "voice": "voice-6"
+                },
+                {
+                  "bold": false,
+                  "text": "לורב ",
+                  "voice": "voice-8"
+                },
+                {
+                  "bold": false,
+                  "text": "orvane lu",
+                  "voice": null
+                }
+              ]
+            },
+            {
+              "chords": [],
+              "spans": [
+                {
+                  "bold": false,
+                  "text": "talo pelu quorl ",
+                  "voice": "voice-1"
+                },
+                {
+                  "bold": false,
+                  "text": "ostavine ri sundra",
+                  "voice": "voice-5"
+                }
+              ]
+            }
+          ],
+          "type": "lyrics"
+        }
+      ],
+      "schema": "cs.page/1"
+    },
+    "type": "richtext"
+  },
+  "id": "46f29b4e-fe16-7a21-98e0-4f797f0abc2e",
+  "member_id": "e7050173-ce7a-7e5a-9181-d6e1eac701c5",
+  "schema": "personal-content/1",
+  "scope": {
+    "page_id": "af6e3bb5-13a0-7bbb-ae51-ec7d714943de",
+    "type": "page"
+  }
+}

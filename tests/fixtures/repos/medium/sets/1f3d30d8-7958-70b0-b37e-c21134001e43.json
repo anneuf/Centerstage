@@ -1,0 +1,112 @@
+{
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "entries": [
+    {
+      "arrangement_id": null,
+      "bpm_override": null,
+      "id": "7f775835-b5de-7ab6-a7a3-9f9fb2b221e3",
+      "key_override": null,
+      "note": null,
+      "song_id": "b8c30ad3-b887-7341-9bc9-a0f1ff9957bf"
+    },
+    {
+      "arrangement_id": "7bace562-0795-746e-bbe4-26f4832dd943",
+      "bpm_override": null,
+      "id": "3f7af9ee-178f-77ec-92db-cdc4ea39db33",
+      "key_override": null,
+      "note": null,
+      "song_id": "2fff5180-0556-7d64-a783-e310a2225676"
+    },
+    {
+      "arrangement_id": "5eae28d6-f761-7043-a238-e3a5ca12b7bc",
+      "bpm_override": 131.5,
+      "id": "aa9fa15a-d4bc-7a70-b371-e332b64847f0",
+      "key_override": null,
+      "note": null,
+      "song_id": "930c0c3d-7591-7df4-af34-aaa9a382fb31"
+    },
+    {
+      "arrangement_id": null,
+      "bpm_override": null,
+      "id": "441f868f-84bc-735d-b66c-1389d03a9ea9",
+      "key_override": null,
+      "note": null,
+      "song_id": "de555d17-cc15-7ceb-a058-646ab3aa17b0"
+    },
+    {
+      "arrangement_id": "46ad3169-be17-7d23-84d7-312f2ea3528e",
+      "bpm_override": null,
+      "id": "e5565c69-817f-7d62-b652-b7b2e37e9845",
+      "key_override": null,
+      "note": null,
+      "song_id": "89da93ef-ab1d-731d-b414-4d317a30093e"
+    },
+    {
+      "arrangement_id": "b44ea430-b497-7f64-a300-caf7f6acdd23",
+      "bpm_override": null,
+      "id": "59245030-07fe-7b3d-bc41-7b3d70ffa02c",
+      "key_override": null,
+      "note": null,
+      "song_id": "b9fdf8f0-6cef-73fe-b572-e8352a1116ca"
+    },
+    {
+      "arrangement_id": "bec6d830-403d-74d5-8e0b-94316c509e16",
+      "bpm_override": null,
+      "id": "18861d93-6ffd-71b4-a665-6636f69936f8",
+      "key_override": null,
+      "note": null,
+      "song_id": "c73cfa53-4357-73e9-9d80-0481908cf9d0"
+    },
+    {
+      "arrangement_id": null,
+      "bpm_override": null,
+      "id": "c3458b45-1c50-7593-b39e-d0b788afb3c9",
+      "key_override": null,
+      "note": null,
+      "song_id": "c379ba84-3b9c-7e50-a7c6-badb788756fc"
+    },
+    {
+      "arrangement_id": null,
+      "bpm_override": null,
+      "id": "50424722-0ab0-787b-a518-ceba8ce4ed48",
+      "key_override": null,
+      "note": null,
+      "song_id": "63ec718d-a339-7f8c-983f-0fdee5117a21"
+    },
+    {
+      "arrangement_id": null,
+      "bpm_override": null,
+      "id": "5212756d-97f8-7b6a-bcd8-619100c9674c",
+      "key_override": null,
+      "note": null,
+      "song_id": "d00a64e4-c364-76d7-b2eb-8963ca256acc"
+    },
+    {
+      "arrangement_id": "6c4bd1d6-ffa8-7ec4-b6bf-482b78ac1789",
+      "bpm_override": null,
+      "id": "ad279c42-7675-7868-bb20-4f541f537afd",
+      "key_override": null,
+      "note": null,
+      "song_id": "713f5ba9-cf44-7b1c-bbb9-1fc547fc6724"
+    },
+    {
+      "arrangement_id": null,
+      "bpm_override": null,
+      "id": "67215f07-f390-7b47-9461-7fa31b53ab03",
+      "key_override": null,
+      "note": "Talo trelanka vindoro karvelino solvarin palundro talo.",
+      "song_id": "bdecdc53-7a20-7a0b-919b-b8c29071a78c"
+    },
+    {
+      "arrangement_id": null,
+      "bpm_override": null,
+      "id": "7d73f657-676e-76ae-b005-a1fd64a7dd72",
+      "key_override": null,
+      "note": "Count in 4",
+      "song_id": "540db13f-a356-765c-a4bf-e2944d4f6186"
+    }
+  ],
+  "id": "1f3d30d8-7958-70b0-b37e-c21134001e43",
+  "name": "Set 2 Velosa",
+  "schema": "set/1"
+}

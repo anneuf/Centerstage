@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-export-chordpro"
+description = "Enables the export_chordpro command without any pre-configured scope."
+commands.allow = ["export_chordpro"]
+
+[[permission]]
+identifier = "deny-export-chordpro"
+description = "Denies the export_chordpro command without any pre-configured scope."
+commands.deny = ["export_chordpro"]

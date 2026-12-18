@@ -1,0 +1,20 @@
+{
+  "artist": "Synthetic Artist 6",
+  "band_id": "3b1a7a0a-4fdc-798b-bcbe-3346977eb76e",
+  "bpm": 64.5,
+  "default_arrangement_id": "b44ea430-b497-7f64-a300-caf7f6acdd23",
+  "duration_s": 329,
+  "extra": {},
+  "id": "b9fdf8f0-6cef-73fe-b572-e8352a1116ca",
+  "key": {
+    "mode": "minor",
+    "tonic": "A"
+  },
+  "notes": null,
+  "schema": "song/1",
+  "tags": [
+    "slow"
+  ],
+  "time_signature": "3/4",
+  "title": "Quorl Brano"
+}

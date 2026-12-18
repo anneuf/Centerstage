@@ -1,0 +1,428 @@
+{
+  "$defs": {
+    "ArrangementId": {
+      "description": "ArrangementId: UUID (v7 for new records) in canonical lowercase hyphenated form.",
+      "format": "uuid",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$",
+      "type": "string"
+    },
+    "AssetHash": {
+      "description": "SHA-256 of the asset bytes as 64 lowercase hex characters.",
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "BandId": {
+      "description": "BandId: UUID (v7 for new records) in canonical lowercase hyphenated form.",
+      "format": "uuid",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$",
+      "type": "string"
+    },
+    "Block": {
+      "description": "A document block.",
+      "oneOf": [
+        {
+          "description": "Lines of lyrics (flow layout).",
+          "properties": {
+            "lines": {
+              "items": {
+                "$ref": "#/$defs/Line"
+              },
+              "type": "array"
+            },
+            "type": {
+              "const": "lyrics",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "lines"
+          ],
+          "type": "object"
+        },
+        {
+          "description": "Freely positioned elements (canvas layout).",
+          "properties": {
+            "elements": {
+              "items": {
+                "$ref": "#/$defs/CanvasElement"
+              },
+              "type": "array"
+            },
+            "type": {
+              "const": "canvas",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "elements"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "CanvasElement": {
+      "description": "A positioned element on a canvas page, in canvas pixels.",
+      "properties": {
+        "h": {
+          "format": "uint32",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "kind": {
+          "$ref": "#/$defs/ElementKind"
+        },
+        "w": {
+          "format": "uint32",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "x": {
+          "format": "uint32",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "y": {
+          "format": "uint32",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "z": {
+          "description": "Stacking order; higher is in front.",
+          "format": "int32",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "x",
+        "y",
+        "w",
+        "h",
+        "z",
+        "kind"
+      ],
+      "type": "object"
+    },
+    "CanvasSize": {
+      "description": "Virtual design canvas in pixels; the renderer scales it uniformly (no reflow).",
+      "properties": {
+        "height": {
+          "format": "uint32",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "width": {
+          "format": "uint32",
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "width",
+        "height"
+      ],
+      "type": "object"
+    },
+    "Chord": {
+      "description": "A chord label anchored above the character at `at`.",
+      "properties": {
+        "at": {
+          "description": "UTF-16 code unit offset into the line text (0 ..= length).",
+          "format": "uint32",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "symbol": {
+          "description": "Chord symbol, e.g. `Am7`, `G/B`; non-empty, no whitespace.",
+          "type": "string"
+        }
+      },
+      "required": [
+        "at",
+        "symbol"
+      ],
+      "type": "object"
+    },
+    "ElementKind": {
+      "description": "Content of a canvas element.",
+      "oneOf": [
+        {
+          "properties": {
+            "lines": {
+              "items": {
+                "$ref": "#/$defs/Line"
+              },
+              "type": "array"
+            },
+            "type": {
+              "const": "text_box",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "lines"
+          ],
+          "type": "object"
+        },
+        {
+          "properties": {
+            "asset": {
+              "$ref": "#/$defs/AssetHash"
+            },
+            "type": {
+              "const": "image",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "asset"
+          ],
+          "type": "object"
+        },
+        {
+          "$ref": "#/$defs/PdfView",
+          "properties": {
+            "type": {
+              "const": "pdf_view",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "Layout": {
+      "description": "Page layout (serialized as `\"flow\"` / `\"canvas\"`).",
+      "oneOf": [
+        {
+          "const": "flow",
+          "description": "Lines of lyrics, vertically centred (legacy behaviour).",
+          "type": "string"
+        },
+        {
+          "const": "canvas",
+          "description": "Freely positioned elements.",
+          "type": "string"
+        }
+      ]
+    },
+    "Line": {
+      "description": "One explicit line (never wrapped by the renderer).",
+      "properties": {
+        "chords": {
+          "description": "Sorted by `at`, at most one chord per anchor.",
+          "items": {
+            "$ref": "#/$defs/Chord"
+          },
+          "type": "array"
+        },
+        "spans": {
+          "items": {
+            "$ref": "#/$defs/Span"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "spans",
+        "chords"
+      ],
+      "type": "object"
+    },
+    "PageDocument": {
+      "description": "A versioned page document.",
+      "properties": {
+        "blocks": {
+          "items": {
+            "$ref": "#/$defs/Block"
+          },
+          "type": "array"
+        },
+        "schema": {
+          "description": "Always [`PAGE_SCHEMA_V1`] in this version.",
+          "type": "string"
+        }
+      },
+      "required": [
+        "schema",
+        "blocks"
+      ],
+      "type": "object"
+    },
+    "PageId": {
+      "description": "PageId: UUID (v7 for new records) in canonical lowercase hyphenated form.",
+      "format": "uuid",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$",
+      "type": "string"
+    },
+    "PageStyle": {
+      "description": "Text and background defaults of a page.",
+      "properties": {
+        "background": {
+          "$ref": "#/$defs/Rgb"
+        },
+        "font_family": {
+          "type": "string"
+        },
+        "font_size_px": {
+          "format": "uint32",
+          "minimum": 0,
+          "type": "integer"
+        },
+        "line_height_px": {
+          "description": "Explicit line height; `None` = the font's natural line height (from the metrics).",
+          "format": "uint32",
+          "minimum": 0,
+          "type": [
+            "integer",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "background",
+        "font_family",
+        "font_size_px"
+      ],
+      "type": "object"
+    },
+    "PdfFit": {
+      "description": "How a PDF page is fitted into its frame.",
+      "enum": [
+        "width",
+        "page"
+      ],
+      "type": "string"
+    },
+    "PdfView": {
+      "description": "A view onto pages of a PDF asset. Several `pdf_pages` = local sub-navigation on one stage\npage (never moves the global position).",
+      "properties": {
+        "asset": {
+          "$ref": "#/$defs/AssetHash"
+        },
+        "fit": {
+          "$ref": "#/$defs/PdfFit"
+        },
+        "pdf_pages": {
+          "description": "1-based PDF page numbers, non-empty.",
+          "items": {
+            "format": "uint32",
+            "minimum": 1,
+            "type": "integer"
+          },
+          "type": "array"
+        },
+        "rotation": {
+          "$ref": "#/$defs/Rotation"
+        },
+        "zoom_percent": {
+          "description": "25–400.",
+          "format": "uint16",
+          "maximum": 65535,
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "asset",
+        "pdf_pages",
+        "rotation",
+        "fit",
+        "zoom_percent"
+      ],
+      "type": "object"
+    },
+    "Rgb": {
+      "description": "sRGB colour `#RRGGBB`. Written uppercase; input hex digits are case-insensitive.",
+      "pattern": "^#[0-9A-Fa-f]{6}$",
+      "type": "string"
+    },
+    "Rotation": {
+      "description": "Clockwise rotation of a PDF view in degrees.",
+      "enum": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "type": "integer"
+    },
+    "Span": {
+      "description": "A run of text with one style.",
+      "properties": {
+        "bold": {
+          "type": "boolean"
+        },
+        "text": {
+          "type": "string"
+        },
+        "voice": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/VoiceId"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Voice from the band palette (text colour); `None` = page default colour."
+        }
+      },
+      "required": [
+        "text",
+        "bold"
+      ],
+      "type": "object"
+    },
+    "VoiceId": {
+      "description": "Stable voice slug from the band palette: 1-32 characters a-z, 0-9, `-`.",
+      "maxLength": 32,
+      "minLength": 1,
+      "pattern": "^[a-z0-9-]+$",
+      "type": "string"
+    }
+  },
+  "$id": "https://centerstage.local/schema/page.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "A page of an arrangement (record `page/1`).",
+  "properties": {
+    "arrangement_id": {
+      "$ref": "#/$defs/ArrangementId"
+    },
+    "band_id": {
+      "$ref": "#/$defs/BandId"
+    },
+    "design": {
+      "$ref": "#/$defs/CanvasSize"
+    },
+    "document": {
+      "$ref": "#/$defs/PageDocument"
+    },
+    "id": {
+      "$ref": "#/$defs/PageId"
+    },
+    "layout": {
+      "$ref": "#/$defs/Layout"
+    },
+    "style": {
+      "$ref": "#/$defs/PageStyle"
+    }
+  },
+  "required": [
+    "id",
+    "band_id",
+    "arrangement_id",
+    "layout",
+    "design",
+    "style",
+    "document"
+  ],
+  "title": "Page",
+  "type": "object"
+}
